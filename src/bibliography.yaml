@@ -2133,6 +2133,32 @@ SeSothoDictionary:
   publisher: Khatiso
   publisher-place: Moria, Limpopo, South Africa
   URL: https://books.google.co.nz/books?id=3CkUAAAAYAAJ
+Semedo1643:
+  type: book
+  title:
+    value: Relatione della grande monarchia della Cina
+    lang: it
+  author:
+    - family: Semedo
+      given: Álvaro
+  translator:
+    - family: Giattini
+      given: Giambattista
+  issued:
+    year: 1643
+  publisher: Sumptibus Hermanni Scheus
+  publisher-place: Rome, Italy
+  URL: https://books.google.co.nz/books?id=ipfTTTK6aqsC
+Semedo1655:
+  type: book
+  title: The history of that great and renowned monarchy of China
+  author:
+    - family: Semedo
+      given: Álvaro
+  issued:
+    year: 1655
+  publisher-place: London, England
+  URL: https://archive.org/details/bim_early-english-books-1641-1700_the-history-of-that-grea_semmedo-alvarez_1655
 OldTswana:
   type: article-journal
   title: Old Tswana and new Latin

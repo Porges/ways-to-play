@@ -24,6 +24,8 @@ linter-yaml-title-alias: '<span lang="it" class="noun">Morra</span>'
 
 This is a finger-guessing game which English is usually known by its Italian name of “<span class="aka" lang="it">morra</span>”.[@MacedonianFolklore 297] However, it has been around for a long time and very similar games are played in many countries throughout the world; in Latin it was known as <span lang="la" class="aka">micatio</span>[@StudyOfGames 65] or <span lang="la" class="aka">micare digitis</span>.[@IlGiuocoDellaMorra]
 
+In 1643, Álvaro Semedo described Chinese commoners playing a hand-and-finger game that he identified for European readers as <span lang="it" class="aka">Giuoco della Morra</span>, especially at banquets.[@Semedo1643 88][@Semedo1655 69]
+
 In Ancient Greek it was called ‘finger crossing’ (<span lang="grc" class="aka">ἡ ἐπάλλαξις τῶν δακτύλων</span> <span lang="grc-Latn" class="aka">hē epállaxis tôn daktúlōn</span>, or <span lang="grc" class="aka">δακτύλων ἐπάλλαξις</span> <span lang="grc-Latn" class="aka">daktúlōn epállaxis</span>).[@AtlasClassicalAntiquities 151] In this time it was usually played with a rod or wand, which was held with the left hand. In modern Greek it is called <span lang="el" class="aka">μόρρα</span>, after the Italian name.
 
 In French it is called <span lang="fr" class="aka">mourre</span>. In German it was once called <span lang="de" class="aka">Munke</span>,[@IuKiaoLi 285] although it is also now known as <span lang="de" class="aka">Mora</span> or <span lang="de" class="aka">Morra</span> after the Italian.
