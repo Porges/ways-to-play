@@ -36,13 +36,13 @@ Games played with these cards were originally found throughout the Malay Archipe
 
 [^daun]: <span lang="ms">Daun</span>, literally meaning ‘leaf’, is nearly equivalent in usage to the Hokkien <span lang="nan">枝</span>, meaning twig or cards, or other long objects. Thus the full expansion of <span lang="ms">daun ceki</span> is somewhat tautological, meaning “one-card cards”.
 
-The cards might also have been referred to in the past in Malay as <span lang="ms">kiya</span>[^kiya] or <span lang="ms">kiya-kiya</span>, meaning ‘fish’. I have two ideas about how this came about: it could refer to the fish symbology which is used on some decks of Chinese origin, or it could be derived from the Hokkien <span lang="nan">枝仔</span> <span lang="nan-Latn-pehoeji">ki-á</span>, “twigs”.[^cjk] Several games also carry fishing-themed names so it could also be in reference to that.
+In the past, the cards have also been referred to in Malay as <span lang="ms">kiya</span>.[^kiya] This could be derived from the Hokkien <span lang="nan">枝仔</span> <span lang="nan-Latn-pehoeji">ki-á</span>, “twigs”, sometimes used to refer to cards.[^cjk] The name is also similar to <span lang="ms">kiya-kiya</span> ‘fish’; several games also carry fishing-themed names which may form a semantic connection that reinforced this name — some Chinese decks also include fish imagery.
 
 [^cjk]: The name <span lang="nan">十二枝仔</span> is also used for [Chap Ji Ki](games/chap-ji-ki/chap-ji-ki.md).[@ChineseLoanwordsSchlegel 397]
 
 [^kiya]: <span lang="ms">Kija</span> or <span lang="ms-Arab">كيا</span>[@Pijnappel II, 96] in older orthographies.
 
-At some point they were also called “8–9 cards”, in Malay <span lang="ms-Latn">pakau-pakau</span> (<span lang="ms-Arab"><bdi>باكو٢</bdi></span>,[^pekak] literally ‘8–9s’, which adapts the names of Chinese numerals).[@Pijnappel1 161] A similar name was also known in Thailand — <span lang="th">ไพ่แปดเก้า</span> <span lang="th-Latn">phai paet kao</span>,[@PaiPhong1967 9] literally “8–9 cards”[^thai] — so it might be a Hokkien/Teochew name that eventually disappeared.[^oicho-kabu]
+Another Malay name was <span lang="ms-Latn">pakau-pakau</span> (<span lang="ms-Arab"><bdi>باكو٢</bdi></span>[^pekak]).[@Pijnappel1 161] This may be an adoption of the Chinese numerals for ‘eight–nine’, as a similar name was also known in Thailand — <span lang="th">ไพ่แปดเก้า</span> <span lang="th-Latn">phai paet kao</span>,[@PaiPhong1967 9] literally “8–9 cards”[^thai] — so it might be a Hokkien/Teochew name that eventually disappeared.[^oicho-kabu]
 
 [Raja Ali Haji](https://en.wikipedia.org/wiki/Raja_Ali_Haji), writing in Riau in 1865, also mentions a game named <span lang="ms">pakau</span>: “<span lang="ms" class="noun">Raja-raja berhadapan duduk, bermain cabut, pakau dan kiuk</span>” (‘The rulers sat facing one another, playing <span lang="ms">cabut</span>,[^cabut] <span lang="ms">pakau</span> and <span lang="ms">kiuk</span>[^kiuk]’).[@SalasilahMelayuDanBugis 182:30]
 
@@ -78,16 +78,18 @@ are closer to their ancestral forms than those used in Indonesia.
 > ![](shutterstock_1293448237.jpg)
 >
 > ```yaml
- > license: stock-image
- > orgName: Shutterstock.com
- > author: Fiqah Anugerah Dah Besa
- > identifier: '1293448237'
- > originalUrl: https://www.shutterstock.com/image-photo/penang-malaysia-january-22-2019-happy-1293448237
+> license: stock-image
+> orgName: Shutterstock.com
+> author: Fiqah Anugerah Dah Besa
+> identifier: '1293448237'
+> originalUrl: https://www.shutterstock.com/image-photo/penang-malaysia-january-22-2019-happy-1293448237
 > ```
 >
 >  An exhibition game using Cherki cards being played in Penang, Malaysia.
 
-In the past the game was played by all levels of society; records of the palace expenditure of the [Sultan Abdul Hamid Halim of Kedah](https://en.wikipedia.org/wiki/Abdul_Hamid_Halim_of_Kedah) (1864–1943) from 1896–99 indicate that he enjoyed gambling with Ceki.[@MemoryOfTheWorldRegister 58]
+In the past the game was played by all levels of society; records of the palace expenditure of the [Sultan Abdul Hamid Halim of Kedah](https://en.wikipedia.org/wiki/Abdul_Hamid_Halim_of_Kedah) (1864–1943) from 1896–99 indicate that he played a gambling game called <span lang="ms">cap ceki</span>.[@MemoryOfTheWorldRegister 58][^cap]
+
+[^cap]: It is also possible that this instead refers to the <span lang="ms">chap ji ki</span> game, mentioned above.
 
 More recent accounts from Malaysia & Singapore indicate that the game was almost exclusively played by women, and in modern times it has nearly died out. @TheBabas reported that by the 1980s it was only possible to get cards in Melaka. However, there are ongoing efforts to preserve and repopularize the game.
 
@@ -148,7 +150,7 @@ The game is particularly popular amongst the Minangkabau people of West Sumatra,
 
 [^hotel]: This building was later to become the [Hotel Ambacang](https://en.wikipedia.org/wiki/Hotel_Ambacang), which was destroyed in the [2009 Sumatran earthquakes](https://en.wikipedia.org/wiki/2009_Sumatra_earthquakes). The company also had offices in Java & Sulawesi (previously known as Celebes).
 
-In the Minang language, the game and cards are called Koa (sometimes spelt Kuwa or Kowah, <span lang="ms-Arab">كوا</span> in old Malay orthography).[@MalayEnglishWilkinson p. 542] The Minangkabau go so far as to say “<span lang="id">kalau ga bisa main KOA berarti bukan orang Minang</span>”: “if you can’t play Koa, it’s means you’re not a Minang”.[@PermainanKoaPart1] In Buginese and Makassarese, both spoken in South Sulawesi, the game is also called <span lang="bug-Latn">kowa</span> (<span lang="bug">ᨀᨚᨓ</span> in Lontara script),[@MakassaarschWoordenboek p. 63][@BoegineeschWoordenboek p. 46] after a term which is used in the game.
+In the Minang language, the game and cards are called Koa (sometimes spelt Kuwa or Kowah, <span lang="ms-Arab">كوا</span> in old Malay orthography).[@MalayEnglishWilkinson p. 542] The Minangkabau go so far as to say “<span lang="id">kalau ga bisa main KOA berarti bukan orang Minang</span>”: “if you can’t play Koa, it’s means you’re not a Minang”.[@PermainanKoaPart1] The name <span lang="bug-Latn">kowa</span> (<span lang="bug">ᨀᨚᨓ</span> in Lontara script) also occurs in South Sulawesi (Buginese and Makassarese).[@MakassaarschWoordenboek p. 63][@BoegineeschWoordenboek p. 46] Matthes glosses Makassarese <span lang="mak-Latn">kôwa</span> as leaving the exposed card on the table for the other players rather than exchanging it.
 
 These terms might come from a Chinese language term for the number nine, which is how many cards the players need to complete their hand in the most common form of the game in these areas.
 
@@ -6468,7 +6470,7 @@ stand upright
 <td>
 <span lang="mak">ᨁᨑᨗᨁᨗ</span>\
 <span lang="mak-Latn">garigi</span>[@MakassaarschWoordenboek 79]\
-<span lang="mak-Latn">gerigi</span> = serrated (saw-like) 
+<span lang="mak-Latn">gerigi</span> = serrated (saw-like)
 </td>
 <td>
 <span lang="id">gargaji (baduri)</span>\
@@ -6482,7 +6484,7 @@ saw (thorny/serrated)
 > [!todo] ---Timor---
 <td>
 <span lang="id">suwanggi</span>\
-a vampiric witch that flies at night 
+a vampiric witch that flies at night
 </td>
 </tr>
 
@@ -6544,7 +6546,7 @@ Other games from Malaysia/Singapore, for which I have no rules, are:
 
 [^fn4]: This possibility was raised in @Morgenlandisch_2 [p. 572].
 
-In some descriptions, Ceki is itself a game (a variant of [Balik Satu](games/balik-satu/balik-satu.md)) and the cards are called by other names such as <span lang="jv-Latn">ijo</span>. @BlikJavaansche_2 [p. 499] gives the games <span lang="jv-Latn">koa</span>, <span lang="jv-Latn">koa-baq</span>, <span lang="jv-Latn">koa-gonggong</span> ([<span class="noun" lang="jv-Latn">Gonggong</span>](games/balik-satu/balik-satu.md#gonggong)), <span lang="jv-Latn">pehi</span> ([Pèi](games/pei/pei.md)?), <span lang="jv-Latn">patui</span>, <span lang="jv-Latn">panghao</span> (possibly the Chinese <span lang="zh">碰和</span>?), and <span lang="jv-Latn">cĕki</span>, but without explanations.
+In some descriptions, Ceki is itself a game (a variant of [Balik Satu](games/balik-satu/balik-satu.md)) and the cards are called by other names such as <span lang="jv-Latn">ijo</span>. @BlikJavaansche_2 [p. 499] gives the games <span lang="jv-Latn">koa</span>, <span lang="jv-Latn">koa-baq</span>, <span lang="jv-Latn">koa-gonggong</span> ([<span class="noun" lang="jv-Latn">Gonggong</span>](games/balik-satu/balik-satu.md#gonggong)), <span lang="jv-Latn">pehi</span> ([Pèi](games/pei/pei.md)?), <span lang="jv-Latn">patui</span>, <span lang="jv-Latn">panghao</span> (possibly the Chinese <span lang="zh">碰和</span>?), and <span lang="jv-Latn">cĕki</span>. He gives four players for <span lang="jv-Latn">koa</span> and three for <span lang="jv-Latn">pehi</span>, but does not know the rules.
 
 ## Manufacturers & Brands
 

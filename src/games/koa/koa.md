@@ -47,3 +47,15 @@ Another manner is called <span lang="ms">pancing</span>[^pancing] (‘fishing’
 [^pancing]: Older orthography <span lang="ms">pânching</span> (<span lang="ms-Arab">ڤانچڠ</span>).
 
 The final manner is <span lang="ms">tan dûa lâwang</span> (<span lang="ms-Arab">تان دوا لاوڠ</span>, ‘two door tan’) where the player has one set of three, and five cards of the same rank: two pairs and a single card. This wins as either a <span lang="ms">kînchang</span> or <span lang="ms">pancing</span> depending on what final card is collected.
+
+## Surabaya Tjeki
+
+Tauern describes a game for three+ in Surabaya, using 120 cards. First receives nine cards and the other players eight. In ordinary play, the next player may take a discard only if they can show an identical card from their hand.[@JavanischeKartenspiele 47–48]
+
+With two sets and an identical pair, a player calls <span lang="jv-Latn">P’tjé</span>, lays down their hand and stops taking ordinary turns. A double <span lang="jv-Latn">P’tjé</span> allows two different cards to complete the hand. Similar to Clifford’s <span lang="ms">tan dûa lâwang</span>.[@JavanischeKartenspiele 47–48][@CliffordMalay3 335]
+
+## Minangkabau Koa
+
+Salsabila: four players with partners (<span lang="min-Latn">mandan</span>) sitting opposite. Afrianda: a pack of 180 cards: six copies of each of the 30 designs.[@PermainanKartuCekiAtauKoa][@WarungPerjudianKoa ch. 1]
+
+Each player receives eleven cards. The opener draws from the stock and discards face up. In Salsabila’s example of <span lang="min-Latn">manunggu masuak</span> (‘waiting for the card to come in’), the player holds three identical <span lang="min-Latn">sisiak</span> as the <span lang="min-Latn">mato</span> (‘eye’), two trios of <span lang="min-Latn">kaki</span> (‘feet’), and an identical pair of <span lang="min-Latn">batuang</span> as the <span lang="min-Latn">klorok</span>. Winning card must match exactly.[@PermainanKartuCekiAtauKoa]

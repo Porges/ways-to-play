@@ -3961,7 +3961,7 @@ MemoryOfTheWorldRegister:
     - family: Musa
       given: Mahani
   page: 53–74
-  URL: http://web.usm.my/km/33(Supp.2)2015/km33s22015_04.pdf
+  URL: https://ejournal.usm.my/km/article/download/km_vol32-supp2-2015_4/pdf
   in:
     title: Kajian Malaysia
     volume: 33
@@ -4001,6 +4001,34 @@ LombokCeki:
   container-title: Lai tau mah,..!!!
   URL: http://laitaumah.blogspot.com/2013/03/nama-nama-kartu-koa.html?showComment=1461669020922#c1535841351149970488
   archive-URL: https://web.archive.org/web/20220703114532/https://laitaumah.blogspot.com/2013/03/nama-nama-kartu-koa.html?showComment=1461669020922#c1535841351149970488
+PermainanKartuCekiAtauKoa:
+  type: webpage
+  title:
+    value: Permainan Kartu Ceki atau Koa
+    lang: id
+  language: id
+  author:
+    - given: Fadhila
+      family: Salsabila
+  container-title: Jambipos
+  URL: https://www.jambipos-online.com/2023/03/permainan-kartu-ceki-atau-koa.html
+  issued:
+    year: 2023
+    month: 3
+    day: 28
+WarungPerjudianKoa:
+  type: thesis
+  title:
+    value: Alasan Tempat Warung Perjudian Koa Tetap Eksis di Painan Timur Kecamatan IV Jurai Kabupaten Pesisir Selatan
+    lang: id
+  language: id
+  author:
+    - given: M. Fadri
+      family: Afrianda
+  publisher: Universitas Andalas
+  URL: http://scholar.unand.ac.id/74193/
+  issued:
+    year: 2021
 JavanischeKartenspiele:
   type: article-journal
   title:
