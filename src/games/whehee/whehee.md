@@ -18,7 +18,7 @@ Whehee is a 17th-century English children’s card game described in Francis Wil
 
 Whehee is played with a standard 52-card deck.
 
-The aim of the game is to be **Whehee** — that is, to have three cards of the same suit.
+The aim of the game is to be **Whehee** — that is, to have three cards of the same suit.
 
 Each player is dealt three cards. If anyone is Whehee, they win straight away.  Otherwise, starting from the player on the dealer’s left, and proceeding clockwise, each player exchanges one card with the player next in order. If any player becomes Whehee, then they win.
 

@@ -16,7 +16,7 @@ linter-yaml-title-alias: Japanese Hanafuda Brands
 ---
 # Japanese Hanafuda Brands
 
-For over a century, dozens of Japanese manufacturers have produced <span class="noun" lang="ja-Latn">Hanafuda</span> cards, each competing for customers using distinctive branding and art styles. Understanding these manufacturers — their marks, brands, and histories — is essential for collectors, historians, and anyone seeking to identify and attempt to date vintage decks. This guide covers both current producers and the many extinct companies whose cards can still be found circulating today.
+For over a century, dozens of Japanese manufacturers have produced <span class="noun" lang="ja-Latn">Hanafuda</span> cards, each competing for customers using distinctive branding and art styles. Understanding these manufacturers — their marks, brands, and histories — is essential for collectors, historians, and anyone seeking to identify and attempt to date vintage decks. This guide covers both current producers and the many extinct companies whose cards can still be found circulating today.
 
 ## Identifying a Deck
 
@@ -59,7 +59,7 @@ Within the deck, the manufacturer’s name or mark typically appears on the yell
 >
 > Examples of manufacturer’s marks as they appear on the Paulownia card (from left to right): <span class="noun" lang="ja-Latn">Nintendō</span>, Angel, and <span class="noun" lang="ja-Latn">Maruē</span>.
 
-Manufacturer’s marks typically consist of a character enclosed within a geometric shape. The character might be a simplified version of the company name,[^direction] or some other favourable term. When spoken aloud, both the shape and the character are ‘read’ together, so that <span class="noun" lang="ja-Latn">Nintendō</span>’s mark — a stylized <span lang="ja">福</span> (<span lang="ja-Latn">fuku</span> ‘good fortune’) inside a circle — is read <span lang="ja-Latn">maru-fuku</span> ‘circle-fuku’, much like the brand “[Circle K](https://en.wikipedia.org/wiki/Circle_K)”.
+Manufacturer’s marks typically consist of a character enclosed within a geometric shape. The character might be a simplified version of the company name,[^direction] or some other favourable term. When spoken aloud, both the shape and the character are ‘read’ together, so that <span class="noun" lang="ja-Latn">Nintendō</span>’s mark — a stylized <span lang="ja">福</span> (<span lang="ja-Latn">fuku</span> ‘good fortune’) inside a circle — is read <span lang="ja-Latn">maru-fuku</span> ‘circle-fuku’, much like the brand “[Circle K](https://en.wikipedia.org/wiki/Circle_K)”.
 
 Common shapes include: the circle (<span lang="ja">丸</span> <span lang="ja-Latn">maru</span>), square (<span lang="ja">角</span> <span lang="ja-Latn">kaku</span>), carpenter’s square or corner at top-right (┐) (<span lang="ja">矩 </span> <span lang="ja-Latn">kane</span>), and an upward-pointing corner (∧), referred to as a mountain (<span lang="ja">山</span> <span lang="ja-Latn">yama</span>).
 
@@ -205,7 +205,7 @@ Ace</a>
 <a href="#seieido"><span class="noun" lang="ja-Latn">Seieidō</span></a>
 </div>
 <div>
-—\
+ — \
 <a href="#alaska-playing-cards">Alaska playing cards</a>
 </div>
 <div>
@@ -2034,7 +2034,7 @@ In the 1930s they offered the following brands (in descending price order):
 
 Founded around 1894, their mark was <span lang="ja">ヱ</span> in an angle, this
 company was at first called <span class="noun" lang="ja-Latn">Usui Nikkagetsudō</span> and
-then later <span class="noun" lang="ja-Latn">Kyōto Karuta</span> — not to be confused with
+then later <span class="noun" lang="ja-Latn">Kyōto Karuta</span> — not to be confused with
 the later <span class="noun" lang="ja-Latn">Kyōto Karuta</span> who were active in the 1960s
 & 70s!
 

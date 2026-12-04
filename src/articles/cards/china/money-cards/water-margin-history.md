@@ -86,7 +86,7 @@ Pilgrim
 100MC
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="zh">阮小五</span>\
@@ -379,7 +379,7 @@ Indeed, the characters listed on the ‘myriads’ cards are all taken from the 
 
 In <span lang="cmn-Latn-pinyin" class="noun">Xuānhé Yíshì</span> (hereafter <abbr class="initialism">XHYS</abbr>), <span lang="cmn-Latn-pinyin" class="noun">Sòng Jiāng</span> has only 36 bandit-followers, unlike the 108 bandits that appear in <cite>Water Margin</cite>.[^tempting] The differences between the list of bandits that appears on the deck and in <cite>Water Margin</cite> are as follows:[^changes]
 
-[^tempting]: It is tempting to suggest, given that there are 38 cards in the deck and actually 38 bandit characters in <abbr class="initialism">XHYS</abbr> — 36 along with their leader <span lang="zh" class="noun">Sòng Jiāng</span>, as well as <span lang="zh" class="noun">Zhāng Héng</span>, who is not part of the core group but joins later, and does appear in <span class="noun" lang="cmn-Latn-pinyin">Lù Róng</span>’s list — that originally every card had a corresponding figure. However, without further evidence this must remain a remote possibility.
+[^tempting]: It is tempting to suggest, given that there are 38 cards in the deck and actually 38 bandit characters in <abbr class="initialism">XHYS</abbr> — 36 along with their leader <span lang="zh" class="noun">Sòng Jiāng</span>, as well as <span lang="zh" class="noun">Zhāng Héng</span>, who is not part of the core group but joins later, and does appear in <span class="noun" lang="cmn-Latn-pinyin">Lù Róng</span>’s list — that originally every card had a corresponding figure. However, without further evidence this must remain a remote possibility.
 
 [^changes]: It is worth noting that most of the changes that are listed here as occurring in <cite>Water Margin</cite> are also present in the earlier <cite lang="zh">宋江三十六人赞 </cite> <cite>Encomium to <span lang="cmn-Latn-pinyin" class="noun">Sòng Jiāng</span> and his Thirty-Six</cite>, a poem from the Yuan period by <span lang="zh">龚开 </span> [<span lang="cmn-Latn-pinyin" class="noun">Gong Kai</span>](https://en.wikipedia.org/wiki/Gong_Kai) (1222–1307). The only change that doesn’t appear is that <span lang="zh">呼延绰</span> <span lang="cmn-Latn-pinyin" class="noun">Hūyán Chuò</span> still retains his name in <cite>Encomium</cite>.
 

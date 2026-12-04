@@ -13,7 +13,7 @@ linter-yaml-title-alias: My Lady’s Hole
 
 <span class="aka">My Lady’s Hole</span> was an English card game popular during the 18th century.
 
-This article is about the card game; the term could also be used to refer to [Trou Madame](games/trou-madame/trou-madame.md) (also known as nine-holes), as well as being used in its obvious vulgar sense — in 1754 it was denounced (alongside [Laugh and Lie Down](games/laugh-and-lie-down/laugh-and-lie-down.md)) as seeming “compos’d on Purpoſe to ſhock the Modeſty”.[@SeriousReflections p. 13]
+This article is about the card game; the term could also be used to refer to [Trou Madame](games/trou-madame/trou-madame.md) (also known as nine-holes), as well as being used in its obvious vulgar sense — in 1754 it was denounced (alongside [Laugh and Lie Down](games/laugh-and-lie-down/laugh-and-lie-down.md)) as seeming “compos’d on Purpoſe to ſhock the Modeſty”.[@SeriousReflections p. 13]
 
 It also has apparently been called simply “<span class="aka">Hole</span>”, as that name appears in a list of card games in [<cite>Taylor’s Motto</cite>](articles/lists/john-taylor.md).[@TaylorsMotto]
 
@@ -62,7 +62,7 @@ There are other vague allusions to the rules which also support this identificat
 
 > For I seem to be playing at the noble amusement of my Lady’s hole, where I always have the good luck to get a king for an ace.[@YaleWalpole37 p. 86]
 
-According to this, cards would be exchanged. However, the rank of the cards is not a counting feature in Whehee — unless rank is perhaps used to break ties — so the metaphor here may not be entirely accurate.
+According to this, cards would be exchanged. However, the rank of the cards is not a counting feature in Whehee — unless rank is perhaps used to break ties — so the metaphor here may not be entirely accurate.
 
 The other clue is in the 1692 book <cite>The Post-Boy Robbed of his Mail</cite>, which contains a letter “From a Bawd that desires a Habitation for the Exercise of her Profession”:[@PostBoyRobd 278]
 
@@ -70,7 +70,7 @@ The other clue is in the 1692 book <cite>The Post-Boy Robbed of his Mail</cite>,
 
 Having a double card would indeed be an advantage for [Whehee](games/whehee/whehee.md), as the holder would only need to obtain one more card of the same suit to win.
 
-The 1734 book @TryalOfSkill [5] also includes — again in a footnote — another term related to the game:
+The 1734 book @TryalOfSkill [5] also includes — again in a footnote — another term related to the game:
 
 > _Sipping_, or the Word _Sip_, is used when the Person wants but one Moveal to _get into_ My Lady’s-Hole.
 

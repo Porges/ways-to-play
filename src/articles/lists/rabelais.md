@@ -1,13 +1,13 @@
 ---
-title: The Games of <cite>Gargantua</cite> (1534—)
+title: The Games of <cite>Gargantua</cite> (1534–)
 order: 1534
 date created: 2024-12-22
 date modified: 2025-02-08
-aliases: [The Games of <cite>Gargantua</cite> (1534—)]
-linter-yaml-title-alias: The Games of <cite>Gargantua</cite> (1534—)
+aliases: [The Games of <cite>Gargantua</cite> (1534–)]
+linter-yaml-title-alias: The Games of <cite>Gargantua</cite> (1534–)
 ---
 
-# The Games of <cite>Gargantua</cite> (1534—)
+# The Games of <cite>Gargantua</cite> (1534–)
 
 One of the most famous historical lists of games is that found in Chapter 22 of <a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais"><span class="noun" lang="fr">François Rabelais</span></a>’ <a href="https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel"><cite lang="fr">Gargantua</cite></a>, first published in 1534. In the original French the list contained 216 games, but in each translation the games that are named were changed and often expanded upon. Many of the games are either invented by Rabelais, or are games for which we no longer know the rules.
 
@@ -390,13 +390,13 @@ spinets
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la malheureuſe</span>
@@ -428,13 +428,13 @@ poor little girl
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au fourby</span>
@@ -466,13 +466,13 @@ sneak
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a paſſe dix</span>
@@ -543,7 +543,7 @@ one-and-thirty
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a pair ⁊ ſequēce</span>
@@ -581,7 +581,7 @@ post and pair
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a troys cens</span>
@@ -619,7 +619,7 @@ three hundred points wins
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au malheureux</span>
@@ -771,13 +771,13 @@ the malcontent
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au lanſquenet</span>
@@ -1266,7 +1266,7 @@ be diddled
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au toꝛment</span>
@@ -1990,7 +1990,7 @@ long tables
 all tables
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 tables all
@@ -2425,13 +2425,13 @@ heads or tails
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au martres</span>
@@ -2540,7 +2540,7 @@ croquet
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au ſauatier</span>
@@ -2578,7 +2578,7 @@ hunt the slipper
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au hybou</span>
@@ -2616,7 +2616,7 @@ owl-bird’s cry
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au doꝛelot du lieure</span>
@@ -2654,7 +2654,7 @@ cuddle the hare
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la tirelitantaine</span>
@@ -2692,7 +2692,7 @@ snakes
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a cochōnet va deuant</span>
@@ -2730,7 +2730,7 @@ cast the jack to the fore
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au pies</span>
@@ -2768,7 +2768,7 @@ hopping magpies
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la coꝛne</span>
@@ -2806,7 +2806,7 @@ horns, horn upon my head
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au beuf viloe</span>
@@ -2844,7 +2844,7 @@ the cow and the fiddle
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la cheueche</span>
@@ -2882,7 +2882,7 @@ screech-owls
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a [inverted d]pous</span>
@@ -2911,7 +2911,7 @@ screech-owls
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ie te pinſe ſans rire</span>
@@ -2949,7 +2949,7 @@ I tease but don’t you laugh
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a picoter</span>
@@ -2987,7 +2987,7 @@ tickles
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a dferrer laſne</span>
@@ -3025,7 +3025,7 @@ tickly, tickly your ass’s foot
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la iautru</span>
@@ -3063,7 +3063,7 @@ ca’ the sheep
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au bourry bourry zou</span>
@@ -3101,7 +3101,7 @@ gee up little donkey
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ie maſſis</span>
@@ -3139,7 +3139,7 @@ I sit me down
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la barbe doꝛibꝰ</span>
@@ -3177,7 +3177,7 @@ gold-dust, gold-dust on your beard
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la bouſquine</span>
@@ -3215,7 +3215,7 @@ wild apples
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a tire la bꝛoche</span>
@@ -3253,7 +3253,7 @@ pull out the spit
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la boutte foyꝛe</span>
@@ -3291,7 +3291,7 @@ shitty yew-twigs
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a compere pꝛeſtez moy voſtre ſac</span>
@@ -3329,7 +3329,7 @@ friend, lend me your sack
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la couille de belier</span>
@@ -3367,7 +3367,7 @@ toss me the ram’s ball
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a boutte hoꝛs</span>
@@ -3405,7 +3405,7 @@ king of the castle
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a figues de marſeille</span>
@@ -3443,7 +3443,7 @@ best figs from Marseilles
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la mouſque</span>
@@ -3481,7 +3481,7 @@ chase the fly round the rick
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a larcher tru</span>
@@ -3519,13 +3519,13 @@ stop thief
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a eſcoꝛcher le renard</span>
@@ -3557,7 +3557,7 @@ flay the fox
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la ramaſſe</span>
@@ -3595,7 +3595,7 @@ sledges
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au croc madame</span>
@@ -3633,7 +3633,7 @@ trip her up
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a vendre lauoine</span>
@@ -3671,7 +3671,7 @@ sell your oats
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ſouffler le charbon</span>
@@ -3709,7 +3709,7 @@ blow the coal
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au reſpōſailles</span>
@@ -3747,7 +3747,7 @@ all in a ring
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au iuge vif, iuge moꝛt</span>
@@ -3774,7 +3774,7 @@ live judge and dead judge
 quick and dead judge
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 judge alive, judge dead
@@ -3785,7 +3785,7 @@ judge alive, judge dead
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a tirer les fers du four</span>
@@ -3823,7 +3823,7 @@ pull the irons from the fire
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au fault villain</span>
@@ -3861,7 +3861,7 @@ fake villein
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">aux cailleteaux</span>
@@ -3899,7 +3899,7 @@ quail beads
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au boſſu aulican</span>
@@ -3937,7 +3937,7 @@ the hunchbacked Doctor
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ſainct trouué</span>
@@ -3975,7 +3975,7 @@ at Saint Found-it
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a pinſe moꝛille</span>
@@ -4013,7 +4013,7 @@ pinch-me-tight
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au poiꝛier</span>
@@ -4051,7 +4051,7 @@ head-stands
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a pimpompet</span>
@@ -4089,7 +4089,7 @@ rumble bum
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au trioꝛi</span>
@@ -4127,7 +4127,7 @@ skip in the ring
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au cercle</span>
@@ -4165,7 +4165,7 @@ the world upside down?
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la truye</span>
@@ -4203,7 +4203,7 @@ put piggy into its sty
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ventre contre ventre</span>
@@ -4241,7 +4241,7 @@ building-tricks?
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">aux combes</span>
@@ -4551,31 +4551,31 @@ bowl-on-a-green
 <span lang="fr">au pallet</span>
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 </td>
@@ -4583,10 +4583,10 @@ bowl-on-a-green
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au uireton</span>
@@ -4621,13 +4621,13 @@ feather-sticks
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au picquarome</span>
@@ -4659,13 +4659,13 @@ cast spikes towards Rome
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a rouchemerde</span>
@@ -4697,13 +4697,13 @@ shitty-face
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a angenart</span>
@@ -5065,10 +5065,10 @@ the flying dart
 spin round
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 rackets
@@ -5155,7 +5155,7 @@ piquet
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la blancque</span>
@@ -5193,7 +5193,7 @@ open up, some pages are blank
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au furon</span>
@@ -5763,13 +5763,13 @@ smudge the face of Saint Cosme
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a eſcharbot le bꝛun</span>
@@ -5801,13 +5801,13 @@ brown snails
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a ie vous pꝛens ſans verd</span>
@@ -5839,13 +5839,13 @@ catch him with no green in May
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a bien ⁊ beau ſen va quareſme</span>
@@ -6143,7 +6143,7 @@ catch as catch can, the thirteenth man
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au bouleau</span>
@@ -6617,10 +6617,10 @@ bob-cherry
 at mumgi
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 spy
@@ -6903,13 +6903,13 @@ odds or evens?
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au pinot</span>
@@ -6941,13 +6941,13 @@ cherry-stones
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a male mort</span>
@@ -6979,13 +6979,13 @@ shake, shake, thy little dead hand
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">aux croquinolles</span>
@@ -7371,13 +7371,13 @@ ploughman, ploughman, plough the field
 <span lang="fr">a la cheueche</span> (duplicated)
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 the madge-owlet
@@ -7421,7 +7421,7 @@ butting rams (repositioned in the same way as 1884)
 angry broomsticks
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 the witch’s hat
@@ -7839,7 +7839,7 @@ at the hardit arse-pursie
 coin in the tail-pocket
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 coin in the tail-pocket
@@ -8046,7 +8046,7 @@ pestle the mustard
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a cambos</span>
@@ -8084,7 +8084,7 @@ mind your legs
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la recheute</span>
@@ -8122,7 +8122,7 @@ trip me over
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au picandeau</span>
@@ -8160,7 +8160,7 @@ darts
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a crocqueteſte</span>
@@ -8198,7 +8198,7 @@ leap-frog
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la grolle</span> (duplicated)
@@ -8210,16 +8210,16 @@ leap-frog
 <span lang="fr">a la grolle</span> (duplicated)
 </td>
 <td>
-<span lang="fr">—</span>
+⸺
 </td>
 <td>
 at the Cornish cough
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 the bull’s eye
@@ -8236,7 +8236,7 @@ crows
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a la grue</span>
@@ -8274,7 +8274,7 @@ off the ground
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">a taillecoup</span>
@@ -8312,7 +8312,7 @@ here comes the chopper
 
 <tr>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="fr">au nazardes</span>
@@ -8451,7 +8451,7 @@ Commentators who have written about the games in the list include:
 ### Card games
 
 The first set of entries in the list are either card games or terms used in card
-games — sometimes both.
+games — sometimes both.
 
 <dl>
 <dt lang="de">

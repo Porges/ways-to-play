@@ -515,7 +515,7 @@ As seen on layouts produced by <a href="https://www.icollector.com/Mason-Co-Stra
 ## Fairground variants
 
 Given the high house edge on all Chuck-A-Luck bets, it wouldn’t seem that any
-further advantage would be needed—but gambling operators apparently didn’t think
+further advantage would be needed — but gambling operators apparently didn’t think
 so. Further developments of the game increased the returns for the operators.
 
 ### 3-Spindle Chuck-A-Luck

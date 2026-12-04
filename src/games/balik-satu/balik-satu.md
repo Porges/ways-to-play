@@ -76,7 +76,7 @@ from @ChaquiAndPartui
 2 (120)
 </td>
 <td>
-—
+⸺
 </td>
 </tr>
 <tr>

@@ -16,7 +16,7 @@ date modified: 2026-01-27
 
 The name derives from the objective of the game; the standard version of the game is for three active players, and there are 264 total card points available, so the goal for each player is to obtain at least their share, i.e. 264 ÷ 3 = **88** points.
 
-Despite being — historically, at least — the quintessential[^prem] <span class="noun" lang="ja-Latn">Hanafuda</span> game, it is also one of the most difficult. The play of the cards is the same as in other <span class="noun" lang="ja-Latn">Hanafuda</span> games, but the procedures of betting and payment combine to increase the complexity. There are also multiple sets of <span lang="ja-Latn">yaku</span>, and specialized equipment that was commonly used with the game.
+Despite being — historically, at least — the quintessential[^prem] <span class="noun" lang="ja-Latn">Hanafuda</span> game, it is also one of the most difficult. The play of the cards is the same as in other <span class="noun" lang="ja-Latn">Hanafuda</span> games, but the procedures of betting and payment combine to increase the complexity. There are also multiple sets of <span lang="ja-Latn">yaku</span>, and specialized equipment that was commonly used with the game.
 
 [^prem]: _ichiban_?
 
@@ -39,7 +39,7 @@ Determine the dealer for the first round. In subsequent rounds, the winner of th
 Some suggested methods to determine the first dealer are:[@HachiHachi 12]
 
 - deal one card each and the player who receives the card nearest to the start of the year is the dealer (in case of tie, redeal for only the tied players)
-- deal cards to each player until the Crane/Pine Bright is dealt — the recipient is the dealer
+- deal cards to each player until the Crane/Pine Bright is dealt — the recipient is the dealer
 - deal two cards each and the player with the highest point value of cards is the dealer (in case of tie, redeal for only the tied players)
 
 The dealer shuffles and deals 6 cards to the centre of the table (the **field**, <span lang="ja">場</span> <span lang="ja-Latn">ba</span>), then 7 cards to each player (anti-clockwise) by dealing four cards each followed by three cards each. The remainder of the deck becomes the **draw pile** (<span lang="ja">めくり札</span> <span lang="ja-Latn">mekuri-fuda</span>[@HachiHachi 15] ‘turning cards’ or <span lang="ja">山札</span> <span lang="ja-Latn">yama-fuda</span>[@HanafudaNoKihon 57] ‘mountain cards’) and is placed face-down next to the field.
@@ -237,7 +237,7 @@ After dealing but before revealing <span lang="ja-Latn">te-yaku</span>, in turn 
 - 3rd seat pays **2 <span lang="ja-Latn">kan</span>**
 - And so on, increasing by ½ <span lang="ja-Latn">kan</span> per seat
 
-This is the simplified modern version — see below for the more complicated traditional calculation.
+This is the simplified modern version — see below for the more complicated traditional calculation.
 
 Cards from inactive players are collected and shuffled into the draw pile. The dropout penalties are paid into a pot which is taken by the winner of the round.
 
@@ -247,7 +247,7 @@ If fewer than 3 players wish to play:
 
 #### With 7 Players
 
-Shuffle a blank card (included in many <span class="noun" lang="ja-Latn">Hanafuda</span> decks) into the deck. Whoever is dealt the blank card drops out immediately — their remaining 6 cards become the field. The blank card plays no further role. The other 6 players then proceed with the normal dropout phase.
+Shuffle a blank card (included in many <span class="noun" lang="ja-Latn">Hanafuda</span> decks) into the deck. Whoever is dealt the blank card drops out immediately — their remaining 6 cards become the field. The blank card plays no further role. The other 6 players then proceed with the normal dropout phase.
 
 ### 7: Buying Out Players
 
@@ -333,7 +333,7 @@ The player with the most points at any time is called <span lang="ja-Latn">ginmi
 
 #### Binding
 
-In the final round of the year, to prevent players from strategically dropping out to protect a lead, the round may be declared **binding** — no player may drop out.
+In the final round of the year, to prevent players from strategically dropping out to protect a lead, the round may be declared **binding** — no player may drop out.
 
 
 ### 14: <span lang="ja-Latn">Deki-Yaku</span> Variations
@@ -814,7 +814,7 @@ No set <span lang="ja-Latn">yaku</span>
 </td>
 <td>
 0\
-(—)
+( — )
 </td>
 <td>
 9\
@@ -942,7 +942,7 @@ Manufacturers used to produce small boxed sets of cards and implements to play t
 
 <span lang="ja-Latn">Kashifuda</span> are cards that are used to stand in for money, since playing gambling games for real money has almost always been illegal in Japan. The name means ‘sweets cards’, but is also a pun on <span lang="ja">貸し</span> <span lang="ja-Latn">kashi</span> (‘debt/favour’), so can be understood as ‘debt cards’. Thus, the name was originally probably meant to be the latter but was later modified into the current form. In any case, the cards usually follow along with this punning by displaying images of food and drink.
 
-It is unclear how literally the images should be taken — did a card depicting a steak dinner require the loser to make payment in kind? It is fun to imagine so, but I have no evidence to support this.
+It is unclear how literally the images should be taken — did a card depicting a steak dinner require the loser to make payment in kind? It is fun to imagine so, but I have no evidence to support this.
 
 > [!figure]
 >

@@ -14,7 +14,7 @@ The pan-Chinese word for playing cards, <span lang="zh">牌</span> (Standard Man
 
 In many countries and languages adjacent to China, it seems that a derived or related term is used in the local language (although, I am not a linguist!). Below I list some examples, ordered by number of speakers (speaker count derived from Wikipedia):
 
-* Chinese: <span lang="zh">牌</span> — Mandarin (1.1 billion) <span lang="cmn-Latn-pinyin">pái</span>, Cantonese (85M) <span lang="yue-Latn-jyutping">paai⁴</span>, Hokkien (20M?) <span lang="nan-Latn-pehoeji">pâi</span>, Teochew (15M?) <span lang="nan-Latn-pengim">bai⁵</span>, Wu <span lang="wuu-Latn">⁶ba</span>
+* Chinese: <span lang="zh">牌</span> — Mandarin (1.1 billion) <span lang="cmn-Latn-pinyin">pái</span>, Cantonese (85M) <span lang="yue-Latn-jyutping">paai⁴</span>, Hokkien (20M?) <span lang="nan-Latn-pehoeji">pâi</span>, Teochew (15M?) <span lang="nan-Latn-pengim">bai⁵</span>, Wu <span lang="wuu-Latn">⁶ba</span>
 * Vietnamese (76M): <span lang="vi">bài</span>
 * Thai (44M): <span lang="th">ไพ่</span> (<Pronounce lang="th-Latn" file="pronunciation_th_ไพ.mp3" pronouncer="Ghee">pâi</Pronounce>)
 * Burmese (33M): <span lang="my">ဖဲ</span> (<span lang="my-Latn">hpai</span>)

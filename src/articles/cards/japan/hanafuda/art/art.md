@@ -18,20 +18,20 @@ linter-yaml-title-alias: The History & Art of Hanafuda
 
 <span class="noun" lang="ja-Latn">Hanafuda</span> (“flower cards”) are striking. Their bright, colourful designs depict twelve months of flowers, birds, and natural scenes. Drifts of cherry blossoms fall across one card, the full moon glows on another, while a poet shelters beneath his umbrella in the rain. But where do they come from?
 
-A search for antecedents takes us back centuries — before playing cards were even introduced to the islands of Japan — to the aristocratic “object-comparing” (<span lang="ja">物合わせ</span> <Pronounce lang="ja-Latn"  file="pronunciation_ja_物合わせ.mp3" pronouncer="poyotan">mono-awase</Pronounce>) games of the <Pronounce lang="ja-Latn" noun="true" pronouncer="skent" file="pronunciation_ja_平安.mp3">Heian</Pronounce> era (<span lang="ja">平安</span>, 794–1185).
+A search for antecedents takes us back centuries — before playing cards were even introduced to the islands of Japan — to the aristocratic “object-comparing” (<span lang="ja">物合わせ</span> <Pronounce lang="ja-Latn"  file="pronunciation_ja_物合わせ.mp3" pronouncer="poyotan">mono-awase</Pronounce>) games of the <Pronounce lang="ja-Latn" noun="true" pronouncer="skent" file="pronunciation_ja_平安.mp3">Heian</Pronounce> era (<span lang="ja">平安</span>, 794–1185).
 
 The cards themselves first appeared in the middle of the <Pronounce lang="ja-Latn" noun="true" pronouncer="Nipponese" file="pronunciation_ja_江戸.mp3">Edo</Pronounce> period (<span lang="ja">江戸</span>, 1603–1868). But the long path from courtly contests to mass-produced playing cards was neither direct nor inevitable.
 
 ## Contested Origins
 
-Picture two teams of Japanese courtiers dressed in opposing colours, competing in front of the rest of the court for prestige and influence — being judged not on their martial ability but for their æsthetic sensibility to curate and choose. Their goal was to present, with accompanying poem, the best representative of a selected category, which could be a food, flower, animal, or artefact. This was the game of <span lang="ja-Latn">mono-awase</span> — a contest of æsthetic judgement which helped to define what it meant to be cultured, and  which formed an integral part of aristocratic culture.[^awase-term]
+Picture two teams of Japanese courtiers dressed in opposing colours, competing in front of the rest of the court for prestige and influence — being judged not on their martial ability but for their æsthetic sensibility to curate and choose. Their goal was to present, with accompanying poem, the best representative of a selected category, which could be a food, flower, animal, or artefact. This was the game of <span lang="ja-Latn">mono-awase</span> — a contest of æsthetic judgement which helped to define what it meant to be cultured, and  which formed an integral part of aristocratic culture.[^awase-term]
 
-The idea was simple: players would bring a chosen item and argue for its superior qualities or unique attributes. Items that could be judged in these competitions ranged from craftworks such as fans or paintings,[@BrocadeByNight 242] products including various types of incense or tea,[@AnIntroductionToJapaneseTeaRitual 26] through to natural specimens: flowers and plants (particularly chrysanthemums, iris roots,[@WorldOfTheShiningPrince 163] wild pinks), and animals both wild and domesticated (singing insects and songbirds[@WorldOfTheShiningPrince 163]). But it is the category of _shells_ which most interests us here, as it would — eventually — lead to <span class="noun" lang="ja-Latn">Hanafuda</span>.
+The idea was simple: players would bring a chosen item and argue for its superior qualities or unique attributes. Items that could be judged in these competitions ranged from craftworks such as fans or paintings,[@BrocadeByNight 242] products including various types of incense or tea,[@AnIntroductionToJapaneseTeaRitual 26] through to natural specimens: flowers and plants (particularly chrysanthemums, iris roots,[@WorldOfTheShiningPrince 163] wild pinks), and animals both wild and domesticated (singing insects and songbirds[@WorldOfTheShiningPrince 163]). But it is the category of _shells_ which most interests us here, as it would — eventually — lead to <span class="noun" lang="ja-Latn">Hanafuda</span>.
 
 [^awase-term]: The same terminology of <span lang="ja-Latn">awase</span> was also used for sports such as cock-fighting.[@WorldOfTheShiningPrince p. 165]
 
 These competitions were generally organized between two teams named Left (who
-initiated the game, and usually was the team with higher-ranking members)[^lhs] and Right. The format was a series of rounds in which each team would present one item at a time, often with accompanying poem. Another style of game involved the presentation of a selection of objects on a miniature artificial garden or island called a <span lang="ja-Latn">suhama</span> (<span lang="ja">洲浜</span>), which was constructed especially for the competition and which could be made out of expensive wood or precious metals. The teams were outfitted in different colours — the Left in warm colours, orange or purple, the Right in cool, yellow or blue — and their accompaniments could also be chosen to match the team colours.[@GoldenShells 90]
+initiated the game, and usually was the team with higher-ranking members)[^lhs] and Right. The format was a series of rounds in which each team would present one item at a time, often with accompanying poem. Another style of game involved the presentation of a selection of objects on a miniature artificial garden or island called a <span lang="ja-Latn">suhama</span> (<span lang="ja">洲浜</span>), which was constructed especially for the competition and which could be made out of expensive wood or precious metals. The teams were outfitted in different colours — the Left in warm colours, orange or purple, the Right in cool, yellow or blue — and their accompaniments could also be chosen to match the team colours.[@GoldenShells 90]
 
 [^lhs]: In Japan, the left-hand side was traditionally considered the dominant or “masculine” side (see the [naming of shells below](#kai-awase-to-kai-oi)), the opposite of European tradition. In the <span class="noun" lang="ja-Latn">Heian</span> period, the Minister of the Left (<span lang="ja">左大臣</span>) outranked the Minister of the Right (<span lang="ja">右大臣</span>).
 
@@ -64,7 +64,7 @@ On the night of the great autumn moon in 966 (which always fell on the 15th day 
 > flowers and carved bamboo and pines. Their poem was attached to a spray of
 > fresh <span lang="ja-Latn">[ominaeshi](https://en.wikipedia.org/wiki/Patrinia)</span>.[@JapaneseAristocraticLife p. 92]
 
-These elaborate competitions could run all night. Another famous competition held by Emperor Murakami six years earlier — on the 30th day of the 3rd month of 960 — ran from 4 p.m. until it ended at sunrise with the winning team staggering out of the palace drunk, singing and dancing. A courtier’s diary records the elaborate preparations made for the participants:[@MuseInCompetition pp. 214–217]
+These elaborate competitions could run all night. Another famous competition held by Emperor Murakami six years earlier — on the 30th day of the 3rd month of 960 — ran from 4 p.m. until it ended at sunrise with the winning team staggering out of the palace drunk, singing and dancing. A courtier’s diary records the elaborate preparations made for the participants:[@MuseInCompetition pp. 214–217]
 
 > […] Special care was taken on this occasion as many eminent people of refined
 > taste would be attending the event, and so new plants and flowers were
@@ -169,7 +169,7 @@ The earliest recorded <Pronounce lang="ja-Latn" pronouncer="skent" file="pronunc
 >
 > Four generations of women playing <span lang="ja-Latn" >kai-ōi</span>.<br />From <cite lang="ja">女有職莩文庫</cite> (1866), by <span class="noun" lang="ja-Latn">Okada Tamayama</span> (<span lang="ja">岡田玉山</span>).
 
-Unlike <span lang="ja-Latn">kai-awase</span>, the new game was exclusively played with clam (<span lang="ja">蛤</span>) shells, and it offered definitive terms for deciding the winner. In one method of play, the left-hand sides of the shells — also termed the “male” (<span lang="ja">陽</span> <span lang="ja-Latn">yō</span> = yang) or ‘ground’ (<span lang="ja">地</span>) shells — were arranged face-down on the ground. The right-hand sides — the “female” (<span lang="ja">陰</span> <span lang="ja-Latn">in</span> = yin) or ‘coming out’ (<span lang="ja">出</span>) shells — were then drawn from their <span lang="ja-Latn">kai-oke</span> (<span lang="ja">貝桶</span>, ‘shell bucket’) one-by-one and the players would attempt to match them with those on the floor.[@GoldenShells 92] Whoever was the first to point out a (successful) match would capture both halves of the shell, and the winner was the player who collected the most shells.
+Unlike <span lang="ja-Latn">kai-awase</span>, the new game was exclusively played with clam (<span lang="ja">蛤</span>) shells, and it offered definitive terms for deciding the winner. In one method of play, the left-hand sides of the shells — also termed the “male” (<span lang="ja">陽</span> <span lang="ja-Latn">yō</span> = yang) or ‘ground’ (<span lang="ja">地</span>) shells — were arranged face-down on the ground. The right-hand sides — the “female” (<span lang="ja">陰</span> <span lang="ja-Latn">in</span> = yin) or ‘coming out’ (<span lang="ja">出</span>) shells — were then drawn from their <span lang="ja-Latn">kai-oke</span> (<span lang="ja">貝桶</span>, ‘shell bucket’) one-by-one and the players would attempt to match them with those on the floor.[@GoldenShells 92] Whoever was the first to point out a (successful) match would capture both halves of the shell, and the winner was the player who collected the most shells.
 
 Early instructional books for women from the <span class="noun" lang="ja-Latn">Muromachi</span> period (1392–1573) include rules that state that the game is played with twelve shells,[^video] which should be arranged in a circle on the ground, and that the drawn shell should be placed in the centre, with the pointed end (“head”) directed towards the highest-ranking person in the room.[@JapaneseGamesOfMemory 270] The game could apparently grow heated: those same manuals warned their readers that “to quarrel and remove shells by force is something that only men and courtesans do.”
 
@@ -211,7 +211,7 @@ When played with many shells, the game must have been difficult, since the clues
 
 [^modern]: Modern replicas usually only have around 54, but an elaborate set produced between 2013–2015 by forty-six artisans in [<span lang="ja-Latn" class="noun">Wajima</span>](https://en.wikipedia.org/wiki/Wajima,_Ishikawa) contains 720 shells featuring Australian wild flowers.[@GoldenOpportunity 4]
 
-Later the game set itself turned into a luxury item: the interior of the shells was at first decorated with matching fabrics, and then elaborately painted or even gilded. These matching images were used to confirm a correct match after both shells were selected. After the <span class="noun" lang="ja-Latn">Kamakura</span> period (1185–1333), it became common to illustrate the shells with matching scenes from the [Tale of Genji](https://en.wikipedia.org/wiki/The_Tale_of_Genji) (<span lang="ja">源氏物語</span> <Pronounce file="pronunciation_ja_源氏物語.mp3" pronouncer="straycat88" lang="ja-Latn">Genji Monogatari</Pronounce>) — the game is also played in Chapter 45 of the novel itself. Other designs included shells with half of a poem in each, so that the matching pair could be read as a complete poem; these types of the game would eventually evolve into the <span lang="ja-Latn">uta-garuta</span> (<span lang="ja">歌骨牌</span>) poetry cards.
+Later the game set itself turned into a luxury item: the interior of the shells was at first decorated with matching fabrics, and then elaborately painted or even gilded. These matching images were used to confirm a correct match after both shells were selected. After the <span class="noun" lang="ja-Latn">Kamakura</span> period (1185–1333), it became common to illustrate the shells with matching scenes from the [Tale of Genji](https://en.wikipedia.org/wiki/The_Tale_of_Genji) (<span lang="ja">源氏物語</span> <Pronounce file="pronunciation_ja_源氏物語.mp3" pronouncer="straycat88" lang="ja-Latn">Genji Monogatari</Pronounce>) — the game is also played in Chapter 45 of the novel itself. Other designs included shells with half of a poem in each, so that the matching pair could be read as a complete poem; these types of the game would eventually evolve into the <span lang="ja-Latn">uta-garuta</span> (<span lang="ja">歌骨牌</span>) poetry cards.
 
 > [!figure]
 >
@@ -256,7 +256,7 @@ col&shy;lections, and these are still produced for this purpose today.
 
 The painted shells with their matching pairs, the poetry, and the seasonal themes would all be recombined in a new form with the introduction of (Portuguese) playing cards to Japan in the mid 16th century.
 
-<span class="noun" lang="ja-Latn">Hanafuda</span> seem to originate in a combination of the themes of <span lang="ja-Latn">kai-awase</span> — matching sets, poetry, conventionalized art — with the ideas introduced by the Portuguese playing cards — a regular structure of *suits* divided into different *ranks*.
+<span class="noun" lang="ja-Latn">Hanafuda</span> seem to originate in a combination of the themes of <span lang="ja-Latn">kai-awase</span> — matching sets, poetry, conventionalized art — with the ideas introduced by the Portuguese playing cards — a regular structure of *suits* divided into different *ranks*.
 
 The two distinct schools of playing-card games first combined in the form of <span lang="ja-Latn">hana-awase</span> (<span lang="ja">花合せ</span>) decks. These early 18th century ancestors of <span class="noun" lang="ja-Latn">Hanafuda</span> (such as the deck pictured below) show a very regular configuration of cards for each flower, which evolved during the 18th and 19th centuries into the unusual configuration of the <span class="noun" lang="ja-Latn">Hanafuda</span> deck.
 
@@ -407,7 +407,7 @@ of evidence, the case was dropped, but <span class="noun" lang="ja-Latn">Kojima<
 accepted ‘moral responsibility’ for the scandal and resigned his
 position.[@EmperorOfJapan p. 813]
 
-Despite this “image problem”, playing <span class="noun" lang="ja-Latn">Hanafuda</span> became part of what it meant to be a <span lang="ja-Latn">shinshi</span> (<span lang="ja">紳士</span>) — that is, a modern, worldly gentleman.[^fn1] The author <span class="noun" lang="ja-Latn">Uchida Roan</span> (1868–1929) is said to have joked:
+Despite this “image problem”, playing <span class="noun" lang="ja-Latn">Hanafuda</span> became part of what it meant to be a <span lang="ja-Latn">shinshi</span> (<span lang="ja">紳士</span>) — that is, a modern, worldly gentleman.[^fn1] The author <span class="noun" lang="ja-Latn">Uchida Roan</span> (1868–1929) is said to have joked:
 
 [^fn1]: The Japanese word <span lang="ja-Latn">shinshi</span> had originally been coined to translate the English “gentleman”,[@TheEastandtheIdeaofEurope p. 32–8] and was particularly associated with those who enthusiastically embraced Westernization during the <span class="noun" lang="ja-Latn">Meiji</span> period.
 
@@ -429,7 +429,7 @@ The author and politician [<span class="noun" lang="ja-Latn">Suematsu Kenchō</s
 > somewhat in a similar way as smoking is done by ladies in European society
 > nowadays.
 
-However, despite his protestation in the book that “I do not care for playing at cards, but I know the methods”, he goes on to give a detailed account of the gameplay — far more than a casual observer would know!
+However, despite his protestation in the book that “I do not care for playing at cards, but I know the methods”, he goes on to give a detailed account of the gameplay — far more than a casual observer would know!
 
 > [!multi]
 > > [!figure]
@@ -497,13 +497,13 @@ Before the mass-production era, <span class="noun" lang="ja-Latn">Hanafuda</span
 
 Traditional types of paper made from fibres such as paper mulberry (<span lang="ja-Latn">kōzo</span>)[^bark] were used in the construction process. Rougher, heavier paper was used for the internal core of the card, which would then be coated with higher quality white paper which had been printed with the black outlines using a woodblock press. Glue was also made heavier with the addition of powdered clay or stone, to give extra heft to the cards. After this, the colour of the cards was added using stencils and brushes, then the cards were cut and the rear of the cards back-pasted with contrasting paper, and the edges folded over. A final step in the process was to run the cards through a roller to polish them and provide the curvature expected by the players.
 
-[^bark]: _Not_, as is often incorrectly repeated, cards “painted upon mulberry tree bark”, made of “mulberry paste”, or “from crushed mulberry bark”![@MasterOfPlay][@GinaShaw 6][@McAlpineChiptunes 103][@NicholsNintendo][@FirestoneNintendo 16][@BrownTetris][@ThomasNintendo 6][@GreenNintendo 6][@KohlerPowerUp 26][@PlayingToWiin 3][@SutherlandNintendo 6][@Smartbomb][@SantosNintendo 9][@PercyDisruptors 111] The best paper was made from the inner bark of paper mulberry, just as ‘normal’ paper is manufactured from wood such as pine — as if books are printed on “crushed pine”. (@HouzeMythologies [157] gets the distinction correct!) Neither, for that matter, did Nintendō founder Fusajiro Yamauchi create paper from scratch with the power of his “will”, as described in @GameOverSheff [14] — which seems to be the original source that eventually transmuted into the mulberry-bark claim.
+[^bark]: _Not_, as is often incorrectly repeated, cards “painted upon mulberry tree bark”, made of “mulberry paste”, or “from crushed mulberry bark”![@MasterOfPlay][@GinaShaw 6][@McAlpineChiptunes 103][@NicholsNintendo][@FirestoneNintendo 16][@BrownTetris][@ThomasNintendo 6][@GreenNintendo 6][@KohlerPowerUp 26][@PlayingToWiin 3][@SutherlandNintendo 6][@Smartbomb][@SantosNintendo 9][@PercyDisruptors 111] The best paper was made from the inner bark of paper mulberry, just as ‘normal’ paper is manufactured from wood such as pine — as if books are printed on “crushed pine”. (@HouzeMythologies [157] gets the distinction correct!) Neither, for that matter, did Nintendō founder Fusajiro Yamauchi create paper from scratch with the power of his “will”, as described in @GameOverSheff [14] — which seems to be the original source that eventually transmuted into the mulberry-bark claim.
 
-At the end of the Edo period, these cards were often manufactured by <span lang="ja-Latn">kuge</span> nobles — the non-military aristocratic class which surrounded the court. Despite holding aristocratic rank they were often very poor:
+At the end of the Edo period, these cards were often manufactured by <span lang="ja-Latn">kuge</span> nobles — the non-military aristocratic class which surrounded the court. Despite holding aristocratic rank they were often very poor:
 
 > Among the lower ranks of the Court Nobles, many were so poverty-stricken that they had to rely for subsistence on menial labour. One of the commonest kinds of such labour was the manufacture of <span lang="ja-Latn">hana-garuta</span> and <span lang="ja-Latn">uta-garuta</span>.[@GrantsToKugeNobles]
 
-Card-making offered these impoverished nobles a way to survive. The financial desperation of the family of [Iwakura Tomomi](https://en.wikipedia.org/wiki/Iwakura_Tomomi) (1825–83) — later to be one of the leading figures of the Meiji restoration — was such that they had even resorted to renting out their house as a gambling den.[@EmperorOfJapan 4][^excluded]
+Card-making offered these impoverished nobles a way to survive. The financial desperation of the family of [Iwakura Tomomi](https://en.wikipedia.org/wiki/Iwakura_Tomomi) (1825–83) — later to be one of the leading figures of the Meiji restoration — was such that they had even resorted to renting out their house as a gambling den.[@EmperorOfJapan 4][^excluded]
 
 [^excluded]: He himself was excluded from the grants mentioned in the just-cited article.
 
@@ -520,7 +520,7 @@ During this period, <span class="noun" lang="ja-Latn">Nintendō</span> managed t
 By the mid to late 20th century, interest in the game was waning. A poll by Japan’s Cabinet Office in 1956 indicated that only 9% of people played <span class="noun" lang="ja-Latn">Hanafuda</span>, compared with 28% who played with Western playing cards.[@CabinetOfficeEntertainment]
 Starting in the late 20th century, <span class="noun" lang="ja-Latn">Hanafuda</span> seems to have had something of a revival. “Character” decks featuring popular <span lang="ja-Latn">anime</span> and <span lang="ja-Latn">manga</span> characters began to be produced, and the popularity of <span class="noun" lang="ja-Latn">Hanafuda</span> has also been boosted by films featuring the cards, such as [<cite>Summer Wars</cite>](https://en.wikipedia.org/wiki/Summer_Wars) (2009).
 
-While Japan produces many new types of <span class="noun" lang="ja-Latn">Hanafuda</span> <em>cards</em>, in Korea <span class="noun" lang="ko-Latn">Hwatu</span> <em>games</em> appear to be much more popular than their Japanese counterparts, and several films about gambling with <span class="noun" lang="ko-Latn">Hwatu</span> — most prominently the [<cite lang="ko-Latn">Tazza</cite>](https://en.wikipedia.org/wiki/Tazza:_The_High_Rollers) series (2006, 2014, 2019) — have been box-office successes.
+While Japan produces many new types of <span class="noun" lang="ja-Latn">Hanafuda</span> <em>cards</em>, in Korea <span class="noun" lang="ko-Latn">Hwatu</span> <em>games</em> appear to be much more popular than their Japanese counterparts, and several films about gambling with <span class="noun" lang="ko-Latn">Hwatu</span> — most prominently the [<cite lang="ko-Latn">Tazza</cite>](https://en.wikipedia.org/wiki/Tazza:_The_High_Rollers) series (2006, 2014, 2019) — have been box-office successes.
 
 Image search results on Instagram (as of writing in 2021) for the hashtags [`#花札`](https://www.instagram.com/explore/tags/%E8%8A%B1%E6%9C%AD/) and [`#화투`](https://www.instagram.com/explore/tags/%ED%99%94%ED%88%AC/) showed about twice as many Korean-tagged images, despite Korea having only a third of the number of Instagram users that Japan has.[@JapaneseInstagramUsers][@KoreanInstagramUsers] The content of the images also gave many clues to the game’s popularity: Korean images often show games in progress, and many times being played for money, whereas Japanese images are often just of the cards themselves, focusing on their æsthetic value.
 
@@ -665,7 +665,7 @@ silver in various patterns.
 > The 5 Brights of the <span lang="ja-Latn">Echigo-bana</span> pattern, by <span class="noun" lang="ja-Latn">Ōishi Tengudō</span>.
 
 Some of the <span lang="ja-Latn">kasu</span> cards also carry short poems (<span
-lang="ja">短歌</span> <Pronounce pronouncer="akitomo" lang="ja-Latn" file="pronunciation_ja_短歌.mp3">tanka</Pronounce>). Poetry is a common sight on traditional Japanese art — as seen on the <span lang="ja-Latn">kachō-ga</span> prints above — and often provides more context to the images. The poems of the <span class="noun"
+lang="ja">短歌</span> <Pronounce pronouncer="akitomo" lang="ja-Latn" file="pronunciation_ja_短歌.mp3">tanka</Pronounce>). Poetry is a common sight on traditional Japanese art — as seen on the <span lang="ja-Latn">kachō-ga</span> prints above — and often provides more context to the images. The poems of the <span class="noun"
 lang="ja-Latn">Echigo-bana</span> will be examined in more detail below as part of examining the cards of the deck.
 ### <span class="noun" lang="ja-Latn">Echigo-kobana</span>
 
@@ -679,7 +679,7 @@ with very small cards measuring approximately 3&nbsp;cm × 4.5&nbsp;cm (1⅛″ 
 >
 > The 5 Brights of the <span lang="ja-Latn">Echigo-kobana</span> pattern, by <span class="noun" lang="ja-Latn">Ōishi Tengudō</span>.
 
-Because of the small size, there are no poems on this deck. However, it does contain four extra cards. Any special rules for the deck, including the use of these extra cards, are unknown — the manufacturer <span class="noun" lang="ja-Latn">Ōishi Tengudō</span> even includes a note with every deck sold asking for anyone who knows the rules to
+Because of the small size, there are no poems on this deck. However, it does contain four extra cards. Any special rules for the deck, including the use of these extra cards, are unknown — the manufacturer <span class="noun" lang="ja-Latn">Ōishi Tengudō</span> even includes a note with every deck sold asking for anyone who knows the rules to
 contact them!
 
 > [!figure]
@@ -742,7 +742,7 @@ examples of these can be found in the [article about new <span lang="ja-Latn" cl
 
 ## The Cards in Depth
 
-Firstly, a short note about the ordering of the deck: while nominally the cards start in ‘January’, at the time the deck was created Japan’s calendar was based upon the lunisolar Chinese calendar, which started in what is now February. This explains why ‘March’ is the month of the cherry blossom when — according to the current calendar — it should be April,[^peak] and why ‘August’ shows the full moon when the full moon festival (<span lang="ja">月見</span> <Pronounce pronouncer="skent" lang="ja-Latn" file="pronunciation_ja_月見.mp3">tsukimi</Pronounce>) actually falls in September–October.
+Firstly, a short note about the ordering of the deck: while nominally the cards start in ‘January’, at the time the deck was created Japan’s calendar was based upon the lunisolar Chinese calendar, which started in what is now February. This explains why ‘March’ is the month of the cherry blossom when — according to the current calendar — it should be April,[^peak] and why ‘August’ shows the full moon when the full moon festival (<span lang="ja">月見</span> <Pronounce pronouncer="skent" lang="ja-Latn" file="pronunciation_ja_月見.mp3">tsukimi</Pronounce>) actually falls in September–October.
 
 [^peak]: In Kyoto from the 11th to 13th centuries, the average peak of the cherry blossom season was April 17th.[@FourSeasons loc. 484]
 
@@ -1308,7 +1308,7 @@ This poem, which appears in full on the <span lang="ja-Latn">kasu</span> cards o
 >
 > The cards for June show peony flowers. There is one <span lang="ja-Latn">tane</span> card, one blue/purple <span lang="ja-Latn">tanzaku</span> card, and two <span lang="ja-Latn">kasu</span> cards.
 
-Tree peonies (<span lang="ja">牡丹</span> <Pronounce pronouncer="ryomasakamoto" lang="ja-Latn" file="pronunciation_ja_牡丹.mp3">botan</Pronounce>) mark the sixth month — large fragrant flowers which arrived late to Japan’s poetic tradition, imported from China in the 8th century.[@FlowersAndGardensOfJapan p. 159]
+Tree peonies (<span lang="ja">牡丹</span> <Pronounce pronouncer="ryomasakamoto" lang="ja-Latn" file="pronunciation_ja_牡丹.mp3">botan</Pronounce>) mark the sixth month — large fragrant flowers which arrived late to Japan’s poetic tradition, imported from China in the 8th century.[@FlowersAndGardensOfJapan p. 159]
 
 While in China the peony was revered as the ‘king of flowers’, in Japan it was considered to be almost _too_ bold for poetry. Those poems which do exist usually mention its striking colour, size, or Chinese origins.
 
@@ -1325,7 +1325,7 @@ A poem by one Kanchō (<span lang="ja">管鳥</span>, d. 1818) included in the c
 > a little Chinese[@PeonAndPeony]
 
 
-It is also known as the ‘queen of a hundred flowers’ (<span lang="ja">百花の王</span>) and often paired with the lion — the ‘king of a hundred beasts’ (<span lang="ja">百獣の王</span>). But on the cards, the peony is shown alongside a butterfly.
+It is also known as the ‘queen of a hundred flowers’ (<span lang="ja">百花の王</span>) and often paired with the lion — the ‘king of a hundred beasts’ (<span lang="ja">百獣の王</span>). But on the cards, the peony is shown alongside a butterfly.
 
 Ambivalence toward the flower persisted well into the Edo period. The poet [Kyoriku](https://en.wikipedia.org/wiki/Morikawa_Kyoriku)[^hyoroku] (<span lang="ja">許六</span>, a student of Bashō’s, d. 1715) wrote in a series of poems comparing flowers to women (1704):[@Kyoriku]
 
@@ -1420,7 +1420,7 @@ With the fall of these petals, the season of the peony ended, and we again retur
 >
 > One common species of bush clover in Japan is [<cite>Lespedeza thunbergii</cite>](https://en.wikipedia.org/wiki/Lespedeza_thunbergii), named after the Swedish botanist Carl Peter Thunberg who visited Japan from 1775–6. Oddly enough, Thunberg also collected some <span lang="ja-Latn">karuta</span> decks during his stay, and was probably the first European to take one back to Europe. His decks are now [in the Swedish Museum of Ethnography in Stockholm](http://collections.smvk.se/carlotta-em/web/object/1000639). (Thanks to Marcus Richert for pointing out this connection.)
 
-The seventh month is represented by bush clover (<span lang="ja">萩</span> <Pronounce pronouncer="strawberrybrown" lang="ja-Latn" file="pronunciation_ja_萩.mp3">hagi</Pronounce>). Players also nicknamed the cards ‘red bean’ (<span lang="ja">赤豆</span> <span lang="ja-Latn">akamame</span>/<span lang="ja">小豆</span> <Pronounce pronouncer="poyotan" lang="ja-Latn" file="pronunciation_ja_赤豆.mp3">azuki</Pronounce>) due to their imagery. Bush clover is very strongly associated with autumn — the Japanese character <span lang="ja">萩</span> is a composition of <span lang="ja">秋</span> ‘autumn’ and <span lang="ja">艹</span> (full form <span lang="ja">艸</span>) ‘grass’.
+The seventh month is represented by bush clover (<span lang="ja">萩</span> <Pronounce pronouncer="strawberrybrown" lang="ja-Latn" file="pronunciation_ja_萩.mp3">hagi</Pronounce>). Players also nicknamed the cards ‘red bean’ (<span lang="ja">赤豆</span> <span lang="ja-Latn">akamame</span>/<span lang="ja">小豆</span> <Pronounce pronouncer="poyotan" lang="ja-Latn" file="pronunciation_ja_赤豆.mp3">azuki</Pronounce>) due to their imagery. Bush clover is very strongly associated with autumn — the Japanese character <span lang="ja">萩</span> is a composition of <span lang="ja">秋</span> ‘autumn’ and <span lang="ja">艹</span> (full form <span lang="ja">艸</span>) ‘grass’.
 
 > [!figure]
 >
@@ -1812,7 +1812,7 @@ p. 318]
 
 The eleventh month is represented by willow (<span lang="ja">柳</span> <Pronounce pronouncer="akitomo" lang="ja-Latn" file="pronunciation_ja_柳.mp3">yanagi</Pronounce>); it is also often referred to as ‘rain’ (<span lang="ja">雨</span> <Pronounce pronouncer="strawberrybrown" lang="ja-Latn" file="pronunciation_ja_雨.mp3">ame</Pronounce>) or ‘drizzle’ (<span lang="ja"> 時雨</span> <Pronounce pronouncer="akitomo" lang="ja-Latn" file="pronunciation_ja_時雨.mp3">shigure</Pronounce>).
 
-These cards have a strange relationship with the other cards — in many games they have special powers, or they are valued lower than the cards of other months. For ex&shy;ample, the bright of November will often score less than the other four Brights, and in some games the “lightning card” has special powers, such as being able to match any other card.
+These cards have a strange relationship with the other cards — in many games they have special powers, or they are valued lower than the cards of other months. For ex&shy;ample, the bright of November will often score less than the other four Brights, and in some games the “lightning card” has special powers, such as being able to match any other card.
 
 > [!aside]
 >

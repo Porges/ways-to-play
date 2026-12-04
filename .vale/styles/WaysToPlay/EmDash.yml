@@ -1,0 +1,45 @@
+extends: existence
+message: "Use one hair space (U+200A) on each side of an em dash: replace '%s' with '%s'."
+level: error
+scope: raw
+nonword: true
+action:
+  name: replace
+  params:
+    - ' — '
+raw:
+  - '(?<!^[ \t]*>[^\r\n]*)(?<!\n[ \t]*>[^\r\n]*)(?<![\p{Z}\t])(?!\x{200A}—\x{200A}(?![\p{Z}\t]))[\p{Z}\t]*—[\p{Z}\t]*'
+tests:
+  - name: rejects other spacing
+    input: 'A — B.'
+    contains: "with ' — '"
+  - name: rejects missing spacing
+    input: 'A—B.'
+    contains: WaysToPlay.EmDash
+  - name: accepts one hair space on each side
+    input: 'A — B.'
+    absent: WaysToPlay.EmDash
+  - name: rejects extra hair spaces
+    input: 'A  —  B.'
+    contains: WaysToPlay.EmDash
+  - name: rejects extra spaces beside hair spaces
+    input: 'A  —  B.'
+    contains: "with ' — '"
+  - name: requires hair spaces inside curly quoted text
+    input: '“A — B.”'
+    contains: WaysToPlay.EmDash
+  - name: checks single-quoted text
+    input: '‘A — B.’'
+    contains: WaysToPlay.EmDash
+  - name: checks straight-quoted text
+    input: '"A — B."'
+    contains: WaysToPlay.EmDash
+  - name: exempts Markdown blockquotes
+    input: |
+      > A — B.
+    absent: WaysToPlay.EmDash
+  - name: exempts blockquotes after prose
+    input: |
+      Intro.
+      > A — B.
+    absent: WaysToPlay.EmDash

@@ -80,7 +80,7 @@ In 1999 the World Camelot Foundation (WCF) was formed by Michael Nolan to popula
 
 ## Basic Rules
 
-Across all the variations of Camelot, there are only two different pieces—the foot-soldier and the knight—and these pieces have the same powers of movement and capture in each game.
+Across all the variations of Camelot, there are only two different pieces — the foot-soldier and the knight — and these pieces have the same powers of movement and capture in each game.
 
 In each game, White moves first and the players take turns moving a single piece.
 

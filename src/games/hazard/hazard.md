@@ -8,7 +8,7 @@ linter-yaml-title-alias: Hazard
 ---
 # Hazard
 
-<span class="aka">Hazard</span> is a very old dice game — in fact, it was the name of the game before the word “hazard” meant anything else in English, and the modern meaning of the word is derived from the <em>hazardous</em> nature of the game.[^names]
+<span class="aka">Hazard</span> is a very old dice game — in fact, it was the name of the game before the word “hazard” meant anything else in English, and the modern meaning of the word is derived from the <em>hazardous</em> nature of the game.[^names]
 
 [^names]: It has also been spelled with many variations, e.g. <span class="aka">Hasard</span>, <span class="aka">Hassard</span>, <span class="aka">Hassarde</span>, or <span class="aka">Hazzard</span>.
 

@@ -311,9 +311,9 @@ This deck was designed by Korean design firm Utmost, and was first [crowdfunded
 on wadiz](https://www.wadiz.kr/web/campaign/detail/21803). The name is a
 reversal of the standard Korean name <span class="noun" lang="ko-Latn">Hwatu</span> (<span
 lang="ko">화투</span>). There are several editions of the deck
-available — <strong>[v2](http://utmost.co.kr/portfolio/flower-war/)</strong>
+available — <strong>[v2](http://utmost.co.kr/portfolio/flower-war/)</strong>
 (2018) and <strong>[v3](http://utmost.co.kr/portfolio/flowerwar2020/)</strong>
-(2020) (“v1” appears to have been a small or private printing) — and each
+(2020) (“v1” appears to have been a small or private printing) — and each
 features different art based on traditional Korean art styles. The cards are
 much larger than those in a standard deck, and are made of plastic like other
 Korean decks.

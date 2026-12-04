@@ -561,7 +561,7 @@ Cock and Hen Fight
 Hide-and-seek games:
 <ul class="columnarr">
 <li>
-I Spy—Spit in your Eye
+I Spy — Spit in your Eye
 </li>
 <li>
 Point

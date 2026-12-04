@@ -25,7 +25,7 @@ From Wikipedia. Need references.
 | Argentinian | 8×8 or 10×10 | 12 or 15 | V | Long, stop after | Max number, kings | White | No |
 | Thai | 8×8 | 8 | V | Long, stop after | Mandatary | Black | Yes | Pieces removed instantly |
 | German | 8×8 | 12 | V | Long, stop after | Mandatory | Black | Yes |
-| Turkish | 8×8 | 16 | + | | Max number | White | — | quite different!
+| Turkish | 8×8 | 16 | + | | Max number | White | ⸺ | quite different!
 | Myanmar | 8×8 | 12 | V | Long | Max number | White | ? | 
 | Tanzanian | 8×8 | 12 | V | Long | Mandatory | ? | Yes |
 | Polish <br/> International | 10×10 | 20 | X | Long | Max | White | Yes | Promote only when stopped on end rank

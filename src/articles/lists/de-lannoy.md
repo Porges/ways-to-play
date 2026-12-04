@@ -9,7 +9,7 @@ linter-yaml-title-alias: Jean de Lannoy (1464)
 
 # Jean de Lannoy (1464)
 
-In 1464, <a href="https://en.wikipedia.org/wiki/Jean_de_Lannoy">Jean de Lannoy</a> (1410–1493) — a nobleman from Lannoy, in what was then the Holy Roman Empire but now is part of northern France — wrote a series of letters to his newly-born son, in the fear that he would die before he was able to educate him personally.[@LesLettresDuSeigneurDeLannoy1856]
+In 1464, <a href="https://en.wikipedia.org/wiki/Jean_de_Lannoy">Jean de Lannoy</a> (1410–1493) — a nobleman from Lannoy, in what was then the Holy Roman Empire but now is part of northern France — wrote a series of letters to his newly-born son, in the fear that he would die before he was able to educate him personally.[@LesLettresDuSeigneurDeLannoy1856]
 
 In one letter he warns against the dangers of games, usefully providing a list of games that were popular at the time:[@LesLettresDuSeigneurDeLannoy p. 241]
 
@@ -45,4 +45,4 @@ The games mentioned are:
     - <span lang="fr">gobelet</span>[^treygobet]
     - <span lang="fr">nycque nocque</span>
 
-[^treygobet]: Maybe this is “treygobet”? The OED has: “?1565: <cite>Enterlude of Youth</cite> sig. C.iii — Syr I can teache you to play at the dice At the quenes game and at the Iryshe The Treygobet and the hasarde also And many other games mo.”
+[^treygobet]: Maybe this is “treygobet”? The OED has: “?1565: <cite>Enterlude of Youth</cite> sig. C.iii — Syr I can teache you to play at the dice At the quenes game and at the Iryshe The Treygobet and the hasarde also And many other games mo.”

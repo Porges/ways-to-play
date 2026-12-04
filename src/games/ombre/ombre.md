@@ -27,9 +27,9 @@ In France, the @JeuDeLHombre_1674 was published in 1674, and then reprinted in r
 
 [^fn1]: A later edition is available online: @BaptisteTheatrum7 [p. 301].
 
-All of these early sources agree that the game was originally from Spain. However, there are no Spanish rulebooks konwn from this early period aside from one book published in 1669.[@OmbreEtLumiere2 p. 10] This book — entitled <cite lang="es">Leyes, y Constituciones del juego del Hombre, compuestas, y aora nuevamente recopiladas por el Doctor Benedicto Clauco</cite> (<cite>Laws, and Constitutions of the Game of Hombre, composed, and now newly compiled by Doctor Benedicto Clauco</cite>) — appears to interpolate commentary with the contents of an earlier book published in 1631, of which no extant copies are known.[@OmbreEtLumiere2 p. 11] However, it only includes rules only for the four-player version of the game, which de Luca would describe as the ‘primitive’ form in 1671.
+All of these early sources agree that the game was originally from Spain. However, there are no Spanish rulebooks konwn from this early period aside from one book published in 1669.[@OmbreEtLumiere2 p. 10] This book — entitled <cite lang="es">Leyes, y Constituciones del juego del Hombre, compuestas, y aora nuevamente recopiladas por el Doctor Benedicto Clauco</cite> (<cite>Laws, and Constitutions of the Game of Hombre, composed, and now newly compiled by Doctor Benedicto Clauco</cite>) — appears to interpolate commentary with the contents of an earlier book published in 1631, of which no extant copies are known.[@OmbreEtLumiere2 p. 11] However, it only includes rules only for the four-player version of the game, which de Luca would describe as the ‘primitive’ form in 1671.
 
-Somewhat ironically, Quadrille — a later four-player development of Ombre — would eclipse Ombre, until the arrival of Whist, which took Quadrille’s place.[@ObservationsOnTheAntiquityOfCardPlaying p. 145]
+Somewhat ironically, Quadrille — a later four-player development of Ombre — would eclipse Ombre, until the arrival of Whist, which took Quadrille’s place.[@ObservationsOnTheAntiquityOfCardPlaying p. 145]
 
 ## Play
 

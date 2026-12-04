@@ -20,7 +20,7 @@ A rhyme recited by the winner was:
 
 ## History
 
-In 1603 [Samuel Harsnett](https://en.wikipedia.org/wiki/Samuel_Harsnett) (1561–1631) — at the time archdeacon of Essex — listed it as “my sow hath pigd” amongst several other ‘Christmas games’ in his <cite>Declaration of Egregious Popish Impostures</cite>.[@PopishImpostures p. 116]
+In 1603 [Samuel Harsnett](https://en.wikipedia.org/wiki/Samuel_Harsnett) (1561–1631) — at the time archdeacon of Essex — listed it as “my sow hath pigd” amongst several other ‘Christmas games’ in his <cite>Declaration of Egregious Popish Impostures</cite>.[@PopishImpostures p. 116]
 
 > [!todo]
 >

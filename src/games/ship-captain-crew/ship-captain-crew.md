@@ -19,7 +19,7 @@ linter-yaml-title-alias: "Ship, Captain, and Crew"
 
 There are a few similar games that go under the same name, but the main goal is always to roll a Ship (<Dice>6</Dice>), Captain (<Dice>5</Dice>), and Crew (<Dice>4</Dice>), in that order.
 
-Sometimes it is called <span class="aka">Ship, Captain, Mate, and Crew</span> — where the Mate is the <Dice>4</Dice>, and the remaining two dice are the Crew. Other recorded names are <span class="aka">Mariner</span>, <span class="aka">Battleship</span>, or <span class="aka">Destroyers</span>.[@ScarneOnDice p. 364] All of these names, for whatever reason, are nautical!
+Sometimes it is called <span class="aka">Ship, Captain, Mate, and Crew</span> — where the Mate is the <Dice>4</Dice>, and the remaining two dice are the Crew. Other recorded names are <span class="aka">Mariner</span>, <span class="aka">Battleship</span>, or <span class="aka">Destroyers</span>.[@ScarneOnDice p. 364] All of these names, for whatever reason, are nautical!
 
 The oldest record I have found of the game is from 1937, where it is mentioned as being played in Mexico.[@MexicoAroundMe p. 25] It seems to have been popular on the West Coast of the USA in the 1970s.[^fn0]
 

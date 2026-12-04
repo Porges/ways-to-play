@@ -1,0 +1,40 @@
+extends: existence
+message: "Remove the language markup from a span containing only whitespace or punctuation: replace '%s' with '%s'."
+level: error
+scope: raw
+nonword: true
+action:
+  name: edit
+  params:
+    - [regex, '(?i)^(<span(?:\s+[\w:.-]+(?:\s*=\s*(?:"[^"]*"|''[^'']*''|[^\s"''=<>`]+))?)*?)\s+lang\s*=\s*(?:"[^"]*"|''[^'']*''|[^\s"''=<>`]+)', '$1']
+    - [regex, '(?is)^<span\s*>([\p{P}](?:[\p{P}\p{Z}\t\r\n]*[\p{P}])?)?</span\s*>$', '$1']
+raw:
+  - '(?i)<span(?=(?:\s+[\w:.-]+(?:\s*=\s*(?:"[^"]*"|''[^'']*''|[^\s"''=<>`]+))?)*\s+lang\s*=)(?:\s+[\w:.-]+(?:\s*=\s*(?:"[^"]*"|''[^'']*''|[^\s"''=<>`]+))?)*\s*>[\p{P}\p{Z}\t\r\n]*</span\s*>'
+tests:
+  - name: rejects punctuation-only language spans
+    input: '<span lang="es"> — </span>'
+    contains: WaysToPlay.EmptyLanguageSpan
+  - name: rejects empty language spans
+    input: '<span lang="zh"></span>'
+    contains: "with ''"
+  - name: rejects whitespace-only language spans
+    input: "<span lang='es'> \n </span>"
+    contains: WaysToPlay.EmptyLanguageSpan
+  - name: rejects language spans with other attributes
+    input: '<span class="example" lang=es>?</span>'
+    contains: "with '<span class=\"example\">?</span>'"
+  - name: preserves attribute values containing language-like text
+    input: '<span title=" lang=es" lang="fr">?</span>'
+    contains: "with '<span title=\" lang=es\">?</span>'"
+  - name: preserves whitespace around punctuation
+    input: '<span lang="fr"> ? </span>'
+    contains: "with '<span> ? </span>'"
+  - name: accepts language spans containing text
+    input: '<span lang="es">¡Hola!</span>'
+    absent: WaysToPlay.EmptyLanguageSpan
+  - name: accepts punctuation spans without a language
+    input: '<span class="example">?</span>'
+    absent: WaysToPlay.EmptyLanguageSpan
+  - name: does not mistake an attribute value for a language attribute
+    input: '<span title=" lang=es">?</span>'
+    absent: WaysToPlay.EmptyLanguageSpan

@@ -532,7 +532,7 @@ $12,500\
 36.40%
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 17.46%
@@ -551,7 +551,7 @@ $12,500\
 </table>
 </div>
 
-The trend over time has been to increase the payouts on the higher end, which makes the game more attractive to players while not unduly affecting the house margin — as long as the house has sufficient capital to avoid going bankrupt when a player hits a big win. Aggregate payout limits are also used to prevent such an occurrence; for example, a casino might advertise a $50,000 limit, which is the maximum combined winnings that players can win on any single game (bigger winners being paid out first).
+The trend over time has been to increase the payouts on the higher end, which makes the game more attractive to players while not unduly affecting the house margin — as long as the house has sufficient capital to avoid going bankrupt when a player hits a big win. Aggregate payout limits are also used to prevent such an occurrence; for example, a casino might advertise a $50,000 limit, which is the maximum combined winnings that players can win on any single game (bigger winners being paid out first).
 
 ## Spread to other countries
 
@@ -792,7 +792,7 @@ verse upon the topic:[@HeatherAndFern p. 56]
 > But we cannot attend to our own dirty dubs\
 > &emsp;&emsp;While we’re preaching reform—out in China.
 
-The decision of this case, wherein the Chief Justice mentioned — [<span lang="la">obiter dictum</span>](https://en.wikipedia.org/wiki/Obiter_dictum) — that pakapoo was defined by the Act as a “game of chance” and not a lottery,[@JoeQuickVCox] was to have a lasting effect on other cases. In 1903 a case in the Magistrate’s Court was dismissed on the basis that pakapoo was a game of chance, and not a lottery;[@PakAPooNotALottery] taken at face value, the Act stated that games of chance were only illegal if played in public places.
+The decision of this case, wherein the Chief Justice mentioned — [<span lang="la">obiter dictum</span>](https://en.wikipedia.org/wiki/Obiter_dictum) — that pakapoo was defined by the Act as a “game of chance” and not a lottery,[@JoeQuickVCox] was to have a lasting effect on other cases. In 1903 a case in the Magistrate’s Court was dismissed on the basis that pakapoo was a game of chance, and not a lottery;[@PakAPooNotALottery] taken at face value, the Act stated that games of chance were only illegal if played in public places.
 
 > [!figure]
 >
@@ -807,7 +807,7 @@ The decision of this case, wherein the Chief Justice mentioned — [<span la
 >
 > Two men in the “Southern Bank” on Walker Street in Dunedin, 1904.
 
-With the game seeming to be on the verge of becoming legal, in 1904, the “Gaming and Lotteries Act Amendment Bill” was introduced to parliament by [James McGowan.](https://en.wikipedia.org/wiki/James_McGowan_(politician)) The bill sought — among other things — to declare pakapoo a lottery, and thus ban it outright. By the reception of this bill in the newspapers, it is clear that this was felt to be inconsistent with laws governing games played by Europeans:
+With the game seeming to be on the verge of becoming legal, in 1904, the “Gaming and Lotteries Act Amendment Bill” was introduced to parliament by [James McGowan.](https://en.wikipedia.org/wiki/James_McGowan_(politician)) The bill sought — among other things — to declare pakapoo a lottery, and thus ban it outright. By the reception of this bill in the newspapers, it is clear that this was felt to be inconsistent with laws governing games played by Europeans:
 
 > For a country which not only countenances the
 > [totalisator,](https://en.wikipedia.org/wiki/Parimutuel_betting) but also
@@ -870,7 +870,7 @@ In any case, McGowan’s 1904 bill was subsequently withdrawn and this version o
 
 Only a year later, in 1905, the Supreme Court again heard a case regarding Pak-A-Poo (<cite>Lee Sun v. Daniel Conolly</cite>),[@LeeSunVDanielConolly] and this time [Justice Williams](https://en.wikipedia.org/wiki/Joshua_Williams) determined that not only was Pak-A-Poo a game of chance, but it was *also* a lottery, and therefore illegal.[^rivals]
 
-[^rivals]: Apparently Williams and Stout were pro&shy;fes&shy;sion&shy;al rivals — Williams had been passed over when Stout was selected as Chief Justice — and I am tempted to wonder if this had some part to play in the overruling of the earlier <span lang="la">obiter dictum</span>.
+[^rivals]: Apparently Williams and Stout were pro&shy;fes&shy;sion&shy;al rivals — Williams had been passed over when Stout was selected as Chief Justice — and I am tempted to wonder if this had some part to play in the overruling of the earlier <span lang="la">obiter dictum</span>.
 
 Finally, in 1907, the Gaming and Lotteries Act Amendment Act was passed, which declared *all* games of chance to be explicitly unlawful. The game was to remain illegal until the passage of a new Gaming and Lotteries Act in 1977.
 
@@ -898,7 +898,7 @@ Even after all gambling was made illegal, protests were made about the inequal a
 
 Now that we are able to look back with the benefit of time and more sources, it is clear that, despite lurid newspaper and magazine reports of pakapoo dens and the supposed conditions thereof, the pakapoo shops functioned not only as a gambling house but as a meeting-place with a convivial atmosphere, providing a safe ‘third place’ for Chinese (men, at least) to gather, catch up on news from home, drink tea, and eat.[@RepresentingHainingStreet1 p. 52, 62] Interviews with ex-police officers indicate that they thought it a “clean and well-run game”, and only raided the game when specific complaints had been made.[@RepresentingHainingStreet1 p. 59]
 
-During the remainder of the 20th century, pakapoo slowly dropped out of the public eye. I am not aware of any current use of the game — although it is now legal. Despite this disappearance, it was to have ongoing influence upon New Zealand: [Allan Highet,](https://en.wikipedia.org/wiki/Allan_Highet) who was responsible for early attempts to introduce Lotto as a government minister, had gained his appetite for gambling by purchasing pakapoo tickets in Haining Street during the 1930s.[@OnARoll p. 247]
+During the remainder of the 20th century, pakapoo slowly dropped out of the public eye. I am not aware of any current use of the game — although it is now legal. Despite this disappearance, it was to have ongoing influence upon New Zealand: [Allan Highet,](https://en.wikipedia.org/wiki/Allan_Highet) who was responsible for early attempts to introduce Lotto as a government minister, had gained his appetite for gambling by purchasing pakapoo tickets in Haining Street during the 1930s.[@OnARoll p. 247]
 
 ### In the United Kingdom
 
@@ -909,7 +909,7 @@ During the remainder of the 20th century, pakapoo slowly dropped out of the publ
 
 Pak-a-pu seems to have reached London later than the other locations discussed here; it doesn’t begin to appear in the newspaper until the early 1920s. Even as late as 1924 it is described as a “new gambling game”.[@NewGamblingGame1924]
 
-More evidence for this is that, although Fan-Tan is a feature of several stories in Thomas Burke’s 1917 collection @LimehouseNights — set in Limehouse, London’s main Chinese community at the time — Pak-a-pu is not, but it does make an appearance in his short story “The Yellow Box” which was first published in 1938.
+More evidence for this is that, although Fan-Tan is a feature of several stories in Thomas Burke’s 1917 collection @LimehouseNights — set in Limehouse, London’s main Chinese community at the time — Pak-a-pu is not, but it does make an appearance in his short story “The Yellow Box” which was first published in 1938.
 
 ### In South Africa
 
@@ -923,7 +923,7 @@ there were more than 15 pigeon lotteries operating in Vancouver.[@BettingOnEmpir
 
 ## Globalization, or Kenoization
 
-While the Chinese game faced suppression around the Pacific, American casino and game operators saw an opportunity. The “Chinese lottery” was to become Europeanized — and therefore, acceptable — through its adoption and development by white Americans in the early 20th century. By divorcing the game from its origins, they could capitalize on a proven format while avoiding the stigma attached to “Chinese” games.
+While the Chinese game faced suppression around the Pacific, American casino and game operators saw an opportunity. The “Chinese lottery” was to become Europeanized — and therefore, acceptable — through its adoption and development by white Americans in the early 20th century. By divorcing the game from its origins, they could capitalize on a proven format while avoiding the stigma attached to “Chinese” games.
 
 It is probable that there were many such attempts to adapt the game by both Chinese and Americans looking to popularize it,[^eugene] but here I recount what appears to be the main thread of popularization which led to widespread commercial implementation of Keno.
 
@@ -946,7 +946,7 @@ In the early 20th century, versions of the “Chinese lottery” were being play
 
 [^crowngame]: A court case from 1948 shows that at the Crown the adapted game, using numbers, was at that time known as “the Crown Game” or the “Crown [punchboard](https://en.wikipedia.org/wiki/Punchboard) game”,[@StatevCrownCigarStore] but it was clearly derived from the “Chinese lottery”.
 
-[^brothers]: Some sources give the name as “Frances”. The Lyden brothers — Joseph Michael (1899–1982)[@JosephMichaelLyden] and Francis — were Irish immigrants who had inherited the store from their step-father.[@LydenBrothers]
+[^brothers]: Some sources give the name as “Frances”. The Lyden brothers — Joseph Michael (1899–1982)[@JosephMichaelLyden] and Francis — were Irish immigrants who had inherited the store from their step-father.[@LydenBrothers]
 
 These Butte games were routinely shut down by the police, but in 1931 Nevada legalized gambling by passing [Assembly Bill No. 98](https://www.leg.state.nv.us/Statutes/35th1931/Stats193102.html#Stats193102page165) (popularly known as the “Wide Open Gambling Bill”). The bill explicitly legalized “keno”, as long as the person running the game had procured a license to do so. It is worth noting, given the ongoing theme of anti-Chinese discrimination here, that these licenses were only available to US citizens, and ‘aliens’ were not allowed to even _operate_ a licensed game.[^egregious]
 
@@ -1098,11 +1098,11 @@ The racehorse version of the game died out some time in the mid 1950s.[@EveryLig
 
 ## Keno
 
-Modern Keno is much the same game as the Chinese lottery: the players select their numbers, the numbers are drawn and displayed — nowadays on an electronic ‘flashboard’ — and any winning bets are paid out.
+Modern Keno is much the same game as the Chinese lottery: the players select their numbers, the numbers are drawn and displayed — nowadays on an electronic ‘flashboard’ — and any winning bets are paid out.
 
 ### Catches, Spots, & Ways
 
-In modern parlance the traditional ticket would be called a 10-**spot** ticket, as ten numbers were chosen. Many casinos or other operators allow players to choose 1-spot to 10- or 15-spot tickets, or even higher — some offer 20-spot tickets.
+In modern parlance the traditional ticket would be called a 10-**spot** ticket, as ten numbers were chosen. Many casinos or other operators allow players to choose 1-spot to 10- or 15-spot tickets, or even higher — some offer 20-spot tickets.
 
 The payoff tables vary depending on the number of spots chosen and are usually arranged by the number of **catches**: that is, numbers chosen that match the drawn numbers.
 
@@ -1140,4 +1140,4 @@ There are many other Keno variants which are invented on a month-by-month basis 
 >
 > A modern non-casino Keno ticket, as used in New Zealand.
 
-Keno is also run as a large-scale operation by lotteries operators. In this form of the game, only ‘straight’ tickets may be played — due to the number of different ways a ticket may be marked, the job of the ticket writers is highly skilled and not easily constrained to a computerizable form.
+Keno is also run as a large-scale operation by lotteries operators. In this form of the game, only ‘straight’ tickets may be played — due to the number of different ways a ticket may be marked, the job of the ticket writers is highly skilled and not easily constrained to a computerizable form.

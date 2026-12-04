@@ -10,7 +10,7 @@ date modified: 2024-12-23
 
 <span class="aka">All-Fours</span> is a very old English card game for two players, dating from about the 16th century. It also spread throughout the United States, becoming a common game amongst African-Americans, and is now considered the ‘national game’ of <a href="https://en.wikipedia.org/wiki/Trinidad_and_Tobago">Trinidad and Tobago</a>, where it is known as <span class="aka">Old Sledge</span> or <span class="aka">Seven-Up</span>[@AmericanCardPlayer p. 121]
 
-Writing in 1866, William Brisbane Disk stated that it was “useless to inquire into the origin of this game”[@AmericanCardPlayer p. 121] — nevertheless, we shall try.
+Writing in 1866, William Brisbane Disk stated that it was “useless to inquire into the origin of this game”[@AmericanCardPlayer p. 121] — nevertheless, we shall try.
 
 Mentioned in Cotton's @Erotopolis [109]; the name is understood to be sexual.[@SexualShakespeare1 14]
 

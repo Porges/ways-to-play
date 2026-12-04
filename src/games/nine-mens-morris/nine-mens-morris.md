@@ -13,7 +13,7 @@ aliases: [Nine Men’s Morris]
 linter-yaml-title-alias: Nine Men’s Morris
 ---
 # Nine Men’s Morris
-Nine Men’s Morris is an ancient [mill game](articles/families/mill-games/mill-games.md)  dating at least from Roman times. It is the most prominent of all the mill games, played all around the world, but particularly in central European countries. Other variations of the game — such as [Shax](games/shax/shax.md) or [Morabaraba](games/morabaraba/morabaraba.md) — are also played in several African countries.
+Nine Men’s Morris is an ancient [mill game](articles/families/mill-games/mill-games.md)  dating at least from Roman times. It is the most prominent of all the mill games, played all around the world, but particularly in central European countries. Other variations of the game — such as [Shax](games/shax/shax.md) or [Morabaraba](games/morabaraba/morabaraba.md) — are also played in several African countries.
 
 In addition to being a game, the board itself was used as some kind of talisman or symbol; @MerylsBoardEnigma [p. 330] collects nearly a thousand examples of inscribed mill boards from around the world. Many of these are in vertical positions on walls where they could not possibly have been used for games, and their purpose is at the moment not well understood.
 
@@ -95,7 +95,7 @@ When played on a board with diagonals, mills are not usually permitted to be mad
 > >
 > > A board carved on the capital of the Athenian trophy (or tropaion, <span lang="el">τρόπαιον</span>) from Marathon, which was constructed some time after 490 <abbr>BCE</abbr> but destroyed at a later date. An image of the board carved on the decapitated capital <span lang="la">in situ</span> can be seen in @MarathonMonument [plate 32].
 
-The game dates from at least the late Roman Empire or Byzantine period, and at the moment we do not have solid evidence for an earlier date.[@GamesGreekAndRoman p. 3] Earlier dates have often been proposed based upon the existence of boards carved on ancient monuments such as the Ramesseum[@AncientEgyptiansAtPlay p. 144] and the Mortuary Temple of Seti I at Qurna,[@AncientCeylon p. 644] but these are not able to be dated definitively—the monument only provides an _earliest possible_ date.[^fn0]
+The game dates from at least the late Roman Empire or Byzantine period, and at the moment we do not have solid evidence for an earlier date.[@GamesGreekAndRoman p. 3] Earlier dates have often been proposed based upon the existence of boards carved on ancient monuments such as the Ramesseum[@AncientEgyptiansAtPlay p. 144] and the Mortuary Temple of Seti I at Qurna,[@AncientCeylon p. 644] but these are not able to be dated definitively — the monument only provides an _earliest possible_ date.[^fn0]
 
 [^villa]: @RamatHanadiv [p. 227] describes a board found in a Byzantine villa in <span lang="he">חורבת עקב</span> (<span class="noun" lang="he-Latn">Ḥorvat ʿAqav</span>), dated 400–600&nbsp;<abbr>CE</abbr>, while a cache of gaming boards found in a Roman fort at <span class="noun" lang="ar-Latn">Abu Sha’ar</span> that was abandoned in the late 4th century contained no mills boards.[@RomanGameBoards]
 
@@ -129,7 +129,7 @@ game.[@BoardGamesInBoatBurials p. 441]
 > Sketch and photograph of the board from the Gokstad ship.
 
 
-One of the earliest written references to the game is in the 10th century [<cite lang="ar-Latn">Kitāb al-Aghānī</cite>](https://en.wikipedia.org/wiki/Kitab_al-Aghani) (<cite lang="ar"><bdi>كتاب الأغاني</bdi></cite>, ‘book of songs’), a large collection of poems and stories assembled by [<span class="noun" lang="ar-Latn">ʾAbū l-Faraj al-Iṣfahānī</span>](https://en.wikipedia.org/wiki/Abu_al-Faraj_al-Isfahani) (<span lang="ar"><bdi>أبو الفرج الأصفهاني</bdi></span>, 897–967). One story describes a club from the time of the poet <span class="noun" lang="ar-Latn">al-Aḥwaṣ</span> (<span lang="ar"><bdi>الأحوص</bdi></span>, 660–724), along with the board games it held for the use of its members.  According to the book, they could play <span lang="ar-Latn">shiṭranj</span> (<span lang="ar"><bdi>شطرنج</bdi></span>, chess), <span lang="ar-Latn">nard</span> (<span lang="ar">نرد</span>), or — most importantly here — <span lang="ar-Latn">qirq</span> (<span lang="ar"><bdi>قرق</bdi></span>, morris).[@GamblingInIslam p. 481] The derivation of the name <span lang="ar-Latn">qirq</span> (<span lang="ar">قِرْقٌ</span>) is uncertain,[^fn1] but it is apparently not originally an Arabic word.[@Murray2 p. 37][^fn2]
+One of the earliest written references to the game is in the 10th century [<cite lang="ar-Latn">Kitāb al-Aghānī</cite>](https://en.wikipedia.org/wiki/Kitab_al-Aghani) (<cite lang="ar"><bdi>كتاب الأغاني</bdi></cite>, ‘book of songs’), a large collection of poems and stories assembled by [<span class="noun" lang="ar-Latn">ʾAbū l-Faraj al-Iṣfahānī</span>](https://en.wikipedia.org/wiki/Abu_al-Faraj_al-Isfahani) (<span lang="ar"><bdi>أبو الفرج الأصفهاني</bdi></span>, 897–967). One story describes a club from the time of the poet <span class="noun" lang="ar-Latn">al-Aḥwaṣ</span> (<span lang="ar"><bdi>الأحوص</bdi></span>, 660–724), along with the board games it held for the use of its members.  According to the book, they could play <span lang="ar-Latn">shiṭranj</span> (<span lang="ar"><bdi>شطرنج</bdi></span>, chess), <span lang="ar-Latn">nard</span> (<span lang="ar">نرد</span>), or — most importantly here — <span lang="ar-Latn">qirq</span> (<span lang="ar"><bdi>قرق</bdi></span>, morris).[@GamblingInIslam p. 481] The derivation of the name <span lang="ar-Latn">qirq</span> (<span lang="ar">قِرْقٌ</span>) is uncertain,[^fn1] but it is apparently not originally an Arabic word.[@Murray2 p. 37][^fn2]
 
 [^fn1]: It may also be related to the Geʽez word <span lang="gez">ቀርቂስ</span>[@LexiconLinguaeAethiopicae pp. 424–5] (<span lang="gez-Latn">qarqis</span>), referring to various games,[@ComparativeGeez p. 443] or the (Ottoman) Turkish <span lang="ota">قرق</span>/<span lang="tr">kırk</span> ‘forty (=many)’.[@DictionnaireTurcFrançais2 p. 989]
 
@@ -187,7 +187,7 @@ and 1147 <abbr>CE</abbr>[@TheRuleOfTheTemplars p. 12]), as the only board game a
 to be played by Templar brothers. It is possible that the order picked up the
 game through their contact with the Arabic-speaking world:[^chateau]
 
-[^chateau]: Indeed, a board has been found inscribed upon a stone in [<span class="noun" lang="fr">Château Pèrelin</span>](https://en.wikipedia.org/wiki/Ch%C3%A2teau_P%C3%A8lerin), a fortress constructed by the Templars in what is now Israel — although it could have been placed there any time since the fortress was built.[@AtlitCastle p. 60]
+[^chateau]: Indeed, a board has been found inscribed upon a stone in [<span class="noun" lang="fr">Château Pèrelin</span>](https://en.wikipedia.org/wiki/Ch%C3%A2teau_P%C3%A8lerin), a fortress constructed by the Templars in what is now Israel — although it could have been placed there any time since the fortress was built.[@AtlitCastle p. 60]
 
 > [!multi]
 >
@@ -203,7 +203,7 @@ game through their contact with the Arabic-speaking world:[^chateau]
 > pleasure without placing wagers. No brother should play chess, backgammon, or
 > <span lang="fr">eschaçons</span> [an unknown game].[@TheRuleOfTheTemplars p. 90]
 
-It is unclear _why_ mill games were permitted by the Templars, but, reading the rest of the passage (not quoted above), the intent of the Rule seems to be to prevent playing games for money — bets were allowed to be placed on games, but only with worthless items such as wooden tent pegs. Viewed in this light, perhaps mill games were considered less susceptible to gambling, and therefore permissible.
+It is unclear _why_ mill games were permitted by the Templars, but, reading the rest of the passage (not quoted above), the intent of the Rule seems to be to prevent playing games for money — bets were allowed to be placed on games, but only with worthless items such as wooden tent pegs. Viewed in this light, perhaps mill games were considered less susceptible to gambling, and therefore permissible.
 
 > [!todo]
 >
@@ -278,7 +278,7 @@ played by the nobility, and suitable for men and women to play together:
 > A woman and a man playing Nine Men’s Morris together, miniature from a copy of the <cite>Romance of Alexander</cite> (produced 1338–44).
 
 The previous scene is in stark contrast to this German woodcut by Hans Weiditz
-from @Trostspiegel [p. 24] — a version of Petrarch’s <cite>De remediis utriusque
+from @Trostspiegel [p. 24] — a version of Petrarch’s <cite>De remediis utriusque
 fortunae</cite> published some 200 years later in 1572. In this image we can see
 Chess being played by nobles and Backgammon by ordinary men, but Nine Men’s
 Morris is evidently only suitable to be played by monkeys:
@@ -298,7 +298,7 @@ Morris is evidently only suitable to be played by monkeys:
 > ```
 >
 
-The board with diagonals seems to appear first in Arabic sources;[@Murray2 p. 43] it is shown — as the only drawing — in the famous <span class="noun" lang="ar-Latn">al-Qamūs al-Muḥīṭ</span> dictionary (<cite lang="ar">القاموس المحيط</cite>, ‘The Surrounding Ocean’) of [<span class="noun" lang="fa-Latn">Fairūzābādī</span>](https://en.wikipedia.org/wiki/Fairuzabadi) (<span lang="fa"><bdi>فیروزآبادی</bdi></span>, 1329–1414), published at the start of the 15th century.[@alQamus]
+The board with diagonals seems to appear first in Arabic sources;[@Murray2 p. 43] it is shown — as the only drawing — in the famous <span class="noun" lang="ar-Latn">al-Qamūs al-Muḥīṭ</span> dictionary (<cite lang="ar">القاموس المحيط</cite>, ‘The Surrounding Ocean’) of [<span class="noun" lang="fa-Latn">Fairūzābādī</span>](https://en.wikipedia.org/wiki/Fairuzabadi) (<span lang="fa"><bdi>فیروزآبادی</bdi></span>, 1329–1414), published at the start of the 15th century.[@alQamus]
 
 In China the game is mentioned by the Ming Dynasty author <span lang="cmn-Latn-pinyin" class="noun">Xiè Zhàozhè</span> (<span lang="zh" class="noun">谢肇淛</span>, 1567–1624 <abbr>CE</abbr>) in his <cite>Five Assorted Offerings</cite> (<cite lang="zh">五杂组</cite>),[@MerelsChina] and game-boards (almost entirely of the ‘diagonals’ type) have been found in China, starting from boards dated to the 8–9th centuries in the [Uighur Khaganate](https://en.wikipedia.org/wiki/Uyghur_Khaganate) in what is now Mongolia, to the Balhae kingdom in the 9–10th centuries, and eventually spreading throughout the rest of China through the Liao/Song, then Jin and Yuan dynasties (10–14th centuries). It seems probable that the game reached China through the Silk Roads from the Middle East.[@MerelsChina]
 
@@ -316,7 +316,7 @@ In China the game is mentioned by the Ming Dynasty author <span lang="cmn-Latn-p
 >
 > The entry for “<span lang="ar">القَرْقُ</span>” in the <span class="noun" lang="ar-Latn">Qamūs</span>. The game is here identified with <span lang="ar-Latn">suddar</span>.
 
-In later English history the game developed an association with rusticity, often mentioned as a game played by shepherds. In such guise it famously appears — albeit relocated in time and place to a fictional ancient Athens — in Shakespeare’s [<cite>A Midsummer Night’s Dream</cite>](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (<abbr title="circa">c.</abbr> 1595), where, thanks to a feud between Titania and Oberon (queen and king of the fairies), the natural state of the countryside is upended, and:
+In later English history the game developed an association with rusticity, often mentioned as a game played by shepherds. In such guise it famously appears — albeit relocated in time and place to a fictional ancient Athens — in Shakespeare’s [<cite>A Midsummer Night’s Dream</cite>](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (<abbr title="circa">c.</abbr> 1595), where, thanks to a feud between Titania and Oberon (queen and king of the fairies), the natural state of the countryside is upended, and:
 
 > The ox hath therefore stretch’d his yoke in vain,\
 > The ploughman lost his sweat, and the green corn\

@@ -139,7 +139,6 @@ Win
   <Dice type="chinese">==5</Dice>
   </th>
   <td>
-  <span lang="zh"></span>
   </td>
   <td>
   </td>
@@ -153,7 +152,6 @@ Win
   <Dice type="chinese">==4</Dice>
   </th>
   <td>
-  <span lang="zh"></span>
   </td>
   <td>
   </td>
@@ -167,7 +165,6 @@ Win
   <Dice type="chinese">==3</Dice>
   </th>
   <td>
-  <span lang="zh"></span>
   </td>
   <td>
   </td>
@@ -181,7 +178,6 @@ Win
 <Dice type="chinese">==2</Dice>
 </th>
 <td>
-<span lang="zh"></span>
 </td>
 <td>
 </td>
@@ -319,7 +315,7 @@ The Japanese version of the game is played with a banker, but the payoff depends
 on the roll; players can win or lose up to 3× the amount they staked. The
 ranking of some rolls also differs from Cee-Lo (e.g. <Dice type="japanese">111</Dice> loses).
 
-Each player has three attempts to “make” their roll by achieving one of the specified outcomes. If they fail then they **bust** and lose their stake. A player also busts instantly if any of their dice escape the bowl — this is called ‘pissing’ (<span lang="ja">小便</span> <Pronounce lang="ja-Latn" pronouncer="smine" file="pronunciation_ja_小便.mp3">shōben</Pronounce>, also used to describe the breaking of a contract).
+Each player has three attempts to “make” their roll by achieving one of the specified outcomes. If they fail then they **bust** and lose their stake. A player also busts instantly if any of their dice escape the bowl — this is called ‘pissing’ (<span lang="ja">小便</span> <Pronounce lang="ja-Latn" pronouncer="smine" file="pronunciation_ja_小便.mp3">shōben</Pronounce>, also used to describe the breaking of a contract).
 
 A triplet is called a ‘storm’ (<span lang="ja">嵐</span> <Pronounce lang="ja-Latn" file="pronunciation_ja_嵐.mp3" pronouncer="straycat88">arashi</Pronounce>).[^source]
 

@@ -26,7 +26,7 @@ Games played with these cards were originally found throughout the Malay Archipe
 
 ## Names and Terminology
 
-“Ceki”[^spelling] probably originally referred only to a game played with the cards; the cards were referred to in Malay as <span lang="ms">daun ceki</span> (‘ceki cards’).[^daun] More modern names used in Indonesia are <span lang="id">kartu ceki</span>, <span lang="id">kartu cilik</span> (‘small cards’ — European cards are ‘big cards’), <span lang="id">kartu cina</span> (‘Chinese cards’), or <span lang="id">kartu gonggong</span> (‘[<span class="noun" lang="jv-Latn">Gonggong</span>](games/balik-satu/balik-satu.md#gonggong) cards’). They are sometimes also referred to as <span lang="id">kartu jawa</span> (“Javan cards”) in other parts of Indonesia. The Javanese <span lang="jv-Latn">kêrtu</span> (<span lang="jv">ꦏꦼꦂꦠꦸ</span>, ‘cards’) metathesized to <span lang="jv-Latn">krêtu</span> (<span lang="jv">ꦏꦽꦠꦸ</span>) has also been used in Malay as <span lang="ms">krêtu</span> (<span lang="ms-Arab">كريتو</span>) to refer to the cards and the game.[@BaoesastraDjawa][@CliffordMalay3 335]
+“Ceki”[^spelling] probably originally referred only to a game played with the cards; the cards were referred to in Malay as <span lang="ms">daun ceki</span> (‘ceki cards’).[^daun] More modern names used in Indonesia are <span lang="id">kartu ceki</span>, <span lang="id">kartu cilik</span> (‘small cards’ — European cards are ‘big cards’), <span lang="id">kartu cina</span> (‘Chinese cards’), or <span lang="id">kartu gonggong</span> (‘[<span class="noun" lang="jv-Latn">Gonggong</span>](games/balik-satu/balik-satu.md#gonggong) cards’). They are sometimes also referred to as <span lang="id">kartu jawa</span> (“Javan cards”) in other parts of Indonesia. The Javanese <span lang="jv-Latn">kêrtu</span> (<span lang="jv">ꦏꦼꦂꦠꦸ</span>, ‘cards’) metathesized to <span lang="jv-Latn">krêtu</span> (<span lang="jv">ꦏꦽꦠꦸ</span>) has also been used in Malay as <span lang="ms">krêtu</span> (<span lang="ms-Arab">كريتو</span>) to refer to the cards and the game.[@BaoesastraDjawa][@CliffordMalay3 335]
 
 [^spelling]: The spelling Cherki seems to be more common in Malaysia and Singapore. It can also be written <span class="noun" lang="id">Tjeki</span> in older Indonesian orthographies or <span lang="ms-Arab">چکي</span> in Jawi script.[@CliffordMalay3 334] The word apparently comes from Amoy (Hokkien) Chinese <span lang="nan-Latn">chít ki</span> (<span lang="nan">一枝</span>),[@LoanWordsIndonesian 48] “one card”, perhaps referring to the pick-one/play-one nature of the most common Ceki games. A similar origin is suggested by @ChaquiAndPartui, who gives <span lang="nan-Latn">jī ki</span> ‘two cards’ (<span lang="nan">二枝</span>). @GamblingGamesOfMalaya gives the name as <span lang="nan">織箕</span> ‘weave baskets’ (<span lang="nan-Latn">chitki</span>) but I have not found this elsewhere; perhaps it is a phonetic back-formation. Other spellings I have seen include <span lang="id">cuki</span>,[@SomeImaginativeFunctions p. 72] <span lang="id">cekian</span>[@BaliHandbook p. 174] or <span lang="jv-Latn">tyekén</span>[@InPlaceOfSlavery p. 160] or <span lang="jv-Latn">sikiah</span>,[@JavaneseEnglish p. 679] or <span lang="ms">chĕki</span>.[@ChineseLoanWordsMalay p. 53] Another thing to note is that one 16th-century Chinese–Malay dictionary defines the Chinese <span lang="zh">棋</span> ‘game, chess’ with the Malay <span lang="zh">竹吉</span> (Mandarin: <span lang="cmn-Latn-pinyin">zhújí</span>), which one source suggests is <span lang="ms">ceki</span>,[@ChineseMalaccaMalay 734] but this is probably <span lang="ms">cuki</span>,[@ChineseLoanwordsSchlegel 404] “a kind of draughts-game with black and white stones.”[@Pijnappel I, 116][@BoegineeschWoordenboek 417]
 
@@ -36,13 +36,13 @@ Games played with these cards were originally found throughout the Malay Archipe
 
 [^daun]: <span lang="ms">Daun</span>, literally meaning ‘leaf’, is nearly equivalent in usage to the Hokkien <span lang="nan">枝</span>, meaning twig or cards, or other long objects. Thus the full expansion of <span lang="ms">daun ceki</span> is somewhat tautological, meaning “one-card cards”.
 
-In the past, the cards have also been referred to in Malay as <span lang="ms">kiya</span>.[^kiya] This could be derived from the Hokkien <span lang="nan">枝仔</span> <span lang="nan-Latn-pehoeji">ki-á</span>, “twigs”, sometimes used to refer to cards.[^cjk] The name is also similar to <span lang="ms">kiya-kiya</span> ‘fish’; several games also carry fishing-themed names which may form a semantic connection that reinforced this name — some Chinese decks also include fish imagery.
+In the past, the cards have also been referred to in Malay as <span lang="ms">kiya</span>.[^kiya] This could be derived from the Hokkien <span lang="nan">枝仔</span> <span lang="nan-Latn-pehoeji">ki-á</span>, “twigs”, sometimes used to refer to cards.[^cjk] The name is also similar to <span lang="ms">kiya-kiya</span> ‘fish’; several games also carry fishing-themed names which may form a semantic connection that reinforced this name — some Chinese decks also include fish imagery.
 
 [^cjk]: The name <span lang="nan">十二枝仔</span> is also used for [Chap Ji Ki](games/chap-ji-ki/chap-ji-ki.md).[@ChineseLoanwordsSchlegel 397]
 
 [^kiya]: <span lang="ms">Kija</span> or <span lang="ms-Arab">كيا</span>[@Pijnappel II, 96] in older orthographies.
 
-Another Malay name was <span lang="ms-Latn">pakau-pakau</span> (<span lang="ms-Arab"><bdi>باكو٢</bdi></span>[^pekak]).[@Pijnappel1 161] This may be an adoption of the Chinese numerals for ‘eight–nine’, as a similar name was also known in Thailand — <span lang="th">ไพ่แปดเก้า</span> <span lang="th-Latn">phai paet kao</span>,[@PaiPhong1967 9] literally “8–9 cards”[^thai] — so it might be a Hokkien/Teochew name that eventually disappeared.[^oicho-kabu]
+Another Malay name was <span lang="ms-Latn">pakau-pakau</span> (<span lang="ms-Arab"><bdi>باكو٢</bdi></span>[^pekak]).[@Pijnappel1 161] This may be an adoption of the Chinese numerals for ‘eight–nine’, as a similar name was also known in Thailand — <span lang="th">ไพ่แปดเก้า</span> <span lang="th-Latn">phai paet kao</span>,[@PaiPhong1967 9] literally “8–9 cards”[^thai] — so it might be a Hokkien/Teochew name that eventually disappeared.[^oicho-kabu]
 
 [Raja Ali Haji](https://en.wikipedia.org/wiki/Raja_Ali_Haji), writing in Riau in 1865, also mentions a game named <span lang="ms">pakau</span>: “<span lang="ms" class="noun">Raja-raja berhadapan duduk, bermain cabut, pakau dan kiuk</span>” (‘The rulers sat facing one another, playing <span lang="ms">cabut</span>,[^cabut] <span lang="ms">pakau</span> and <span lang="ms">kiuk</span>[^kiuk]’).[@SalasilahMelayuDanBugis 182:30]
 
@@ -637,11 +637,11 @@ For each card in the table below I show (in left-to-right order):
 
 Thus the first two represent a Malaysian/Singaporean style and the last four an Indonesian style.
 
-Each card in the deck has its own name as listed in the table below.  The translations in the table are mostly from the [SEAlang](http://sealang.net) dictionaries; any mistakes are my own.[^fn1] In Malaysia/Singapore the names are based on the Hokkien names of the cards — a combination of suit and rank — but as we move in a south-easterly direction along the Malay Archipelago (the table below is listed roughly in this order), the names diverge further and further from this original source, and most cards have nicknames that are based upon their appearance rather than their numeric value.
+Each card in the deck has its own name as listed in the table below.  The translations in the table are mostly from the [SEAlang](http://sealang.net) dictionaries; any mistakes are my own.[^fn1] In Malaysia/Singapore the names are based on the Hokkien names of the cards — a combination of suit and rank — but as we move in a south-easterly direction along the Malay Archipelago (the table below is listed roughly in this order), the names diverge further and further from this original source, and most cards have nicknames that are based upon their appearance rather than their numeric value.
 
 [^fn1]: According to some sources, the word “<span lang="jv-Latn">cina</span>” referring to a Chinese person is now considered a potentially derogatory term. For example, the Indonesian government no longer uses it in official communications, since the term was dropped from official usage by presidential decree in 2014.[@CinaOrTionghua]
 
-The names in the **Makassar** column have been assigned by me based upon comparisons with the other names given; the source I have — being a dictionary — does not show which card maps to which name.[^ones] I have not been able to figure out a satisfactory assignment for the following names:
+The names in the **Makassar** column have been assigned by me based upon comparisons with the other names given; the source I have — being a dictionary — does not show which card maps to which name.[^ones] I have not been able to figure out a satisfactory assignment for the following names:
 <span lang="mak">ᨁᨚᨌᨗ</span> <span lang="mak-Latn">goncing</span>[@MakassaarschWoordenboek 76] ‘scissors’;
 <span lang="mak">ᨄᨚᨄᨚᨀ</span> <span lang="mak-Latn">popokang</span>[@MakassaarschWoordenboek 99] ‘sorceress’;[^fn2]
 <span lang="mak">ᨅᨘᨀᨘ</span> <span lang="mak-Latn">buku</span>[@MakassaarschWoordenboek 148] ‘bone, knot, gnarl’;
@@ -1988,7 +1988,7 @@ two
 notched
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">gee</span>\
@@ -2037,8 +2037,8 @@ notched
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 </td>
@@ -2354,8 +2354,8 @@ having a bent back
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">bèngkok</span>
@@ -2560,7 +2560,7 @@ three
 askew
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">sar</span>\
@@ -2773,8 +2773,8 @@ three drums
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">tiga mata</span>
@@ -2939,8 +2939,8 @@ mountain
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">udang</span>\
@@ -3147,7 +3147,7 @@ four
 round head
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">see</span>\
@@ -3351,8 +3351,8 @@ large
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">as</span>\
@@ -3669,8 +3669,8 @@ steamed rice flour balls
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">kondei</span>\
@@ -3715,7 +3715,7 @@ five
 two eyes
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">goh</span>\
@@ -4045,7 +4045,7 @@ big eye
 <span lang="ban-Latn">palu</span>
 </td>
 <td>
-<span lang="ban-Latn">?</span>
+?
 </td>
 <td>
 <span lang="ban">ᬕᭀᬕᭀᬲ᭄</span>\
@@ -4271,7 +4271,7 @@ six
 (from Hokkien)
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">lak</span>\
@@ -4827,7 +4827,7 @@ seven
 (from Hokkien)
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="ms">chit</span>\
@@ -5181,8 +5181,8 @@ an instrument or bird-like decoration
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">galéma</span>
@@ -5338,8 +5338,8 @@ comb
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">ringgit</span>
@@ -5383,7 +5383,7 @@ eight
 one eye
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="mcm">sepet</span>\
@@ -5890,8 +5890,8 @@ broken?
 </td>
 > [!todo] ---Sulawesi---
 <td>
-<span lang="mak"></span>
-<span lang="mak-Latn"></span>
+
+
 </td>
 <td>
 <span lang="id">dukun</span>\
@@ -5935,7 +5935,7 @@ dog\
 (Hokkien <span lang="nan-Latn-pehoeji">káu</span> is a homophone for <span lang="nan">九</span> ‘nine’ and ‘dog’ <span lang="nan">狗</span>.)
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="ms">kau</span>\
@@ -6540,7 +6540,7 @@ Other games from Malaysia/Singapore, for which I have no rules, are:
 * Pak Tui, which is described as a solitaire game in @BabaMalayDictionary [p. 215]. This is probably also the Patui[^fn3] which is mentioned by Mayer[@BlikJavaansche_2 p. 499] and Matthes. The name might be from the Chinese <span lang="nan">八對</span> ‘eight pairs’ (Hokkien <span lang="nan-Latn-pehoeji">pat tùi</span>),[^fn4] in which case the game could be something similar to [<span class="noun" lang="jv-Latn">Tantanan</span>](games/balik-satu/balik-satu.md#tantanan).
 * Choke/Chote (Ramay), a game for more than four players[@BabaMalayDictionary p. 214]
 * Tongkeng, a game for two people[@BabaMalayDictionary p. 215]
-* Cho It and Chochot[@SomeNotesMalayCardGames p. 88] — could Chochot be the same as Chot or Thothit?
+* Cho It and Chochot[@SomeNotesMalayCardGames p. 88] — could Chochot be the same as Chot or Thothit?
 
 [^fn3]: Patoei or <span lang="ms-Arab">ڤتوي</span>[@Pijnappel II, 58] in older orthographies, probably also equivalent to <span lang="rej-Latn">ptu’i</span> <span lang="rej">ꤶ꥓ꤳꥈꥆꥇ</span> in [Rejang](https://en.wikipedia.org/wiki/Rejang_language).[@MaterialsRejang 92]
 

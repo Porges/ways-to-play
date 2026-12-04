@@ -67,7 +67,7 @@ On a player’s turn they either take a card from the top of the stock, revealin
 
 The goal of the game is to form a complete hand which comprises four sets of three cards (12 total). Each set must consist of three cards of the same rank. A set of three identical cards of the same rank is called a **<span lang="th-Latn">tong</span>** (<span lang="th">ตอง</span>),[^fn0] and a set of three different cards is called a **head** (<span lang="th">เศียร</span> <span lang="th-Latn">siian</span>). A set of two identical cards and one other is called a **group** (<span lang="th">พวก</span> <span lang="th-Latn">phuak</span>). Heads and <span lang="th-Latn">tong</span>s are worth more in the scoring.
 
-[^fn0]: This term — possibly derived from the Chinese <span lang="zh">同</span> (Hokkien: <span lang="nan-Latn-pehoeji">tông</span>; Teochew: <span lang="nan-Latn-pengim">tong⁵</span>; Mandarin: <span lang="cmn-Latn-pinyin">tóng</span>; Cantonese: <span lang="yue-Latn-jyutping">tung⁴</span>) ‘same; identical’ — is also used in other card games to describe a triplet, or a number with three identical digits.
+[^fn0]: This term — possibly derived from the Chinese <span lang="zh">同</span> (Hokkien: <span lang="nan-Latn-pehoeji">tông</span>; Teochew: <span lang="nan-Latn-pengim">tong⁵</span>; Mandarin: <span lang="cmn-Latn-pinyin">tóng</span>; Cantonese: <span lang="yue-Latn-jyutping">tung⁴</span>) ‘same; identical’ — is also used in other card games to describe a triplet, or a number with three identical digits.
 
 The honour and ace cards are grouped into two sets; one set comprises the two red stamped cards and the 1 Myriads, and the other set is made up of the other three cards. Sources differ on whether or not these honour and ace cards can be combined to form a head; some rules allow this, others do not.[@PaiPhong1967 33–5][@ThaiGambling 72–5][@PaiPhongManual 2]
 
@@ -94,7 +94,7 @@ It is important to note that a prior player’s discard may not be taken to win 
 For the joker game, there are multiple methods for determining which cards are jokers:
 
 - Add specifically printed jokers to the deck, resulting in 124 or 128 cards (I have not found images of these).[@PaiPhong1967 50]
-- Designating specific cards as permanent jokers — this is usually the ‘mouse ace’ (<span lang="th">เอี่ยวหนู</span> <span lang="th-Latn">iao nu</span>). Alternately, all aces might be specified as jokers.[@PaiPhong1967 50][@PaiPong 30]
+- Designating specific cards as permanent jokers — this is usually the ‘mouse ace’ (<span lang="th">เอี่ยวหนู</span> <span lang="th-Latn">iao nu</span>). Alternately, all aces might be specified as jokers.[@PaiPhong1967 50][@PaiPong 30]
     - In this case, one of the jokers may be specially marked (<span lang="th">อ้ายโม่ง</span> <span lang="th-Latn">ai mong</span>) and scores extra: doubling the payout if the winner has it in their hand.[@PaiPhong1967 52][@PaiPong 31]
 - Giving everyone a single imaginary joker (<span lang="th">โจ๊กนึก</span> <span lang="th-Latn">jok nuek</span>). In this case players are dealt one card fewer, and are assumed to hold one wild card they can use.[@PaiPhong1967 52]
 

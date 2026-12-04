@@ -49,7 +49,7 @@ In the Philippines, it has been known as <span lang="fil" class="aka">capona</sp
 
 See also this for more terms: https://babel.hathitrust.org/cgi/pt?id=uc1.$c199154&seq=300&q1=rouge
 
-The play of the game is straightforward. The game master or croupier —  called <span lang="zh-Hant">揸攤人</span>/<span lang="zh-Hans">揸摊人</span> (Mandarin: <span lang="cmn-Latn-pinyin">zhā tān rén</span>) or <span lang="zh-Hant">攤官</span>/<span lang="zh-Hans">摊官</span> (Mandarin: <span lang="cmn-Latn-pinyin">tān guān</span>, Cantonese: <span lang="yue-Latn-jyutping">taan¹ gun¹</span>) — sits or stands at one end of the table.  Before them, they have a large pile of small identical objects; traditionally Chinese cash coins (<span lang="zh">釐</span>) were used, but more recently white buttons or white stones similar to go stones have been used. The game master has a cup called the ‘spreading cup’ <span lang="zh-Hant">攤盅</span>/<span lang="zh-Hans">摊盅</span> which is used to take a random number of items from the large pile and cover them while bets are placed.
+The play of the game is straightforward. The game master or croupier — called <span lang="zh-Hant">揸攤人</span>/<span lang="zh-Hans">揸摊人</span> (Mandarin: <span lang="cmn-Latn-pinyin">zhā tān rén</span>) or <span lang="zh-Hant">攤官</span>/<span lang="zh-Hans">摊官</span> (Mandarin: <span lang="cmn-Latn-pinyin">tān guān</span>, Cantonese: <span lang="yue-Latn-jyutping">taan¹ gun¹</span>) — sits or stands at one end of the table.  Before them, they have a large pile of small identical objects; traditionally Chinese cash coins (<span lang="zh">釐</span>) were used, but more recently white buttons or white stones similar to go stones have been used. The game master has a cup called the ‘spreading cup’ <span lang="zh-Hant">攤盅</span>/<span lang="zh-Hans">摊盅</span> which is used to take a random number of items from the large pile and cover them while bets are placed.
 
 > [!figure]
 >
@@ -275,7 +275,7 @@ From Buginese dictionary:
 
 {/*
 From Makassarese dictionary:
-... soort van kinderspel, waarbij een zeker aantal pitten in vieren verdeeld wordt, en men vooraf raden moet, hoeveel er alsdan overschieten zullen. Het antwoord luidt "tarrusuna", d. i., dat er niets overschiet, — serena, d.i. dat er één overblijft, — ruwanna, dat er twee, of: tallunna, dat er drie resten. Boeg. idem. Jav. ____
+... soort van kinderspel, waarbij een zeker aantal pitten in vieren verdeeld wordt, en men vooraf raden moet, hoeveel er alsdan overschieten zullen. Het antwoord luidt "tarrusuna", d. i., dat er niets overschiet, — serena, d.i. dat er één overblijft, — ruwanna, dat er twee, of: tallunna, dat er drie resten. Boeg. idem. Jav. ____
 */}
 
 See: https://archive.org/details/dajackschdeutsc00hardgoog/page/260/mode/2up?q=%22baKetjek%22, https://archive.org/details/hindujavanesemus0000jaap/page/148/mode/2up?q=%22ketjek%22

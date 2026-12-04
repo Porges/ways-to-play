@@ -15,7 +15,7 @@ Kannada: <span lang="kn" class="aka">ಚೌಕಾಬಾರ</span> <span lang="kn
 
 [^fn0]: In older sources this is transliterated <span class="aka" lang="kn-Latn">Chowka Bhara</span>.
 
-In Malayalam, spoken in Kerala: <span lang="ml" class="aka">കവടി കളി</span>[^fn1] (<span lang="ml-Latn" class="aka">kavaṭi kaḷi</span> ‘cowry game’), or <span lang="ml" class="aka">ദായക്കളി</span>/<span lang="ml" class="aka">തായക്കളി</span> (<span lang="ml-Latn" class="aka">dāyakkaḷi</span>/<span lang="ml-Latn" class="aka">tāyakkaḷi</span> ‘dice game’) — these can also be used for other similar games.
+In Malayalam, spoken in Kerala: <span lang="ml" class="aka">കവടി കളി</span>[^fn1] (<span lang="ml-Latn" class="aka">kavaṭi kaḷi</span> ‘cowry game’), or <span lang="ml" class="aka">ദായക്കളി</span>/<span lang="ml" class="aka">തായക്കളി</span> (<span lang="ml-Latn" class="aka">dāyakkaḷi</span>/<span lang="ml-Latn" class="aka">tāyakkaḷi</span> ‘dice game’) — these can also be used for other similar games.
 
 [^fn1]: Sometimes <span lang="ml">കവടിക്കളി</span> <span lang="ml-Latn">kavaṭikkaḷi</span>.
 

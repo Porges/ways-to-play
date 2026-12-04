@@ -28,7 +28,7 @@ linter-yaml-title-alias: Tic-Tac-Toe
 
 ## History
 
-The origins of tic-tac-toe are unclear. Many sources claim that it dates from antiquity, but the evidence to me suggests a more recent invention. Possibly it appeared as a degenerate version of Three Men’s Morris. Written references to the game only appear in the 19th century, and the game is particularly well-suited to being played with chalk on slates — standard equipment for schoolchildren during this period. Indeed, @BerkshirePhrases [164] describes it as “the first game taught to children when they can use a slate pencil”.
+The origins of tic-tac-toe are unclear. Many sources claim that it dates from antiquity, but the evidence to me suggests a more recent invention. Possibly it appeared as a degenerate version of Three Men’s Morris. Written references to the game only appear in the 19th century, and the game is particularly well-suited to being played with chalk on slates — standard equipment for schoolchildren during this period. Indeed, @BerkshirePhrases [164] describes it as “the first game taught to children when they can use a slate pencil”.
 
 > [!figure]
 >
@@ -55,7 +55,7 @@ Later historians (even including [H. J. R. Murray](articles/people/hjr-murray.md
 >
 > This image from Alfonso X’s <cite>Book of Games</cite> shows that <span lang="es">alquerque de tres</span> was considered a children’s game.
 
-The earliest known written references to Tic-Tac-Toe in English occur in Charles Babbage’s unpublished manuscript <cite>Essays on the Philosophy of Analysis</cite> (1812–1820, now held in the British Library as Add. MS&nbsp;37202), although the game is never mentioned by name.[@SourcesInRecreationalMathematics] Two decades later, in 1842, ‘tit-tat-to’ again occurs in his notebooks, when he conceptualizes an automaton that would play the game against a human — a very early vision of automated game-playing.[@SourcesInRecreationalMathematics][@ICommencedAnExamination]
+The earliest known written references to Tic-Tac-Toe in English occur in Charles Babbage’s unpublished manuscript <cite>Essays on the Philosophy of Analysis</cite> (1812–1820, now held in the British Library as Add. MS&nbsp;37202), although the game is never mentioned by name.[@SourcesInRecreationalMathematics] Two decades later, in 1842, ‘tit-tat-to’ again occurs in his notebooks, when he conceptualizes an automaton that would play the game against a human — a very early vision of automated game-playing.[@SourcesInRecreationalMathematics][@ICommencedAnExamination]
 
 Another early reference appears in 1818 in an article on the [Lancasterian
 system](https://en.wikipedia.org/wiki/Monitorial_System), during a discussion of children’s games:[@LancasterianSystem]
@@ -95,8 +95,8 @@ Bethlehem”:[@DevilsPulpit 7]
 
 In English, tic-tac-toe has gone by many names. It has been variously called ‘tit-tat-to(e)’, ‘tic(k)-tac(k)-to(e)’, ‘<span class="aka">(n)oughts &amp; crosses</span>’, ‘<span class="aka">crisscross</span>’, ‘<span class="aka">tip-tap-toe</span>’,[@Teesdale 136][@NotesAndQueriesS8V12 333] ‘<span class="aka">Exeter’s Nose</span>’ (a pun on ‘<i>X</i>s and <i>O</i>s’),[@SourcesInRecreationalMathematics] ‘<span class="aka">oxen-crosses</span>’[@LondonStreetGames 134], or ‘<span class="aka">kit-cat-cannio</span>’.[@SuffolkWords 200]
 
-Several of these names derive from old counting-out rhymes — think ‘eeny meeny
-miny mo’ — that begin with ‘tit, tat, toe’. These rhymes date from at least the
+Several of these names derive from old counting-out rhymes — think ‘eeny meeny
+miny mo’ — that begin with ‘tit, tat, toe’. These rhymes date from at least the
 early 18th century: in 1725, @ANewCantingDictionary described ‘Tit-Tat’ as “the
 aiming of Children to go at first”.
 
@@ -116,7 +116,7 @@ The fullest expression of this rhyme is along the lines of:
 [^fn0]: Some sources (e.g. @NurseryWitch [374]) give this last line as “… in the old man’s (burial-)ground!”; I have no idea what this means.
 
 
-Aside from its use as a counting-out rhyme, ‘tit-tat-to’ was used to refer to any set of three lined-up objects — in [F. W. N. Bayley](https://en.wikipedia.org/wiki/F._W._N._Bayley)’s 1842 adaptation of the gruesome [Bluebeard](https://en.wikipedia.org/wiki/Bluebeard) fairy-tale, Mrs.  Bluebeard discovers that her husband has murdered his six previous wives, and:[@ComicNurseryTales 19]
+Aside from its use as a counting-out rhyme, ‘tit-tat-to’ was used to refer to any set of three lined-up objects — in [F. W. N. Bayley](https://en.wikipedia.org/wiki/F._W._N._Bayley)’s 1842 adaptation of the gruesome [Bluebeard](https://en.wikipedia.org/wiki/Bluebeard) fairy-tale, Mrs.  Bluebeard discovers that her husband has murdered his six previous wives, and:[@ComicNurseryTales 19]
 
 > […] —ah! no more!<br />
 > She bumps her body down on the floor;<br />
@@ -230,7 +230,7 @@ In Greek it is called <span lang="el" class="aka">τρίλιζα</span> (<span l
 
 Two players take turns marking spaces in a 3×3 grid, one using the symbol ‘X’ and the other writing ‘O’. Traditionally the starting player uses the ‘X’. The first player to place three of their marks in a horizontal, vertical, or diagonal row wins. If all nine spaces are filled without either player achieving three-in-a-row, the game ends in a draw (drawn games are referred to as “cat’s games”, supposing that the cat won them).
 
-With perfect play from both sides, the game always ends in a draw — a fact shown by Babbage’s original analysis in the 19th century, but which is also obvious from playing the game a few times.
+With perfect play from both sides, the game always ends in a draw — a fact shown by Babbage’s original analysis in the 19th century, but which is also obvious from playing the game a few times.
 
 ## Strategy
 
@@ -264,7 +264,7 @@ Randall Munroe also produced this ‘map’ of optimal moves, which can be follo
 
 ## Variants
 
-The following variants are mathematically isomorphic to tic-tac-toe — that is, they have identical structure (and thus, strategy) despite appearing completely different.
+The following variants are mathematically isomorphic to tic-tac-toe — that is, they have identical structure (and thus, strategy) despite appearing completely different.
 
 ### <span class="aka">The 15 Game</span>
 This game is also known as “<span class="aka">Number Scrabble</span>”[@TheGameOfJAM] or “<span class="aka">Pick15</span>”.
@@ -471,7 +471,7 @@ Later (but still early, in the computing world) implementations of the game incl
 * <cite>Relay Moe</cite>[@RelayMoe] (relay-based, 1956), the first to
   be programmed with a variable strategy and with a chance of making a mistake
 
-Chickens have also been trained to ‘play’ the game.[@CrossOutALandmark][@TheChickenVanishes][@ChinatownFairIsBack] The first of these games, “Bird Brain”, was developed in the late 1970s by Animal Behavior Enterprises, a company founded by Marian &amp; Keller Breland, who were students of [B. F.  Skinner](https://en.wikipedia.org/wiki/B._F._Skinner), the behavioural psychologist.[@TheMouseWhoReinforced 73] In reality, the game is rigged—the chicken only ever pushes a single button, and the move to be played is chosen by a computer.[@BirdBrainManual]
+Chickens have also been trained to ‘play’ the game.[@CrossOutALandmark][@TheChickenVanishes][@ChinatownFairIsBack] The first of these games, “Bird Brain”, was developed in the late 1970s by Animal Behavior Enterprises, a company founded by Marian &amp; Keller Breland, who were students of [B. F.  Skinner](https://en.wikipedia.org/wiki/B._F._Skinner), the behavioural psychologist.[@TheMouseWhoReinforced 73] In reality, the game is rigged — the chicken only ever pushes a single button, and the move to be played is chosen by a computer.[@BirdBrainManual]
 
 > [!figure]
 >

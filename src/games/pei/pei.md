@@ -205,7 +205,7 @@ The Chinese version of this game is described under the (French) name of <span l
 
 [^fn2]: See also the English translation of this work, @BitsOfChina [p. 205].
 
-The game is for three players, and uses two decks (120 cards). To deal, the deck is divided into 8 packs of 14 cards, with 8 cards left over. Dice are used to select three packs which will be used as a stock (of 42 cards). Another two packs are selected and combined with the 8 extra cards — these cards will form the central pool of 36 cards. Lastly the three remaining packs are allocated to the players. The last player spreads the pool cards out face up, and also is allowed to look at the last card in the stock to compensate for playing last.  Since they are the last player they will receive this card at the very end of the round, so they can know what to expect.
+The game is for three players, and uses two decks (120 cards). To deal, the deck is divided into 8 packs of 14 cards, with 8 cards left over. Dice are used to select three packs which will be used as a stock (of 42 cards). Another two packs are selected and combined with the 8 extra cards — these cards will form the central pool of 36 cards. Lastly the three remaining packs are allocated to the players. The last player spreads the pool cards out face up, and also is allowed to look at the last card in the stock to compensate for playing last.  Since they are the last player they will receive this card at the very end of the round, so they can know what to expect.
 
 Each player then takes turns as usual, playing a card from the hand and one from the (bottom of) the stock. Captures are made by matching rank only.
 

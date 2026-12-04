@@ -42,7 +42,7 @@ Three Men’s Morris has also been called “<span class="aka">Ovid’s Game</sp
 
 The name Three Men’s Morris seems to be a modern invention, based on the name [Nine Men’s Morris](games/nine-mens-morris/nine-mens-morris.md). In the past it was known by other names in England, such as “<span class="aka">Knockings In and Out</span>”.[@NotesOnTheAbbey p.  20][@OnTheIndoorGamesOfSchoolBoys p. 321]
 
-As evidenced by the many boards carved into stone walls and seats in cathedrals and monasteries, the game was played in England over a long period — [Murray](articles/people/hjr-murray.md)[@Murray2 p. 41] dates it from after the Norman conquest in the 11th century, and states that it was “well established by 1300.” However, the game seems to have declined until in the 19th century it was not well known in England; English visitors to Ireland during this period describe it as an Irish game.
+As evidenced by the many boards carved into stone walls and seats in cathedrals and monasteries, the game was played in England over a long period — [Murray](articles/people/hjr-murray.md)[@Murray2 p. 41] dates it from after the Norman conquest in the 11th century, and states that it was “well established by 1300.” However, the game seems to have declined until in the 19th century it was not well known in England; English visitors to Ireland during this period describe it as an Irish game.
 
 In 19th century Ireland, it was described as ‘universally’ played by the peasantry and named <span lang="ga" class="aka">caisleáin gearr</span>[^fn0] ‘<span class="aka">short castle</span>’,[@CrokerCrofton p.  171] or ‘<span class="aka">top castle</span>’.[@GentlemansMagazineLibrary p. 257] Other old names in the United Kingdom come from areas such as Galloway (‘<span class="aka">corsi-crown</span>’)[@Gallovidian p.  142] and Cumberland (‘<span class="aka">copped-crown</span>’).[@Hyde2 p. 211]
 
@@ -99,7 +99,7 @@ See @HeimannLoop for an analysis of the game.
 
 ### X-ceter-O
 
-[X-ceter-O](https://boardgamegeek.com/boardgame/21951/x-ceter-o) (Endless Games, 2009) — originally in German <span lang="de">X-für-O</span> (Milton Bradley, 1985) — has 6 pieces numbered #1–#6, alternating between sides. The pieces must be placed or moved in order (and can leap to any unoccupied square), looping back to #1 after #6 has been moved.
+[X-ceter-O](https://boardgamegeek.com/boardgame/21951/x-ceter-o) (Endless Games, 2009) — originally in German <span lang="de">X-für-O</span> (Milton Bradley, 1985) — has 6 pieces numbered #1–#6, alternating between sides. The pieces must be placed or moved in order (and can leap to any unoccupied square), looping back to #1 after #6 has been moved.
 
 ### King
 

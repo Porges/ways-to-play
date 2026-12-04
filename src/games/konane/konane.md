@@ -38,7 +38,7 @@ deep.
 
 <Pronounce lang="haw" noun="true" pronouncer="vawahine" file="pronunciation_haw_kōnane.mp3">Kōnane</Pronounce> stands alone as a purely-abstract game in Hawaiian culture.[^stokes]  However, it definitely existed before European contact, as it was described by Captain Cook’s voyage, which was the first of its kind to reach the islands (see below).
 
-[^stokes]: John F. G. Stokes (1875–1960, an Australian archæologist on <span class="noun" lang="haw">Hawaiʻi</span>) suggested at one point—with only a sliver of linguistic evidence—that <span class="noun" lang="haw">Kōnane</span> could be a distant descendant of Go, which had been transmitted by the survivors of Japanese shipwrecks.[@Stokes]
+[^stokes]: John F. G. Stokes (1875–1960, an Australian archæologist on <span class="noun" lang="haw">Hawaiʻi</span>) suggested at one point — with only a sliver of linguistic evidence — that <span class="noun" lang="haw">Kōnane</span> could be a distant descendant of Go, which had been transmitted by the survivors of Japanese shipwrecks.[@Stokes]
 
 The game dates at least from the early 18th century, as it was played by Kahekili <span class="rnum">II</span> (c. 1737–1794), who was high chief (<Pronounce lang="haw"  pronouncer="lilibet">aliʻi nui</Pronounce>) of Maui. Kahekili and his advisers possibly used the board, or at least the pieces, to plan battles:
 

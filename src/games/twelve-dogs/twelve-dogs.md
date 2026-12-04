@@ -11,7 +11,7 @@ linter-yaml-title-alias: '<span lang="es" class="noun">Doze Canes</span> · Twel
 ---
 # <span lang="es" class="noun">Doze Canes</span> · Twelve Dogs
 
-This game — also called Twelve Brothers (<span lang="es" class="aka">Doze Hermanos</span>) — is a simple [table game](articles/families/table-games/table-games.md) for two players.
+This game — also called Twelve Brothers (<span lang="es" class="aka">Doze Hermanos</span>) — is a simple [table game](articles/families/table-games/table-games.md) for two players.
 
 It was described in [Alfonso <span class="rnum">X</span>’s Book of Games](articles/lists/alfonso-x.md).
 

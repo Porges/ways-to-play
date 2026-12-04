@@ -1,13 +1,13 @@
 ---
-title: 'John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629—)'
+title: 'John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629–)'
 order: 1629
-aliases: ['John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629—)']
-linter-yaml-title-alias: 'John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629—)'
+aliases: ['John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629–)']
+linter-yaml-title-alias: 'John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629–)'
 date created: 2024-12-22
 date modified: 2025-02-22
 ---
 
-# John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629—)
+# John Amos Comenius’ <cite lang="la">Janua Linguarum Reserata</cite> (1629–)
 
 John Amos Comenius ([Jan Amos Komenský](https://en.wikipedia.org/wiki/John_Amos_Comenius)) first published [<cite lang="la">Janua Linguarum Reserata</cite>](https://en.wikipedia.org/wiki/Janua_Linguarum_Reserata) (<cite>The Door of Languages Unlocked</cite>) in 1631. It contains a series of 1000 sentences in Latin, which were then translated into other languages by subsequent authors.[^fn0]
 
@@ -305,7 +305,7 @@ to play at stool-ball [*hand-ball*]
 <span lang="de">mit dem plapperstein</span>
 </td>
 <td>
-<span lang="es">—</span>
+⸺
 </td>
 <td>
 <span lang="it">alla piastrella</span>
@@ -485,7 +485,7 @@ with a top or gyg
 puffings of the checkes, at petlets
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="la">sclopo</span>\
@@ -567,7 +567,7 @@ small balls
 </td>
 <td>
 <span lang="de">Käulichen</span>\
-small balls — see <span lang="de">kaule</span> in @FrühneuhochdeutschesWörterbuch
+small balls — see <span lang="de">kaule</span> in @FrühneuhochdeutschesWörterbuch
 </td>
 <td>
 <span lang="fr">aux Boulettes</span>\
@@ -621,7 +621,7 @@ at bowls
 	<span lang="de">mit nussen oder häufflein von nüssen und in die kutt</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">con noci ò a’ castelletti di noci & di nocciuole ouero alla fossella (o fossetta)</span>
@@ -636,7 +636,7 @@ at bowls
 hood man blinde or blinde man buffe
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="la">myindâ</span>\
@@ -685,7 +685,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">der blinde kuhe oder blinde mauß</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">alla cieca ò alla gatta cieca</span>
@@ -705,7 +705,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">des verbergens und versteckens</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">a scondilepre ò alle sconderuole</span>
@@ -725,7 +725,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">das königs-spiel</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">al Rè ò Podesta</span>
@@ -745,7 +745,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">mit der schwingen</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">all’ altalana</span>
@@ -765,7 +765,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">das hupffen oder hinckeln auff ein bein</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">a calzoppo</span>
@@ -785,7 +785,7 @@ at blind-man buff [_blind hob_]
 	<span lang="de">mit pflöcken stechen oder mit stechpflöcken verstechen</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">a’ piuoli ò al ficcar pali & buttar bastoni in terra</span>
@@ -798,10 +798,10 @@ at blind-man buff [_blind hob_]
 even and odd
 </td>
 <td>
-—
+⸺
 </td>
 <td>
-—
+⸺
 </td>
 <td>
 <span lang="la">par impar</span>\
@@ -869,7 +869,7 @@ at even and od
 	<span lang="de">mit der schlehbüchs von hollunderholtz, welche einen knall und platzer gibt wann ein kuglechen von werck oder von papier darauß geschoßen wird</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">al schioppetto ò cannello di sambuco, dal quale spingendo & caciando fuori un ballino di stoppa ò di carta si fà un schioppo</span>
@@ -997,7 +997,7 @@ playing cards
 	<span lang="de">im trichterspeil</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">alla torricella</span>
@@ -1147,7 +1147,7 @@ with a dice-box or a paire of tables
 	<span lang="de">nori mori spielen und mit den fingern feicken</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">alla mora</span>
@@ -1168,7 +1168,7 @@ with a dice-box or a paire of tables
 	<span lang="de">die mühle ziegen mit neun steinin</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">alle piastrelle ò morelle con noue piastrelle</span>
@@ -1188,7 +1188,7 @@ with a dice-box or a paire of tables
 	<span lang="de">die damespielen mit zwölff steinen</span>
 	</td>
 	<td>
-	<span lang="es">—</span>
+	⸺
 	</td>
 	<td>
 	<span lang="it">alle tauole ò al giuoco delle tauole</span>

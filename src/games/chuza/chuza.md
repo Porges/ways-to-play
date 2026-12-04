@@ -23,7 +23,7 @@ The game was played with a spinning wheel (see image below) and small coloured b
 
 Other than that, I know little about how it was played.[^fn1] Any further information that a reader can provide would be helpful!
 
-[^fn1]: In 1898, a correspondent of <cite>Notes and Queries</cite> also wrote in for information about the game—as far as I can tell, they weren’t answered.[@ChuzaNotesAndQueries]
+[^fn1]: In 1898, a correspondent of <cite>Notes and Queries</cite> also wrote in for information about the game — as far as I can tell, they weren’t answered.[@ChuzaNotesAndQueries]
 
 > [!figure]
 >

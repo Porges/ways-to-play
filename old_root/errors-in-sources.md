@@ -3,7 +3,7 @@
 ### [@Bell]
 
 * Page 92: Claims that @Hyde2 states that “Luk tsut K’i” was played in the time
-  of Confucius. However, Hyde does not mention this game—he discusses “Che Lo”.
+  of Confucius. However, Hyde does not mention this game — he discusses “Che Lo”.
 
 
 ### ‘Nine Holes’

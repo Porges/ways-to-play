@@ -1,0 +1,31 @@
+extends: existence
+message: "Use a two-em dash (⸺) for a no-entry marker in a table: replace '%s' with '%s'."
+level: error
+scope: raw
+nonword: true
+action:
+  name: edit
+  params:
+    - [replace, ' ', '']
+    - [replace, '—', '⸺']
+raw:
+  - '(?:\|[\p{Zs}\t]*—[\p{Zs}\t]*\||<td>[\p{Zs}\t\r\n]*—[\p{Zs}\t\r\n]*</td>)'
+tests:
+  - name: rejects an em dash used as a table marker
+    input: '| — |'
+    contains: "with '| ⸺ |'"
+  - name: rejects a hair-spaced em dash used as a table marker
+    input: '| — |'
+    contains: "with '|⸺|'"
+  - name: accepts a two-em dash used as a table marker
+    input: '| ⸺ |'
+    absent: WaysToPlay.TableEmDash
+  - name: allows em dashes in table prose
+    input: '| A — B |'
+    absent: WaysToPlay.TableEmDash
+  - name: rejects an em dash in an HTML table cell
+    input: "<td>\n — \n</td>"
+    contains: WaysToPlay.TableEmDash
+  - name: accepts a two-em dash in an HTML table cell
+    input: "<td>\n⸺\n</td>"
+    absent: WaysToPlay.TableEmDash
