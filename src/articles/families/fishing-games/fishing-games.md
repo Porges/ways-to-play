@@ -35,7 +35,7 @@ In games where cards are played from both hand and stock, after playing a card f
     - [<span lang="jv-Latn" class="noun">Thothit Kuna</span>](games/thothit/thothit.md#thothit-kuna)
 - many [Hanafuda](articles/cards/japan/hanafuda/hanafuda.md) games (which I have yet to document) also fall into this category
 
-The last type are luck-based games where all cards are turned from the stock.  These are commonly gambling or children’s games:
+The last type are luck-based games where all cards are turned from the stock. These are commonly gambling or children’s games:
 
 - played with standard cards:
     - [Kings](games/kings/kings.md)

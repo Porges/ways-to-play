@@ -33,7 +33,7 @@ linter-yaml-title-alias: '<span lang="st" class="noun">Morabaraba</span>'
 
  The gameplay of the standardized version is very similar to [Twelve Men’s Morris](games/nine-mens-morris/nine-mens-morris.md#twelve-mens-morris) (with a few minor differences), but the version played in Lesotho has a unique board.
 
-<span class="noun" lang="st">Morabaraba</span> is played as a competitive sport in South Africa, administered by [Mind Sports South Africa](http://mindsportsa.co.za/).  It is widely played throughout the country; a poll conducted by <cite>The Sowetan</cite> in 1996 indicated that 40% of South Africans played the game.[@MorabarabaGetOnBoard]
+<span class="noun" lang="st">Morabaraba</span> is played as a competitive sport in South Africa, administered by [Mind Sports South Africa](http://mindsportsa.co.za/). It is widely played throughout the country; a poll conducted by <cite>The Sowetan</cite> in 1996 indicated that 40% of South Africans played the game.[@MorabarabaGetOnBoard]
 
 > [!figure]
 > 
@@ -52,7 +52,7 @@ linter-yaml-title-alias: '<span lang="st" class="noun">Morabaraba</span>'
 
 ## History
 
-Surprisingly, unlike most board games we know who was responsible for transmitting the game from Europe:[@MkeleMorabaraba p.  134][@FromBearnToSouthernAfrica p. 79] it was introduced to Lesotho — then called Basutoland — some time between 1832 and 1855 by Eugène Casalis, a French protestant missionary who acted as Foreign Advisor to [King Moshoeshoe I](https://en.wikipedia.org/wiki/Moshoeshoe_I) for nearly two decades.[^fn0] The introduction of the game had unintended consequences for the mission: young men preferred to play the game rather than attend mass.[@FromBearnToSouthernAfrica p. 79] Obsession with the game also led herders to neglect their flocks,[@FromBearnToSouthernAfrica p. 79] so it became known by the epithet <span lang="st" class="aka">sethetsabadisana</span> ‘deceiver of the herd-boys’:‌[@BasothoChildren p. 41] “for when you play it, old or young, you forget your herds, and they wander into the corn…”‌[@TheWorldAndCattle p. 56]
+Surprisingly, unlike most board games we know who was responsible for transmitting the game from Europe:[@MkeleMorabaraba p. 134][@FromBearnToSouthernAfrica p. 79] it was introduced to Lesotho — then called Basutoland — some time between 1832 and 1855 by Eugène Casalis, a French protestant missionary who acted as Foreign Advisor to [King Moshoeshoe I](https://en.wikipedia.org/wiki/Moshoeshoe_I) for nearly two decades.[^fn0] The introduction of the game had unintended consequences for the mission: young men preferred to play the game rather than attend mass.[@FromBearnToSouthernAfrica p. 79] Obsession with the game also led herders to neglect their flocks,[@FromBearnToSouthernAfrica p. 79] so it became known by the epithet <span lang="st" class="aka">sethetsabadisana</span> ‘deceiver of the herd-boys’:‌[@BasothoChildren p. 41] “for when you play it, old or young, you forget your herds, and they wander into the corn…”‌[@TheWorldAndCattle p. 56]
 
 [^fn0]: Casalis is also sometimes referred to as Cazalis in English sources. Upon his return to France he wrote about his experiences in @LesBassoutos (later published in English as @TheBasutos), but the book contains no mention of any board games. There is now [a roundabout](https://goo.gl/maps/jymZMMft3fB2) in his home town, <span class="noun" lang="fr">Orthez</span>, [named after him](http://www.larepubliquedespyrenees.fr/2013/02/16/un-nom-pour-les-ronds-points-la-gare-routiere-et-la-rocade,1118172.php).
 

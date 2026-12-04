@@ -26,4 +26,4 @@ The form of the game is still obscure to me, but based upon brief descriptions, 
 
 An earlier depiction of or reference to the game possibly appears in a satirical depiction of [John Byng](https://en.wikipedia.org/wiki/John_Byng) in the book @PoliticalSatiricalHistory [p. 36]. At top left, opposite the [EO](games/eo/eo.md) table, is “Blacks & Whites”.
 
-In an 1877 catalogue of the British Museum[@CatalogueOfPrintsAndDrawingsI p.  1076] this is interpreted as a reference to the (in)famous [White’s](https://en.wikipedia.org/wiki/White%27s) gentlemen’s club and gambling house, but it seems to more straightforwardly refer to the game, especially when positioned in a pair with E–O.
+In an 1877 catalogue of the British Museum[@CatalogueOfPrintsAndDrawingsI p. 1076] this is interpreted as a reference to the (in)famous [White’s](https://en.wikipedia.org/wiki/White%27s) gentlemen’s club and gambling house, but it seems to more straightforwardly refer to the game, especially when positioned in a pair with E–O.

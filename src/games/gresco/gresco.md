@@ -106,7 +106,7 @@ note that the manuscript above seemed to be something to do with Coinci?
 
 
 This: https://archive.org/details/histoirelittra20riveuoft/page/734/mode/2up?q=griesche
-says it's the same game as as Blanque/Blanche, Azar/Zara
+says it's the same game as Blanque/Blanche, Azar/Zara
 
 Blanque, jeu de hazard: https://archive.org/details/bub_gb_VgLHqfZBcwAC/page/102/mode/2up?q=blanque+hazart
 

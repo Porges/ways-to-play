@@ -20,6 +20,6 @@ Some few references that I have found: In a satirical verse published in 1740, o
 
 ## Play
 
-The equipment for the game consists of a table upon which are painted a number of cards (perhaps 25 or 31),[@OfTheLawsOfChance p. 74] around the edges of a  device somewhat like a roulette wheel. A ball is placed into the device (called a “worm”) and it runs around until it falls into a socket next to one of the cards which are painted on the table.
+The equipment for the game consists of a table upon which are painted a number of cards (perhaps 25 or 31),[@OfTheLawsOfChance p. 74] around the edges of a device somewhat like a roulette wheel. A ball is placed into the device (called a “worm”) and it runs around until it falls into a socket next to one of the cards which are painted on the table.
 
 To play, the players stake their money upon one or more of the cards, and then the ball is released. If a player has selected the card upon which the ball falls, they win their bet and are paid out (at 23&ratio;1 or 28&ratio;1 for the number of cards given above).

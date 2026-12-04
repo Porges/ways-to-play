@@ -28,13 +28,13 @@ In Malayalam, spoken in Kerala: <span lang="ml" class="aka">കവടി കള�
 > 3. ചുട്ടിക്കളി - cuṭṭikkaḷi
 > 4. കിളിമാസ്‌ - kiḷimās‌
 > 5. ടയംകളി - ṭayaṅkaḷi
-> 6. നാടൻപന്തുകളി  - nāṭanpantukaḷi
-> 7. കബടി  - kabaṭi
+> 6. നാടൻപന്തുകളി - nāṭanpantukaḷi
+> 7. കബടി - kabaṭi
 > 8. ഓണത്തിനുളള വിനോദങ്ങൾ, കളികൾ - ōṇattinuḷaḷa vinōdaṅṅaḷ, kaḷikaḷ
 > 9. കല്ലുകളി - kallukaḷi - knucklebones
 > 10. ഓടിപ്രാന്തി - ōṭiprānti
 > 11. കുഴിതപ്പിക്കളി - kuḻitappikkaḷi
-> 12. കൈത്തല്ല്‌  - kaittall‌
+> 12. കൈത്തല്ല്‌ - kaittall‌
 > 13. പീച്ചാംകുഴൽ - pīccāṅkuḻal 
 
 In Tamil, <span lang="ta" class="aka">தாயம்</span> (<span lang="ta-Latn" class="aka">tāyam</span> ‘dice’).

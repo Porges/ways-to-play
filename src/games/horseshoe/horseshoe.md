@@ -47,7 +47,7 @@ or anything else that the players have to hand.
 
 In English the game has no standard name, not being widespread, but it has been called “horseshoe”, or also “<span class="aka">bar</span>”.[@MeditoBoxFront]
 
-In Cantonese it is called ‘cleft lip game’ (<span lang="yue" class="aka">崩口棋</span> <span lang="yue-Latn-jyutping" class="aka">bong¹ hau² kei⁴</span>),[@KoreanGames p.  100][@PangHauKiImage][^culintranslit] because of the shape of the board. In Hindi it is called <span lang="hi-Latn" class="aka">do-guṭī</span> (<span lang="hi" class="aka">दो गुटी</span> ‘two pieces’, perhaps Urdu <span lang="ur" class="aka">دو گتھی</span>).[@GuptaD p. 143][^corrupted]
+In Cantonese it is called ‘cleft lip game’ (<span lang="yue" class="aka">崩口棋</span> <span lang="yue-Latn-jyutping" class="aka">bong¹ hau² kei⁴</span>),[@KoreanGames p. 100][@PangHauKiImage][^culintranslit] because of the shape of the board. In Hindi it is called <span lang="hi-Latn" class="aka">do-guṭī</span> (<span lang="hi" class="aka">दो गुटी</span> ‘two pieces’, perhaps Urdu <span lang="ur" class="aka">دو گتھی</span>).[@GuptaD p. 143][^corrupted]
 
 [^corrupted]: A corrupted (and unplayable) version of this game appears in @GamesOfTheWorld [265] under the name “Do-quti”.
 
@@ -123,7 +123,7 @@ This theme is also known in the Mongolian version of the game, where the circula
 > The initial placement of the pieces.
 
 
-Each player has two matching pieces. The game board is set up in the initial position as shown above. On each player’s turn, they select one of their pieces to move into the empty position on the board. The chosen piece must move along one of the lines on the board (or, on the boards with a  “well”, it must not move over the circle). If a player is unable to move one of their pieces, since they are both blocked, then they lose.
+Each player has two matching pieces. The game board is set up in the initial position as shown above. On each player’s turn, they select one of their pieces to move into the empty position on the board. The chosen piece must move along one of the lines on the board (or, on the boards with a “well”, it must not move over the circle). If a player is unable to move one of their pieces, since they are both blocked, then they lose.
 
 ## Analysis
 

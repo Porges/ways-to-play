@@ -9,7 +9,7 @@ date modified: 2025-02-08
 
 # H. J. R. Murray
 
-[H. J. R.  Murray](https://en.wikipedia.org/wiki/H._J._R._Murray)[^son] (1868–1955) is a very
+[H. J. R. Murray](https://en.wikipedia.org/wiki/H._J._R._Murray)[^son] (1868–1955) is a very
 important figure in the history of board games studies. He published two key
  works: @Murray in 1913 and @Murray2 in 1951.
 

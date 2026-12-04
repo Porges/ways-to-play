@@ -52,8 +52,8 @@ The banker spins the teetotum and covers it with another bowl. Players then plac
 
 Any players who have chosen a bet that matches the outcome win. If they placed a bet on a single outcome they win 3× back, if they placed a bet on two outcomes they win 1× back.[@TheBelangkasGame] All other stakes are lost.
 
-@GamblingGamesOfMalaya gives the more precise (harsh) returns of 2.7× and 0.9×.  More modern versions might pay 2.85×/2.9× and .95×.[@KingCrab]
+@GamblingGamesOfMalaya gives the more precise (harsh) returns of 2.7× and 0.9×. More modern versions might pay 2.85×/2.9× and .95×.[@KingCrab]
 
-Recent versions of the game also include a third bet type, which wins on one symbol, pushes (neither wins nor loses) on another, and loses on the other two.  This pays 2× or 1.95×.[@KingCrab]
+Recent versions of the game also include a third bet type, which wins on one symbol, pushes (neither wins nor loses) on another, and loses on the other two. This pays 2× or 1.95×.[@KingCrab]
 
 Several online implementations also provide a three-way bet which pays 0.3×.

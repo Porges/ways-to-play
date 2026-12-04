@@ -10,7 +10,7 @@ equipment: Board game
 ---
 # Cetro
 
-Cetro is a [traversal game](articles/families/traversal-games/traversal-games.md) for two players that was  published at the start of the 20th century in Germany by J. W. Spear & Son.
+Cetro is a [traversal game](articles/families/traversal-games/traversal-games.md) for two players that was published at the start of the 20th century in Germany by J. W. Spear & Son.
 
 > [!figure]
 >

@@ -435,7 +435,7 @@ The game is featured in many titles of the
 
 #### <span class="aka">Underground <span lang="ja-Latn">Chinchirorin</span></span>
 
-This version of the game is played in the manga/anime series [<cite>Kaiji: Against All Rules</cite>](https://en.wikipedia.org/wiki/Kaiji:_Against_All_Rules) (2011).  The payoffs are again different, with <Dice type="japanese">111</Dice> becoming the highest roll.
+This version of the game is played in the manga/anime series [<cite>Kaiji: Against All Rules</cite>](https://en.wikipedia.org/wiki/Kaiji:_Against_All_Rules) (2011). The payoffs are again different, with <Dice type="japanese">111</Dice> becoming the highest roll.
 
 There are several variations to the main rules:
 

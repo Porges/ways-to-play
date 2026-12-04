@@ -49,7 +49,7 @@ In the Philippines, it has been known as <span lang="fil" class="aka">capona</sp
 
 See also this for more terms: https://babel.hathitrust.org/cgi/pt?id=uc1.$c199154&seq=300&q1=rouge
 
-The play of the game is straightforward. The game master or croupier — called <span lang="zh-Hant">揸攤人</span>/<span lang="zh-Hans">揸摊人</span> (Mandarin: <span lang="cmn-Latn-pinyin">zhā tān rén</span>) or <span lang="zh-Hant">攤官</span>/<span lang="zh-Hans">摊官</span> (Mandarin: <span lang="cmn-Latn-pinyin">tān guān</span>, Cantonese: <span lang="yue-Latn-jyutping">taan¹ gun¹</span>) — sits or stands at one end of the table.  Before them, they have a large pile of small identical objects; traditionally Chinese cash coins (<span lang="zh">釐</span>) were used, but more recently white buttons or white stones similar to go stones have been used. The game master has a cup called the ‘spreading cup’ <span lang="zh-Hant">攤盅</span>/<span lang="zh-Hans">摊盅</span> which is used to take a random number of items from the large pile and cover them while bets are placed.
+The play of the game is straightforward. The game master or croupier — called <span lang="zh-Hant">揸攤人</span>/<span lang="zh-Hans">揸摊人</span> (Mandarin: <span lang="cmn-Latn-pinyin">zhā tān rén</span>) or <span lang="zh-Hant">攤官</span>/<span lang="zh-Hans">摊官</span> (Mandarin: <span lang="cmn-Latn-pinyin">tān guān</span>, Cantonese: <span lang="yue-Latn-jyutping">taan¹ gun¹</span>) — sits or stands at one end of the table. Before them, they have a large pile of small identical objects; traditionally Chinese cash coins (<span lang="zh">釐</span>) were used, but more recently white buttons or white stones similar to go stones have been used. The game master has a cup called the ‘spreading cup’ <span lang="zh-Hant">攤盅</span>/<span lang="zh-Hans">摊盅</span> which is used to take a random number of items from the large pile and cover them while bets are placed.
 
 > [!figure]
 >
@@ -63,7 +63,7 @@ The play of the game is straightforward. The game master or croupier — cal
 >
 > A game of fan-tan as played in Guangzhou, from @ChinaAHistoryOfTheLaws [p. 386]. The game master (seated at the far end of the table) appears to have two assistants, one to his right and one seated nearer the bettors.
 
-Spreading cup used to spread out coins:  (http://www.ims.sdu.edu.cn/__local/F/F1/39/92CAD2D39E53B9090BDDAC265CC_F0836209_6D7B5.pdf)
+Spreading cup used to spread out coins: (http://www.ims.sdu.edu.cn/__local/F/F1/39/92CAD2D39E53B9090BDDAC265CC_F0836209_6D7B5.pdf)
 
 The game master might have an assistant called <span lang="zh">荷官</span> (Mandarin <span lang="cmn-Latn-pinyin">hé guān</span>, Cantonese <span lang="yue-Latn-jyutping">ho⁴ gun¹</span>),[@OverseasChineseNZ p. 29] who is in charge of collecting any lost bets and paying out won bets. In larger games there might be two assistants called <span lang="yue">打荷</span> (Cantonese <span lang="yue-Latn-jyutping">daa² ho⁴</span>) and <span lang="yue">二荷</span> (Cantonese <span lang="yue-Latn-jyutping">ji⁶ ho⁴</span>).[@GamblingGamesOfMalaya p. 118]
 

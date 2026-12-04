@@ -20,7 +20,7 @@ linter-yaml-title-alias: '<span lang="jv">ꦛꦺꦴꦛꦶꦠ꧀</span> · <span 
 ---
 # <span lang="jv">ꦛꦺꦴꦛꦶꦠ꧀</span> · <span lang="jv-Latn" class="noun">Thothit</span>
 
-<span lang="jv-Latn" class="noun aka">Thothit</span> (<span lang="jv" class="aka">ꦛꦺꦴꦛꦶꦠ꧀</span>)[@JavaanschHandwoordenboek 1010] is a [fishing game](articles/families/fishing-games/fishing-games.md) from Java for three players,  played with [Ceki cards](articles/cards/ceki/ceki.md). The goal is to collect matching pairs of cards, especially red-stamped ones.
+<span lang="jv-Latn" class="noun aka">Thothit</span> (<span lang="jv" class="aka">ꦛꦺꦴꦛꦶꦠ꧀</span>)[@JavaanschHandwoordenboek 1010] is a [fishing game](articles/families/fishing-games/fishing-games.md) from Java for three players, played with [Ceki cards](articles/cards/ceki/ceki.md). The goal is to collect matching pairs of cards, especially red-stamped ones.
 
 > [!aside]
 >
@@ -38,7 +38,7 @@ Once seats are chosen, the first player must be selected. This can be done by de
 
 The first player is called the <span lang="jv">ꦫꦗ</span> <span lang="jv-Latn">raja</span> ‘king’, the second (seated to their right) is called <span lang="jv">ꦥꦠꦶꦃ</span> <span lang="jv-Latn">patih</span> ‘king’s advisor’, and the last player (on the <span lang="jv-Latn">raja</span>’s left) is called <span lang="jv">ꦲꦸꦚꦶꦏ꧀</span> <span lang="jv-Latn">unyik</span> ‘last’.
 
-The cards are shuffled and dealt out by the <span lang="jv-Latn">unyik</span>.  To each player they deal seven cards face-down and six cards face-up. The face-down cards are the players’ hands, and the face-up cards form a pool of eighteen cards in the middle. The remaining 21 cards are placed in a pile face-down to form the stock.
+The cards are shuffled and dealt out by the <span lang="jv-Latn">unyik</span>. To each player they deal seven cards face-down and six cards face-up. The face-down cards are the players’ hands, and the face-up cards form a pool of eighteen cards in the middle. The remaining 21 cards are placed in a pile face-down to form the stock.
 
 The <span lang="jv-Latn">patih</span> takes all the face-up cards and arranges them according to their rank.
 
@@ -70,7 +70,7 @@ According to @JavaanseKaartspelen [p. 72], among Chinese people in Surakarta the
 
 ### <span id="sackson">Sid Sackson’s description</span>
 
-[Sid Sackson](articles/people/sid-sackson.md) describes the game in @CardGamesAroundTheWorld [11–2].  However, he misses the second part of the player’s turn (turning a card from the stock).
+[Sid Sackson](articles/people/sid-sackson.md) describes the game in @CardGamesAroundTheWorld [11–2]. However, he misses the second part of the player’s turn (turning a card from the stock).
 
 The rules are given in terms of standard playing cards: from two decks, take the <Cards>shdA–9</Cards> and <Cards>cJQK</Cards>, giving 60 cards. The <Cards>AJQK</Cards> cards are all considered to be <Cards>1</Cards> and thus match.
 
@@ -84,7 +84,7 @@ He also offers simplified scoring: score one point per _identical_ pair. As an a
 
 [^fn0]: Old orthography: <span lang="jv-Latn" class="aka">Enṭit</span>.
 
-Deal 14 cards each and 12 to the table. Play as in the description above.  Captured cards are placed face-up.
+Deal 14 cards each and 12 to the table. Play as in the description above. Captured cards are placed face-up.
 
 For scoring, each identical quadruplet (<span lang="jv">ꦲꦺꦤ꧀ꦛꦶꦠ꧀</span>(?) <span lang="jv-Latn">enthit</span>) of black cards is worth 50 points. An identical pair of black cards is worth 10 points. An identical red quadruplet (<span lang="jv">ꦲꦺꦤ꧀ꦛꦶꦠ꧀ ꦲꦧꦁ</span> <span lang="jv-Latn">enthit abang</span>) is worth 100 points, and a pair of identical red-stamped cards 20 points. A single red-stamped card by itself scores 10 points.
 

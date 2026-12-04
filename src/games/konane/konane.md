@@ -58,7 +58,7 @@ The gods were also rumoured to enjoy <span lang="haw">kōnane</span>: the volcan
 goddess <span class="noun" lang="haw">Pele</span> was said to play it at her home in <span class="noun"
 lang="haw">Hale-maʻumaʻu</span> crater.[@Ellis17 p. 183]
 
-The earliest written record we have of the game is from James King,[^cookkilled] who was an officer that sailed on board Captain Cook’s third voyage to the Pacific.  In an entry dated March 1779, he wrote:
+The earliest written record we have of the game is from James King,[^cookkilled] who was an officer that sailed on board Captain Cook’s third voyage to the Pacific. In an entry dated March 1779, he wrote:
 
 [^cookkilled]: At the time of the entry quoted, Captain Cook himself had been killed. James King completed the official account of the voyage upon returning to England.
 

@@ -1,0 +1,36 @@
+extends: existence
+message: "Use one space between words: replace '%s' with '%s'."
+level: error
+scope: text & ~blockquote
+nonword: true
+action:
+  name: replace
+  params:
+    - ' '
+raw:
+  - '(?<=\S) {2,}(?=\S)'
+tests:
+  - name: rejects multiple spaces in prose
+    input: 'A  sentence.'
+    contains: "with ' '"
+  - name: accepts one space
+    input: 'A sentence.'
+    absent: WaysToPlay.DoubleSpace
+  - name: ignores blockquotes
+    input: '> A  quotation.'
+    absent: WaysToPlay.DoubleSpace
+  - name: reports spaces in callouts parsed as prose
+    input: |
+      > [!todo]
+      >
+      > A  quotation.
+    contains: WaysToPlay.DoubleSpace
+  - name: ignores nested blockquotes
+    input: '> > A  quotation.'
+    absent: WaysToPlay.DoubleSpace
+  - name: ignores code
+    input: '`A  code sample`'
+    absent: WaysToPlay.DoubleSpace
+  - name: ignores spaces in HTML attributes
+    input: '<span lang="fr"  class="noun">Bonjour</span>'
+    absent: WaysToPlay.DoubleSpace

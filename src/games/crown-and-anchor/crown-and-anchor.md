@@ -118,13 +118,13 @@ An interesting patent lodged in England in 1895 (see image) indicates that the c
 
 The game has also at times been called “bubble and buck”,[@BubbleBuck1911]
 “bumble and buck”,[@APrivateInTheGuards p. 189] “diddlum
-buck”[@SmallerSlangDictionary p. 44]  or “toodlum buck(s)”.[^teetotum]
+buck”[@SmallerSlangDictionary p. 44] or “toodlum buck(s)”.[^teetotum]
 
 [^teetotum]: This name was also used in Australia to refer to a children’s game played with a teetotum; perhaps the version on sale here is Crown & Anchor played with a teetotum.[@ToodlumBucks]
 
 ### Boer War
 
-The game seems to have first became popular with British soldiers during the [Second Boer War](https://en.wikipedia.org/wiki/Second_Boer_War) (1899–1902), when British and Australian troops fought alongside American volunteers. It was possibly transmitted from American troops at this time. [Sir Bertram Fox Hayes](https://en.wikipedia.org/wiki/Bertram_Fox_Hayes) describes the game being played aboard his ship,[^ship] while transporting troops to South Africa.[@HullDown p. 103]  In 1900, the game is recorded as having been played by English <abbr class="initialism" title="prisoners of war">POW</abbr>s at the [Waterval](https://en.wikipedia.org/wiki/Waterval) prison camp, under both the names of “chuck-a-luck”[@AGlimpseAtWaterval] and “crown and anchor”.[@TrooperMilverton] British soldiers’ diaries also record the game being played in military camps at [De Aar](https://en.wikipedia.org/wiki/De_Aar)[@AutobiographyOfAMilitaryGreatCoat p. 391] and on transport ships.[@DukeOfLancastersOwn p. 157]
+The game seems to have first became popular with British soldiers during the [Second Boer War](https://en.wikipedia.org/wiki/Second_Boer_War) (1899–1902), when British and Australian troops fought alongside American volunteers. It was possibly transmitted from American troops at this time. [Sir Bertram Fox Hayes](https://en.wikipedia.org/wiki/Bertram_Fox_Hayes) describes the game being played aboard his ship,[^ship] while transporting troops to South Africa.[@HullDown p. 103] In 1900, the game is recorded as having been played by English <abbr class="initialism" title="prisoners of war">POW</abbr>s at the [Waterval](https://en.wikipedia.org/wiki/Waterval) prison camp, under both the names of “chuck-a-luck”[@AGlimpseAtWaterval] and “crown and anchor”.[@TrooperMilverton] British soldiers’ diaries also record the game being played in military camps at [De Aar](https://en.wikipedia.org/wiki/De_Aar)[@AutobiographyOfAMilitaryGreatCoat p. 391] and on transport ships.[@DukeOfLancastersOwn p. 157]
 
 [^ship]: The SS [<cite>Britannic</cite>.](https://en.wikipedia.org/wiki/SS_Britannic_(1874))
 
@@ -272,7 +272,7 @@ In 1940, it was reported that [Australian Imperial Force](https://en.wikipedia.o
 
 
 > [!todo]
-> As in the Boer and First World Wars, the game was played by prisoners in  and concentration camps.
+> As in the Boer and First World Wars, the game was played by prisoners in and concentration camps.
 
 ### Post-War
 
@@ -562,7 +562,7 @@ In Bali the game is played in many forms and known under many names: <span lang=
 
 Bali is (based on appearances on the internet) possibly the part of the world where the game is currently the most popular; this despite all gambling being illegal in the country.
 
-As in many cultures, gambling is often associated with religious festivals.  While other Balinese gambling activities such as the [cock-fight](https://en.wikipedia.org/wiki/Cockfight#Indonesia) are restricted to men, the game can be played by anyone, including young children.
+As in many cultures, gambling is often associated with religious festivals. While other Balinese gambling activities such as the [cock-fight](https://en.wikipedia.org/wiki/Cockfight#Indonesia) are restricted to men, the game can be played by anyone, including young children.
 
 > [!figure]
 >

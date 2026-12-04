@@ -9,7 +9,7 @@ linter-yaml-title-alias: My Sow (Has) Pigged
 ---
 # My Sow (Has) Pigged
 
-<span class="aka">My Sow Has Pigged</span> is an English game that was already described as ‘obsolete’ in the 19th century.[@TheAmericanHoyle3 p. 484] It seems to have been popular from the 17th to 18th centuries.  It was at first a gambling game, and then later a children’s game, and was played with a standard 52-card deck.
+<span class="aka">My Sow Has Pigged</span> is an English game that was already described as ‘obsolete’ in the 19th century.[@TheAmericanHoyle3 p. 484] It seems to have been popular from the 17th to 18th centuries. It was at first a gambling game, and then later a children’s game, and was played with a standard 52-card deck.
 
 Other than that, the rules are not known. From several references, the aim of the game was to achieve a hand entirely composed of cards of the same suit, by swapping cards with other players. Thus it is similar (perhaps even the same game) as [Whehee](games/whehee/whehee.md), but it is hard to say without knowing the exact rules.
 
@@ -34,7 +34,7 @@ In 1621, the poet John Taylor included it in [a list of games](articles/lists/jo
 
 It is mentioned by [Fanny Burney](https://en.wikipedia.org/wiki/Frances_Burney) in her journal of 1770, alongside other card games that she played: “Pope Joan, my lady’s hole [later corrected or bowdlerized by herself to ‘commerce’], or <i>my sow’s Pig’d</i>”.[@FannyBurney p. 121]
 
-In (much) later sources it is said to be the same as “<span class="aka">My Bird Sings</span>”.[@TaylorHistory p.  311][^fn0]
+In (much) later sources it is said to be the same as “<span class="aka">My Bird Sings</span>”.[@TaylorHistory p. 311][^fn0]
 
 
 [^fn0]: This reference also mentions “my hen hath laid”, but that is apparently a different game (see [Circle Chases](games/circle-chases/circle-chases.md)).

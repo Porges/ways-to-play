@@ -355,7 +355,7 @@ Archibald Dudingston Willis (1842–1908)[@ADWillis_IPCS] was a very early manuf
 > noborder: true
 > ```
 >
->  Cards in the later Willis style, this deck possibly produced by A. D. Willis.  The deck is a 500 deck and includes <Cards>⑪</Cards>s, <Cards>⑫</Cards>s, and <Cards>⑬</Cards>s. An unusual detail is that the tail of the <Cards>Q</Cards> index is truncated on the red cards. 
+>  Cards in the later Willis style, this deck possibly produced by A. D. Willis. The deck is a 500 deck and includes <Cards>⑪</Cards>s, <Cards>⑫</Cards>s, and <Cards>⑬</Cards>s. An unusual detail is that the tail of the <Cards>Q</Cards> index is truncated on the red cards.
 
 > [!figure]
 >

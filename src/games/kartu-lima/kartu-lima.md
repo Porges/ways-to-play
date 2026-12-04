@@ -59,7 +59,7 @@ An optional rule is that anyone who is dealt a hand of five <span lang="jv-Latn"
 
 Players may also make bets on specific cards, called “roosters” (<span lang="jv-Latn">jagoan</span>, formal <span lang="jv-Latn">sawungan</span>).
 
-The first method is called “challenge of roosters” (<span lang="jv-Latn">jagoan tantangan</span>): if a player has a <span lang="jv-Latn">dika</span> card amongst the five cards in their hand, they may place it face-down on the table.  This becomes their rooster (<span lang="jv-Latn">jago</span>), and they place a bet on top of the card. Other players may also (but don’t have to) place rooster bets, with the same amount on their cards. Any player that can “kill” a card with their rooster wins their bet amount from the other players who placed bets.
+The first method is called “challenge of roosters” (<span lang="jv-Latn">jagoan tantangan</span>): if a player has a <span lang="jv-Latn">dika</span> card amongst the five cards in their hand, they may place it face-down on the table. This becomes their rooster (<span lang="jv-Latn">jago</span>), and they place a bet on top of the card. Other players may also (but don’t have to) place rooster bets, with the same amount on their cards. Any player that can “kill” a card with their rooster wins their bet amount from the other players who placed bets.
 
 The second method is called “steady roosters” (<span lang="jv-Latn">jagoan tetep</span>); under this version, all players must place a rooster bet whether or not they have a <span lang="jv-Latn">dika</span> card or not, but those without cannot win anything. Players without <span lang="jv-Latn">dika</span> cards choose an arbitrary card to place face-down, so that it is not known who has roosters or not.
 
@@ -231,7 +231,7 @@ There are four cards in this group; the 9 of Strings outranks the 8 of Strings, 
 
 ### <span lang="jv-Latn">Dika</span>
 
-The remaining 12 cards are in this group.  The name of this group comes from the work <span lang="jv-Latn">mardika</span> meaning ‘free, independent, not in service to someone else’. This group should really be thought of as 12 different groups,[^fn0] one for each card, as the cards in this group can only be beaten by their identical copy (there are two copies of each card).
+The remaining 12 cards are in this group. The name of this group comes from the work <span lang="jv-Latn">mardika</span> meaning ‘free, independent, not in service to someone else’. This group should really be thought of as 12 different groups,[^fn0] one for each card, as the cards in this group can only be beaten by their identical copy (there are two copies of each card).
 
 [^fn0]: As pointed out in @JavaanseKaartspelenReview [p. 350].
 
@@ -400,7 +400,7 @@ Meaning “cross-eyed”:
 Myriad cards other than the 1 Myriads
 </dt>
 <dd>
-In Yogyakarta these were referred to as “Secadiningrat”, after <a href="https://id.wikipedia.org/wiki/Tan_Jin_Sing">Tan Jin Sing</a> (c.  1760–1831), an official of Chinese descent who held the title Radèn Tumenggung Secadiningrat from 1813.
+In Yogyakarta these were referred to as “Secadiningrat”, after <a href="https://id.wikipedia.org/wiki/Tan_Jin_Sing">Tan Jin Sing</a> (c. 1760–1831), an official of Chinese descent who held the title Radèn Tumenggung Secadiningrat from 1813.
 </dd>
 <dt>
 <span lang="jv-Latn">Tambur</span> (4 Coins)

@@ -19,7 +19,7 @@ especially one of its descendants, such as “Chinese Checkers”.
 Other examples are:
 * Barricade
 * Breakthrough [@OxfordBG p. 144]
-* Colorado  [@OxfordBG p. 137]
+* Colorado [@OxfordBG p. 137]
 * <span lang="fr">Conspirateurs</span>  [@NewRules p. 111]
 * Conquest [@OxfordBG p. 142]
 * [Cetro](games/cetro/cetro.md)
@@ -27,10 +27,10 @@ Other examples are:
 * [Five Field Gonu](games/five-field-gonu/five-field-gonu.md)
 * [Halma](games/halma/halma.md)
 * Jumpin
-* Pasta  [@OxfordBG p. 139–40]
-* Permutations  [@OxfordBG p. 136–7]
+* Pasta [@OxfordBG p. 139–40]
+* Permutations [@OxfordBG p. 136–7]
 * Philosopher’s football [@NewRules p. 112]
-* Quandary  [@OxfordBG p. 140–1]
+* Quandary [@OxfordBG p. 140–1]
 * Salta [@OxfordBG p. 135]
 * Tablan [@OxfordBG p. 133]
 * Trippples [@OxfordBG p. 141–2]

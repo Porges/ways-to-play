@@ -36,7 +36,7 @@ The two sides of the throwing-sticks are called (in Amharic) the <span lang="am"
 
 In Geʽez the game is called <span lang="gez" class="aka">(አል)ሕዝል</span> <span lang="gez-Latn" class="aka">(ʾəl)ḥəzl</span>, <span lang="gez" class="aka">ኅዝል</span> <span lang="gez-Latn" class="aka">ḫəzl</span>.[@ComparativeGeez p. 253]
 
-In Amharic it is called <span lang="am" class="aka">ጣብ</span> <span lang="am-Latn">ṭab</span>[@ComparativeGeez p. 253] (the name of the casting pieces used),[@AmharicEnglish2 p. 2142] or <span lang="am">አምባ፡ራስ</span> <span lang="am-Latn">amba-ras</span> ‘fortress-top’.[@AmharicEnglish2 p. 1127] Other names are <span lang="am">አርጴ</span> <span lang="am-Latn">arəppe</span>[@AmharicEnglish2 p.  1160] or <span lang="am">አርቤ</span> <span lang="am-Latn">arəbe</span>.[@SilteAmharicDictionary p. 179]
+In Amharic it is called <span lang="am" class="aka">ጣብ</span> <span lang="am-Latn">ṭab</span>[@ComparativeGeez p. 253] (the name of the casting pieces used),[@AmharicEnglish2 p. 2142] or <span lang="am">አምባ፡ራስ</span> <span lang="am-Latn">amba-ras</span> ‘fortress-top’.[@AmharicEnglish2 p. 1127] Other names are <span lang="am">አርጴ</span> <span lang="am-Latn">arəppe</span>[@AmharicEnglish2 p. 1160] or <span lang="am">አርቤ</span> <span lang="am-Latn">arəbe</span>.[@SilteAmharicDictionary p. 179]
 
 In Silʼte it is <span lang="stv" class="aka">እሮብ</span>[@SilteAmharicDictionary p. 179] (<span lang="stv-Latn">irobi</span>??).
 

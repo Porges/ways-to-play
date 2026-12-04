@@ -331,7 +331,7 @@ The term has been used in this way for a long time; it appears in the <span lang
 
 This term was adopted by gamblers as a nickname and eventually became the standard term for a Japanese gangster.
 
-As to _why_ this particular hand was chosen, there are several options. Note that it is not the only hand that sums to zero; there are 22 such hands.  However, it is the only hand containing an <Cards>8</Cards> and a <Cards>9</Cards> that results in a zero score; thus, seeing as the name of the game <span lang="ja-Latn">Oicho Kabu</span> means “8, 9…” it is naturally followed by “3”.
+As to _why_ this particular hand was chosen, there are several options. Note that it is not the only hand that sums to zero; there are 22 such hands. However, it is the only hand containing an <Cards>8</Cards> and a <Cards>9</Cards> that results in a zero score; thus, seeing as the name of the game <span lang="ja-Latn">Oicho Kabu</span> means “8, 9…” it is naturally followed by “3”.
 
 ### <span id="kabu">Kabu</span>
 
@@ -455,7 +455,7 @@ Shuffle and deal two cards face-down to each player. Each player looks at their 
 
 The goal, as in standard <span class="noun" lang="ja-Latn">Oicho-Kabu</span>, is to get a total as close to 9 as possible, discarding 10s.
 
-After all players have finished requesting new cards, the hands are revealed.  Each player collects the difference from their hand to players with a lower count, and pays the different from their hand to players with a higher count.
+After all players have finished requesting new cards, the hands are revealed. Each player collects the difference from their hand to players with a lower count, and pays the different from their hand to players with a higher count.
 
 The game ends when a player is unable to pay their debts as they have run out of chips. They do not pay any of their remaining chips. Whoever has the most points is the winner.
 

@@ -412,7 +412,7 @@ The game is scored using two different tokens. Traditionally two sizes of seed s
 
 The game is played and scored as in <span class="noun" lang="ms">Balik Lima Belas</span>. Players take one token for each point scored, and if a player wins by completing a <span lang="ms">mata</span> (<span lang="ms">ayam</span> or <span lang="ms">kandang</span>) then they take 10-point tokens instead of single-point tokens. Players keep their seeds separate until one <span lang="ms">bangkong</span> is completed.
 
-Once any player has obtained twenty points (called a <span lang="ms">bangkong</span>, ‘large frog’?), the partnerships pool their tokens.  The side with the larger number of points wins the <span lang="ms">bangkong</span> and records this number. The number of excess points above the other team they have is also recorded. All tokens are then returned to the pool.
+Once any player has obtained twenty points (called a <span lang="ms">bangkong</span>, ‘large frog’?), the partnerships pool their tokens. The side with the larger number of points wins the <span lang="ms">bangkong</span> and records this number. The number of excess points above the other team they have is also recorded. All tokens are then returned to the pool.
 
 Once a fixed number of <span lang="ms">bangkong</span> have been completed, the overall scores are tallied. The partnership with fewer <span lang="ms">bangkong</span> pays the team with more for the difference between their totals (e.g. $20 per <span lang="ms">bangkong</span>). The partnership with fewer ‘excess points’ also pays for the difference (e.g. 10¢ per point).
 
@@ -420,7 +420,7 @@ Once a fixed number of <span lang="ms">bangkong</span> have been completed, the 
 
 ### <span class="noun aka" lang="jv-Latn" id="gonggong">Gonggong</span>
 
-<span class="noun" lang="jv-Latn">Gonggong</span> (from Makassarese <span lang="mak" class="aka">ᨁᨚᨁᨚ</span>) is a very similar game. It was reported in South Sulawesi in the 19th century.[@MakassaarschWoordenboek p. 69] In the 1940s it is recorded in Java, where it is described as being played mostly by women.[@JavaanseKaartspelen p. 94–97] A game of this name  was also played by Javan emigrants in Suriname up until at least the 1970s.
+<span class="noun" lang="jv-Latn">Gonggong</span> (from Makassarese <span lang="mak" class="aka">ᨁᨚᨁᨚ</span>) is a very similar game. It was reported in South Sulawesi in the 19th century.[@MakassaarschWoordenboek p. 69] In the 1940s it is recorded in Java, where it is described as being played mostly by women.[@JavaanseKaartspelen p. 94–97] A game of this name was also played by Javan emigrants in Suriname up until at least the 1970s.
 
 > [!figure]
 >

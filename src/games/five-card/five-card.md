@@ -38,7 +38,7 @@ See: @EthnographicPsychology
 
 > [!todo] (Re above footnote, Could this be the source of the "sticks" game given in some places?)
 
-@CardGamesAmongAborigines [p. 250]  Also called "putkad" or "tent" (10).
+@CardGamesAmongAborigines [p. 250] Also called "putkad" or "tent" (10).
 
 
 ## <span class="aka">Bullfighting</span>
@@ -49,7 +49,7 @@ The equivalent game played with Chinese dominoes is known as Bullfighting (<span
 
 Compare also: https://anthonylesq.blogspot.com/2017/01/koo-kiew-che-jiu-chinese-gambling-game.html
 
-It is possible that the Chinese game is the original source of the Japanese one, but it is not clear to me at this point due to differences in the the way that they are played.
+It is possible that the Chinese game is the original source of the Japanese one, but it is not clear to me at this point due to differences in the way that they are played.
 
 See: https://www.tandfonline.com/doi/abs/10.1080/02664769100000033
 

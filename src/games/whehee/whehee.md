@@ -20,7 +20,7 @@ Whehee is played with a standard 52-card deck.
 
 The aim of the game is to be **Whehee** — that is, to have three cards of the same suit.
 
-Each player is dealt three cards. If anyone is Whehee, they win straight away.  Otherwise, starting from the player on the dealer’s left, and proceeding clockwise, each player exchanges one card with the player next in order. If any player becomes Whehee, then they win.
+Each player is dealt three cards. If anyone is Whehee, they win straight away. Otherwise, starting from the player on the dealer’s left, and proceeding clockwise, each player exchanges one card with the player next in order. If any player becomes Whehee, then they win.
 
 If the dealer exchanges without becoming Whehee, then another round of exchanges is performed, where each player may exchange with _any_ other player. If no one becomes Whehee after this round, then the cards are turned in and another game is dealt.
 

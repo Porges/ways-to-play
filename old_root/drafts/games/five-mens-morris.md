@@ -7,7 +7,7 @@ players: 2
 
 [Five Men’s Morris]{.game-title id="index-five-mens-morris"} or [Six Men’s
 Morris]{.game-title id="index-six-mens-morris"} is a [mill
-game](/families/mill-games.html) game for 2 players. It is less well attested
+game](/families/mill-games.html) for 2 players. It is less well attested
 than the other forms of mill games.
 
 ## References

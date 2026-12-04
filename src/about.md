@@ -151,7 +151,7 @@ The playing-card font is a custom one that is based upon Chris Aguilar’s open 
 
 For Ancient Egyptian, Microsoft’s [Egyptian OpenType font](https://github.com/microsoft/font-tools/blob/main/EgyptianOpenType/eot.md) with quadrat support is used. It is licensed under the [SIL Open Font License 1.1](https://github.com/microsoft/font-tools/blob/main/EgyptianOpenType/font/LICENSE.txt).
 
-The chess-piece font is [NKS30 by Umihotaru](https://booth.pm/ja/items/1949217).  It is a commercial font.
+The chess-piece font is [NKS30 by Umihotaru](https://booth.pm/ja/items/1949217). It is a commercial font.
 
 The inline SVG dice images were made by me using [NKS02 by Umihotaru](https://umihotaru.booth.pm/items/1949118).
 

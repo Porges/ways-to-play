@@ -12,7 +12,7 @@ linter-yaml-title-alias: Novum Quinque
 
 This gambling dice game was popular from the 16th to 18th centuries, especially in France, where it was called <span lang="fr" class="aka noun">Quinque-nove</span>.[@EssayDAnalyse 173] In English sources it is sometimes simply called <span class="aka">Novum</span>, otherwise <span class="aka">Novum Quinque</span>, or <span class="aka">Quinque Nove</span>.
 
-The name of the game comes from the Latin words for five (<span lang="la">quinque</span>) and nine (<span lang="la">novem</span>), which are the losing throws in the game. It is mentioned as “Nouem Quinque” in a list of games from 1579,[@Cyuile 56] and  referenced by Shakespeare as “Novum” in the play [<cite>Love’s Labour’s Lost</cite>](https://en.wikipedia.org/wiki/Love%27s_Labour%27s_Lost) (<abbr>c.</abbr> 1598):
+The name of the game comes from the Latin words for five (<span lang="la">quinque</span>) and nine (<span lang="la">novem</span>), which are the losing throws in the game. It is mentioned as “Nouem Quinque” in a list of games from 1579,[@Cyuile 56] and referenced by Shakespeare as “Novum” in the play [<cite>Love’s Labour’s Lost</cite>](https://en.wikipedia.org/wiki/Love%27s_Labour%27s_Lost) (<abbr>c.</abbr> 1598):
 
 > **Lord Berowne**: The pedant, the braggart, the hedge-priest, the fool, and the boy.\
 > Abate throw at novum, and the whole world again\

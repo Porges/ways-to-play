@@ -67,8 +67,8 @@ There is no ‘flying’ rule.
 
 ### Scoring
 
-Scores are kept by tracking one player’s consecutive wins with stones that match their pieces, placed in the centre of the board. As soon as a winning player loses a game, any score they have accumulated is removed from the middle. A player that wins four games in a row wins a ‘pool’; five in a row is a ‘girl’.  In the past a prospective husband would “win” his wife from her consenting father in this manner.[@SomaliGames p. 503–5]
+Scores are kept by tracking one player’s consecutive wins with stones that match their pieces, placed in the centre of the board. As soon as a winning player loses a game, any score they have accumulated is removed from the middle. A player that wins four games in a row wins a ‘pool’; five in a row is a ‘girl’. In the past a prospective husband would “win” his wife from her consenting father in this manner.[@SomaliGames p. 503–5]
 
 ## See also
 
-Other general references include @OxfordBG, @Zaslavsky [p. 9], @Murray2 [p.  48], @BritishSomaliland [pp. 129–33].
+Other general references include @OxfordBG, @Zaslavsky [p. 9], @Murray2 [p. 48], @BritishSomaliland [pp. 129–33].

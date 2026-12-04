@@ -78,7 +78,7 @@ https://www.youtube.com/watch?v=WvPX0mYlB3g
 
 {/*
 
-لعبة السيجه أو الشيزه كما يطلق عليها كبار السن في منطقة تبوك شمال السعودية, لعبة شعبية ذات شهرة واسعة ولها قوانينها الخاصة بها, وخططها أشبه ما تكون بإستراتيجية حربية تنتهي ب  أكل السيجه  حسن الطالعي رصد لنا في التقرير التالي  كل زوايا اللعبه
+لعبة السيجه أو الشيزه كما يطلق عليها كبار السن في منطقة تبوك شمال السعودية, لعبة شعبية ذات شهرة واسعة ولها قوانينها الخاصة بها, وخططها أشبه ما تكون بإستراتيجية حربية تنتهي ب أكل السيجه حسن الطالعي رصد لنا في التقرير التالي كل زوايا اللعبه
 
 https://www.youtube.com/watch?v=eKqPC19j_n0
 
@@ -91,7 +91,7 @@ https://archive.org/details/wolofofsenegambi0000gamb/page/76/mode/2up?q=mandinka
 
 
 (
-also there ndal said to be very large version of  drafts?
+also there ndal said to be very large version of drafts?
 could be this? https://archive.org/details/ERIC_ED107644/page/n21/mode/2up?q=%22african+checkers%22
 
 or this: (azigo) https://archive.org/details/lccn_66010330/page/16/mode/2up?q=%22african+checkers%22
@@ -113,7 +113,7 @@ shows 5×6? as dara
 
 https://www.persee.fr/doc/jafr_0399-0346_1988_num_58_1_2247
 
-Possibly the same as <span lang="so">kubbad</span>[@SomaliEnglishThesaurus p. 99]/<span lang="so">kurobodo</span>[@SomaliEnglishDictionary p. 87]/<span lang="so">koruböddo</span>/<span lang="so">korkaböd</span>[@SomaliGames p.  506].
+Possibly the same as <span lang="so">kubbad</span>[@SomaliEnglishThesaurus p. 99]/<span lang="so">kurobodo</span>[@SomaliEnglishDictionary p. 87]/<span lang="so">koruböddo</span>/<span lang="so">korkaböd</span>[@SomaliGames p. 506].
 
 Dara also in [@JeuxChezTouaregs].
 

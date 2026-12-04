@@ -48,7 +48,7 @@ In other languages and countries it is known as:
 * English: also known as “<span class="aka">siege</span>”, “<span class="aka" >citadel</span>”,[@MeditoBoxFront] or “<span class="aka">(The New Military Game of) German Tactics</span>” (published by John Jaques & Son)
 * Italian: <span lang="it" class="aka">assalto</span> ‘assault’.[@Fiske p. 147]
 * French: <span lang="fr" class="aka">assaut</span> ‘assault’.[@Fiske p. 147]
-* German: <span lang="de" class="aka">das festungs-spiel</span> or <span lang="de" class="aka">belagerungs-spiel</span> ‘fortress game’ or ‘siege game’.[@Fiske p.  152]
+* German: <span lang="de" class="aka">das festungs-spiel</span> or <span lang="de" class="aka">belagerungs-spiel</span> ‘fortress game’ or ‘siege game’.[@Fiske p. 152]
 * Norwegian: <span lang="no" class="aka">beleiringsspill</span> ‘siege game’
 * Spanish: <span lang="es" class="aka">asalto</span> ‘assault’.[@Fiske p. 147]
 * Swedish: <span lang="sv" class="aka">belägringsspel</span> ‘siege game’, or <span lang="sv" class="aka">fästningsspel</span> ‘fortress game’.[@Fiske p. 147]
@@ -105,7 +105,7 @@ The goal of the attacker is to occupy every point of the fortress, or to surroun
 
 ### Alternate Boards
 
-Many small variations of the board have been published. Some are displayed here.  For these I do not have rules, so it is unclear if horizontal movements were permitted or not.
+Many small variations of the board have been published. Some are displayed here. For these I do not have rules, so it is unclear if horizontal movements were permitted or not.
 
 
 > [!multi-wide]
@@ -137,7 +137,7 @@ Many small variations of the board have been published. Some are displayed here.
 > > noborder: true
 > > ```
 > >
-> > A board variant for [<span lang="de" class="aka">2 Contra 20</span>](https://boardgamegeek.com/image/6417481/asalto) (published by A.  Eggenweiler), played with 20 attackers which are set up on all the lower points.
+> > A board variant for [<span lang="de" class="aka">2 Contra 20</span>](https://boardgamegeek.com/image/6417481/asalto) (published by A. Eggenweiler), played with 20 attackers which are set up on all the lower points.
 
 ### <span class="aka">Royal Garrison</span>
 

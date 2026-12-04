@@ -116,7 +116,7 @@ The fullest expression of this rhyme is along the lines of:
 [^fn0]: Some sources (e.g. @NurseryWitch [374]) give this last line as “… in the old man’s (burial-)ground!”; I have no idea what this means.
 
 
-Aside from its use as a counting-out rhyme, ‘tit-tat-to’ was used to refer to any set of three lined-up objects — in [F. W. N. Bayley](https://en.wikipedia.org/wiki/F._W._N._Bayley)’s 1842 adaptation of the gruesome [Bluebeard](https://en.wikipedia.org/wiki/Bluebeard) fairy-tale, Mrs.  Bluebeard discovers that her husband has murdered his six previous wives, and:[@ComicNurseryTales 19]
+Aside from its use as a counting-out rhyme, ‘tit-tat-to’ was used to refer to any set of three lined-up objects — in [F. W. N. Bayley](https://en.wikipedia.org/wiki/F._W._N._Bayley)’s 1842 adaptation of the gruesome [Bluebeard](https://en.wikipedia.org/wiki/Bluebeard) fairy-tale, Mrs. Bluebeard discovers that her husband has murdered his six previous wives, and:[@ComicNurseryTales 19]
 
 > […] —ah! no more!<br />
 > She bumps her body down on the floor;<br />
@@ -337,7 +337,7 @@ To play, players take turns claiming an entire line, which crosses several point
 
 Yet another variant is played as follows:[@WinningWaysV3 732]
 
-Write down the nine words ‘Spit’, ‘Not’, ‘So’, ‘Fat’, ‘Fop’, ‘As’, ‘If’, ‘In’, and ‘Pan’ on separate pieces of paper. The players take turns taking a single card. A player wins if they collect all the cards with a given letter (e.g.  ‘In’, ‘If’, and ‘Spit’ would win since these are all the words containing ‘i’).
+Write down the nine words ‘Spit’, ‘Not’, ‘So’, ‘Fat’, ‘Fop’, ‘As’, ‘If’, ‘In’, and ‘Pan’ on separate pieces of paper. The players take turns taking a single card. A player wins if they collect all the cards with a given letter (e.g. ‘In’, ‘If’, and ‘Spit’ would win since these are all the words containing ‘i’).
 
 This can be shown to be the same game in the following way (note that the number of letters in each word is the same as the number of lines that can be formed through that square):
 
@@ -471,7 +471,7 @@ Later (but still early, in the computing world) implementations of the game incl
 * <cite>Relay Moe</cite>[@RelayMoe] (relay-based, 1956), the first to
   be programmed with a variable strategy and with a chance of making a mistake
 
-Chickens have also been trained to ‘play’ the game.[@CrossOutALandmark][@TheChickenVanishes][@ChinatownFairIsBack] The first of these games, “Bird Brain”, was developed in the late 1970s by Animal Behavior Enterprises, a company founded by Marian &amp; Keller Breland, who were students of [B. F.  Skinner](https://en.wikipedia.org/wiki/B._F._Skinner), the behavioural psychologist.[@TheMouseWhoReinforced 73] In reality, the game is rigged — the chicken only ever pushes a single button, and the move to be played is chosen by a computer.[@BirdBrainManual]
+Chickens have also been trained to ‘play’ the game.[@CrossOutALandmark][@TheChickenVanishes][@ChinatownFairIsBack] The first of these games, “Bird Brain”, was developed in the late 1970s by Animal Behavior Enterprises, a company founded by Marian &amp; Keller Breland, who were students of [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner), the behavioural psychologist.[@TheMouseWhoReinforced 73] In reality, the game is rigged — the chicken only ever pushes a single button, and the move to be played is chosen by a computer.[@BirdBrainManual]
 
 > [!figure]
 >

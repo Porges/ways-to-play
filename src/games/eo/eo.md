@@ -23,7 +23,7 @@ https://archive.org/details/bim_eighteenth-century_miscellaneous-poems-and-_ruge
 
 mentioned with reference to 1777 https://books.google.co.nz/books?id=btdlAAAAcAAJ&pg=PA1&lpg=PA1&dq=%22genuine+memoirs+of+joshua+crompton%22&source=bl&ots=JcB_XcKRy2&sig=ACfU3U3vyD40SjNTbi469eWKUcybvvtlqg&hl=mi&sa=X&ved=2ahUKEwjK5_7ml9yEAxV_gFYBHblGCt0Q6AF6BAgoEAM#v=onepage&q=table&f=false
 
-“an higher sort of merry-go-round”  1754 https://archive.org/details/s1id13404310/page/226/mode/2up?q=%22the+E-O+table%22
+“an higher sort of merry-go-round” 1754 https://archive.org/details/s1id13404310/page/226/mode/2up?q=%22the+E-O+table%22
 
 https://archive.org/details/gpl_1757542/page/88/mode/2up?q=%22the+E-O+table%22
 

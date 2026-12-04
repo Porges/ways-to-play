@@ -92,7 +92,7 @@ to eliminate enough opposing pieces that it cannot be surrounded.
 > Initial setup of the Chinese board.
 
 
-In China the game is called “Sixteen pursue the general” (<span lang="zh" class="aka">十六趕將軍</span>, Mandarin: <Pronounce lang="cmn-Latn-pinyin"  class="aka" file="pronunciation_zh_十六趕將軍.mp3" pronouncer="j10oyc24e">Shí liù gǎn jiāng jūn</Pronounce>, Cantonese: <span lang="yue-Latn-jyutping" class="aka">sap⁶ luk⁶ gon² zoeng¹ gwan¹</span>).[@Himly p.  469][@CulinChess p. 874][^fn0]
+In China the game is called “Sixteen pursue the general” (<span lang="zh" class="aka">十六趕將軍</span>, Mandarin: <Pronounce lang="cmn-Latn-pinyin"  class="aka" file="pronunciation_zh_十六趕將軍.mp3" pronouncer="j10oyc24e">Shí liù gǎn jiāng jūn</Pronounce>, Cantonese: <span lang="yue-Latn-jyutping" class="aka">sap⁶ luk⁶ gon² zoeng¹ gwan¹</span>).[@Himly p. 469][@CulinChess p. 874][^fn0]
 
 [^fn0]: In older works this is transliterated <span lang="yue-Latn" class="aka">Shap luk kong tséung kwan</span> or <span lang="cmn-Latn" class="aka">Šĭ liu kan tsiang kün</span>.
 

@@ -51,7 +51,7 @@ Unusually, cards are drawn from the stock by passing it around and drawing cards
 
 The round continues until players have used up all the cards in their hands. If some cards are unmatched at the end of the game then they are left on the table.
 
-The dealer (if any) arranges the player’s cards by scoring combinations and counts the points (apparently grouping them into sets of 25 makes this faster).  Any cards that are not part of a combination score their face value (rank).
+The dealer (if any) arranges the player’s cards by scoring combinations and counts the points (apparently grouping them into sets of 25 makes this faster). Any cards that are not part of a combination score their face value (rank).
 
 The player with the highest score is <span lang="jv-Latn">ngeté</span> (‘payment getter’?),[^fn1] the second is <span lang="jv-Latn">tengah</span> ‘centre’ or <span lang="jv-Latn">jangga</span> ‘neck’?, and the last is <span lang="jv-Latn">kete</span> (‘payment giver’?).
 
@@ -63,7 +63,7 @@ There are five possible scoring combinations. (When there are multiple Javanese 
 
 #### Black Thirteen (<span lang="jv">ꦧꦸꦚ꧀ꦕꦶ​ꦲꦶꦉꦁ​ </span> <span lang="jv-Latn">bunci ireng</span> · <span lang="jv">ꦧꦸꦚ꧀ꦕꦶ​ꦕꦶꦩꦷ</span> <span lang="jv-Latn">bunci cimii</span>)
 
-This combination consists of the first three cards of the coin suit, in order.  The combination may be extended by capturing more of the coin cards in _unbroken_ sequence. This gives 13 points per card in the sequence, so three cards scores 39, four cards scores 42, etc.
+This combination consists of the first three cards of the coin suit, in order. The combination may be extended by capturing more of the coin cards in _unbroken_ sequence. This gives 13 points per card in the sequence, so three cards scores 39, four cards scores 42, etc.
 
 The maximum score possible would be all 9 cards for 113 points.
 
@@ -205,7 +205,7 @@ The Chinese version of this game is described under the (French) name of <span l
 
 [^fn2]: See also the English translation of this work, @BitsOfChina [p. 205].
 
-The game is for three players, and uses two decks (120 cards). To deal, the deck is divided into 8 packs of 14 cards, with 8 cards left over. Dice are used to select three packs which will be used as a stock (of 42 cards). Another two packs are selected and combined with the 8 extra cards — these cards will form the central pool of 36 cards. Lastly the three remaining packs are allocated to the players. The last player spreads the pool cards out face up, and also is allowed to look at the last card in the stock to compensate for playing last.  Since they are the last player they will receive this card at the very end of the round, so they can know what to expect.
+The game is for three players, and uses two decks (120 cards). To deal, the deck is divided into 8 packs of 14 cards, with 8 cards left over. Dice are used to select three packs which will be used as a stock (of 42 cards). Another two packs are selected and combined with the 8 extra cards — these cards will form the central pool of 36 cards. Lastly the three remaining packs are allocated to the players. The last player spreads the pool cards out face up, and also is allowed to look at the last card in the stock to compensate for playing last. Since they are the last player they will receive this card at the very end of the round, so they can know what to expect.
 
 Each player then takes turns as usual, playing a card from the hand and one from the (bottom of) the stock. Captures are made by matching rank only.
 

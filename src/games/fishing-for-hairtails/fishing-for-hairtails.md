@@ -14,7 +14,7 @@ linter-yaml-title-alias: '<span lang="zh">釣白魚</span> · Fishing for Hairta
 ---
 # <span lang="zh">釣白魚</span> · Fishing for Hairtails
 
-Fishing for Hairtails <span lang="zh-Hant">釣白魚</span> (Hokkien: <span lang="nan-Latn">tiò pe̍h-hî</span>) is a Hokkien [fishing game](articles/families/fishing-games/fishing-games.md) for two or three players that is played with two-colour chess cards, which are sometimes called <span lang="zh-Hant">釣魚牌</span> ‘fishing cards’.  It may also be called <span lang="zh-Hant">白魚賭</span> ‘hairtail gambling’ or simply <span lang="zh-Hant">釣魚</span> ‘fishing’.
+Fishing for Hairtails <span lang="zh-Hant">釣白魚</span> (Hokkien: <span lang="nan-Latn">tiò pe̍h-hî</span>) is a Hokkien [fishing game](articles/families/fishing-games/fishing-games.md) for two or three players that is played with two-colour chess cards, which are sometimes called <span lang="zh-Hant">釣魚牌</span> ‘fishing cards’. It may also be called <span lang="zh-Hant">白魚賭</span> ‘hairtail gambling’ or simply <span lang="zh-Hant">釣魚</span> ‘fishing’.
 
 In Java (Indonesia), the name <span lang="jv">ꦥꦺꦲꦶ</span> <span lang="jv-Latn">pèhi</span> (<span lang="jv">ꦥꦺꦃꦱꦶ</span> <span lang="jv-Latn">pèhsi</span>) also referred to [a related game](games/pei/pei.md) played with [Ceki cards](articles/cards/ceki/ceki.md).[@deClercqPehiSpel]
 
