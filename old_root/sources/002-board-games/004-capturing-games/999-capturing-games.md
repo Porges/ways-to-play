@@ -87,7 +87,7 @@ Ref: [@OxfordBG; @Bell, p. 89]
 
 Ref: [@OxfordBG]
 
-TBC: Possibly the name is “الطاب” or “الطَّاب” (al-tab) in Arabic...
+TBC: Possibly the name is “الطاب” or “الطَّاب” (al-tab) in Arabic…
 
 ### Deleb (TODO: Somali)
 

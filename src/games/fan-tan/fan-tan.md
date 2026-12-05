@@ -275,7 +275,7 @@ From Buginese dictionary:
 
 {/*
 From Makassarese dictionary:
-... soort van kinderspel, waarbij een zeker aantal pitten in vieren verdeeld wordt, en men vooraf raden moet, hoeveel er alsdan overschieten zullen. Het antwoord luidt "tarrusuna", d. i., dat er niets overschiet, — serena, d.i. dat er één overblijft, — ruwanna, dat er twee, of: tallunna, dat er drie resten. Boeg. idem. Jav. ____
+… soort van kinderspel, waarbij een zeker aantal pitten in vieren verdeeld wordt, en men vooraf raden moet, hoeveel er alsdan overschieten zullen. Het antwoord luidt "tarrusuna", d. i., dat er niets overschiet, — serena, d.i. dat er één overblijft, — ruwanna, dat er twee, of: tallunna, dat er drie resten. Boeg. idem. Jav. ____
 */}
 
 See: https://archive.org/details/dajackschdeutsc00hardgoog/page/260/mode/2up?q=%22baKetjek%22, https://archive.org/details/hindujavanesemus0000jaap/page/148/mode/2up?q=%22ketjek%22

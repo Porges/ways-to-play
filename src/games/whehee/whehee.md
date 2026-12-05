@@ -65,7 +65,7 @@ More relevant to the 17th-century game, we find in the play [<cite>The Coxcombe<
 >
 > _Urs[ula]._ Farewell good hobby-horse—weehee— _Exit._
 
-... or in the book <cite>The Rape of the Bride</cite>, 1723:[@RapeOfTheBride 24]
+… or in the book <cite>The Rape of the Bride</cite>, 1723:[@RapeOfTheBride 24]
 
 > The Clime’s Produce, is hardy, strong,<br/>
 > Where _Boreas_ Breath does Life prolong.<br/>
@@ -78,13 +78,13 @@ More relevant to the 17th-century game, we find in the play [<cite>The Coxcombe<
 
 [^fn2]: “believe me”
 
-... or in the pamphlet <cite>The Character of a Coffee-House</cite>:[@CharacterCoffeeHouse 6]
+… or in the pamphlet <cite>The Character of a Coffee-House</cite>:[@CharacterCoffeeHouse 6]
 
 > To discourse him seriously is to read the _Ethicks to a Monkey_, or make an Oration to Caligula’s horse,[^fn3] whence you can only expect a _weehee_ or _Jadish spurn_; […]
 
 [^fn3]: [Incitatus](https://en.wikipedia.org/wiki/Incitatus)
 
-... you get the idea.
+… you get the idea.
 
 In the commentary of @FrancisWillughby [p. 290] it is suggested that the sound is of the “squealing of piglets” (clearly inaccurate, going by the above quotes), and that the game is related to [My Sow (Has) Pigged](games/my-sow-pigged/my-sow-pigged.md).
 

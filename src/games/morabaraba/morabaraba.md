@@ -215,7 +215,7 @@ In Lesotho, there are some well-known strategems (<span lang="st">mawa</span>/<s
 There are also others that I have not been able to figure out; see the sources linked above.
 
 > [!todo]
-> Unfortunately I have not been able to figure out exactly what they represent, but possibly they are names of specific piece formations.[@TransmitterOfAccolades] The Sesotho names are: <span lang="st">tjhitja</span>/<span lang="st">chitja</span> (‘hornless’ or ‘round’), which is apparently a winning strategy; <span lang="st">katapane</span>, another good strategy; and <span lang="st">qheane</span>, which is a poor or losing strategy.[@MasculinityAccordion p. 185–6] also ... seakgela/seakhela and qholo
+> Unfortunately I have not been able to figure out exactly what they represent, but possibly they are names of specific piece formations.[@TransmitterOfAccolades] The Sesotho names are: <span lang="st">tjhitja</span>/<span lang="st">chitja</span> (‘hornless’ or ‘round’), which is apparently a winning strategy; <span lang="st">katapane</span>, another good strategy; and <span lang="st">qheane</span>, which is a poor or losing strategy.[@MasculinityAccordion p. 185–6] also … seakgela/seakhela and qholo
 
 > [!multi-equal]
 > > [!figure]

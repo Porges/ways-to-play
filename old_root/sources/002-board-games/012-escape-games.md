@@ -14,7 +14,7 @@ Ref: [@Bell, p. 81]
 
 Ref: [@OxfordBG]
 
-TODO...
+TODO…
 
 ### Asalto
 

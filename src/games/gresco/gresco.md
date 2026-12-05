@@ -90,7 +90,7 @@ https://archive.org/details/gri_33125008462679/page/508/mode/2up?q=griesche
 https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1660/page/n397/mode/2up?q=griesche
 
 
-interesting entry for Eschecs here... https://archive.org/details/bub_gb_LclKAAAAcAAJ/page/266/mode/2up?q=hazard
+interesting entry for Eschecs here… https://archive.org/details/bub_gb_LclKAAAAcAAJ/page/266/mode/2up?q=hazard
 
 Griesche with false dice: https://archive.org/details/p1mmoiresverhand14acad/page/668/mode/2up?q=%22jeu+de+griesche%22
 

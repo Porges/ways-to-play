@@ -21,7 +21,7 @@ https://www.newspapers.com/article/the-cairo-bulletin-poker-its-origin/134546158
 
 Coon-can the name of a native american chief?
 
-Also mentioned in several reports...
+Also mentioned in several reports…
 
 https://www.newspapers.com/article/the-hunnewell-rustler/134546103/
 

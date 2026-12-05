@@ -751,7 +751,7 @@ guess-the-card
 at the surlie
 </td>
 <td>
-take miss ... hère
+take miss … hère
 </td>
 <td>
 poor Jack
@@ -4727,7 +4727,7 @@ sly Jack
 sly Jack
 </td>
 <td>
-biassed skittles ... quoits ... angel-nard
+biassed skittles … quoits … angel-nard
 </td>
 <td>
 </td>

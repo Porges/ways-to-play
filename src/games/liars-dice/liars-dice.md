@@ -77,7 +77,7 @@ Played with poker dice by any number.
 
 1942, different version in that you cannot lie about your whole hand: https://archive.org/details/adventure-v-107-n-02-1942-06/page/122/mode/2up?q=%22liar+dice%22
 
-Each player gets three rolls. However, once someone has stood on a result, the remaining players must achieve a better result in equal or fewer rolls... and if someone stands on a higher result then the rest of the players have to beat theirs in equal or fewer. (e.g. starting player gets 2 Aces in 2 rolls and next player gets 3 Aces in 1 roll, the rest of the players have only one roll each).
+Each player gets three rolls. However, once someone has stood on a result, the remaining players must achieve a better result in equal or fewer rolls… and if someone stands on a higher result then the rest of the players have to beat theirs in equal or fewer. (e.g. starting player gets 2 Aces in 2 rolls and next player gets 3 Aces in 1 roll, the rest of the players have only one roll each).
 
 In addition you can only change _one_ number into another. e.g. all Aces to 2s.
 

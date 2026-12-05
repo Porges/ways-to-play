@@ -75,7 +75,7 @@ Some nice quotes maybe here:
 - https://archive.org/details/the-new-monthly-belle-assemblee-volume-22-january-june-1845/page/176/mode/2up?q=%22game+with+their+fingers%22
 - https://archive.org/details/newmonthlymagaz60unkngoog/page/462/mode/2up?q=%22game+with+their+fingers%22
 
-Poem in @LeCuriexAlmanach [30]...
+Poem in @LeCuriexAlmanach [30]…
 
 ## <span lang="yue-Latn-jyutping" class="aka">Caai¹ Mui⁴⁻²</span> (<span lang="yue" class="aka">猜枚</span>)
 

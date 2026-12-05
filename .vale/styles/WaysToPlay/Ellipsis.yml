@@ -1,0 +1,33 @@
+extends: existence
+message: "Use an ellipsis character: replace '%s' with '%s'."
+level: error
+scope: text
+nonword: true
+action:
+  name: replace
+  params:
+    - '…'
+raw:
+  - '(?<!\.)\.{3}(?!\.)'
+tests:
+  - name: rejects three full stops in prose
+    input: 'Wait...'
+    contains: "with '…'"
+  - name: accepts an ellipsis character
+    input: 'Wait…'
+    absent: WaysToPlay.Ellipsis
+  - name: checks blockquotes
+    input: '> A quotation...'
+    contains: WaysToPlay.Ellipsis
+  - name: checks inline quotations
+    input: '“A quotation...”'
+    contains: WaysToPlay.Ellipsis
+  - name: ignores code
+    input: '`...`'
+    absent: WaysToPlay.Ellipsis
+  - name: ignores link destinations
+    input: '[A link](https://example.com/...)'
+    absent: WaysToPlay.Ellipsis
+  - name: leaves longer sequences alone
+    input: 'Wait....'
+    absent: WaysToPlay.Ellipsis

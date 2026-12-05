@@ -8,5 +8,5 @@ Ref: [@OxfordBG],
 <http://ufdc.ufl.edu/UF00080855/00007/46j>
 [@Murray2]
 
-TBC: The name might be “الكرهت” in Arabic...
+TBC: The name might be “الكرهت” in Arabic…
 
