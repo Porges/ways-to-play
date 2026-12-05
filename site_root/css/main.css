@@ -759,6 +759,10 @@ figure {
         &:not(.border-0) {
             border: 1px solid var(--colour-dark);
         }
+
+        &.map-object {
+            cursor: default;
+        }
     }
 
     &.extra-small {

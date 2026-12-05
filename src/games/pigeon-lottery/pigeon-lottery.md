@@ -560,7 +560,6 @@ The trend over time has been to increase the payouts on the higher end, which ma
 > ![](../../maps/PigeonTickets.svg)
 >
 > ```yaml
-> noborder: true
 > size: "wide"
 > ```
 >

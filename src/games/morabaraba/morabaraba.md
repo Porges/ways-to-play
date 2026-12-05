@@ -25,7 +25,6 @@ linter-yaml-title-alias: '<span lang="st" class="noun">Morabaraba</span>'
 >
 > ```yaml
 > position: "aside"
-> noborder: true
 > size: "small"
 > ```
 >

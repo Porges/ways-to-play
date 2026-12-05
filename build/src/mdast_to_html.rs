@@ -959,26 +959,28 @@ impl Converter<'_> {
 
         if images.len() == 1 {
             let img = &images[0];
-            let meta = self.resolve_image(&img.url)?;
-            let (_imgsize, imgurl) = meta.url_for_width(intended_width);
-            let srcset = meta.srcset();
-            let sizes = srcset
-                .is_some()
-                .then(|| image_sizes(&metadata, None, &[aspect_ratio(meta)], 0));
-            let lb_id = format!(
-                "lb-{}",
-                Uuid::new_v5(&LB_NAMESPACE, meta.url.as_bytes()).simple()
-            );
+            let (source_path, meta) = self.resolve_image_with_path(&img.url)?;
+            let is_map = is_map_image(&source_path);
             Ok(html! {
                 figure class=(figure_classes) property="image" typeof="ImageObject cc:Work" {
-                    (lightbox(&lb_id, meta, &img.alt, img.title.as_deref()))
                     div.plate {
-                        a.mount.plated[plated] property="" href={"#" (lb_id)} {
-                            img class={"figure-img" (noborder)}
-                                property="contentUrl"
-                                src=(imgurl) alt=(&img.alt)
-                                width=(meta.width) height=(meta.height)
-                                srcset=[srcset] sizes=[sizes];
+                        @if is_map {
+                            div.mount.plated[plated] {
+                                (render_map_object(img, &source_path, meta, &noborder))
+                            }
+                        } @else {
+                            @let (_imgsize, imgurl) = meta.url_for_width(intended_width);
+                            @let srcset = meta.srcset();
+                            @let sizes = srcset.is_some().then(|| image_sizes(&metadata, None, &[aspect_ratio(meta)], 0));
+                            @let lb_id = format!("lb-{}", Uuid::new_v5(&LB_NAMESPACE, meta.url.as_bytes()).simple());
+                            (lightbox(&lb_id, meta, &img.alt, img.title.as_deref()))
+                            a.mount.plated[plated] property="" href={"#" (lb_id)} {
+                                img class={"figure-img" (noborder)}
+                                    property="contentUrl"
+                                    src=(imgurl) alt=(&img.alt)
+                                    width=(meta.width) height=(meta.height)
+                                    srcset=[srcset] sizes=[sizes];
+                            }
                         }
                         @if show_credit {
                             p.credit { (copyright_notice) }
@@ -994,27 +996,36 @@ impl Converter<'_> {
         } else {
             let metas = images
                 .iter()
-                .map(|img| Ok((img, self.resolve_image(&img.url)?)))
+                .map(|img| {
+                    let (source_path, meta) = self.resolve_image_with_path(&img.url)?;
+                    Ok((img, source_path, meta))
+                })
                 .collect::<Result<Vec<_>>>()?;
 
             Ok(html! {
                 figure class=(figure_classes) {
                     div.plate {
                         @for row in metas.chunks(metadata.per_row.unwrap_or(usize::MAX)) {
-                            @let row_ars = row.iter().map(|(_, meta)| aspect_ratio(meta)).collect_vec();
+                            @let row_ars = row.iter().map(|(_, _, meta)| aspect_ratio(meta)).collect_vec();
                             div.multi.plated[plated] class=(multi_classes) {
-                                @for (ix, (img, meta)) in row.iter().enumerate() {
-                                    @let srcset = meta.srcset();
-                                    @let sizes = srcset.is_some().then(|| image_sizes(&metadata, Some(&multi_classes), &row_ars, ix));
-                                    @let lb_id = format!("lb-{}", Uuid::new_v5(&LB_NAMESPACE, meta.url.as_bytes()).simple());
+                                @for (ix, (img, source_path, meta)) in row.iter().enumerate() {
                                     div property="image" typeof="ImageObject cc:Work" {
-                                        (lightbox(&lb_id, meta, &img.alt, img.title.as_deref()))
-                                        a.mount property="" href={"#" (lb_id)} {
-                                            img class={"figure-img" (noborder)}
-                                                property="contentUrl"
-                                                src=(meta.url) alt=(&img.alt) title=[&img.title]
-                                                srcset=[srcset] sizes=[sizes]
-                                                width=(meta.width) height=(meta.height);
+                                        @if is_map_image(source_path) {
+                                            div.mount {
+                                                (render_map_object(img, source_path, meta, &noborder))
+                                            }
+                                        } @else {
+                                            @let srcset = meta.srcset();
+                                            @let sizes = srcset.is_some().then(|| image_sizes(&metadata, Some(&multi_classes), &row_ars, ix));
+                                            @let lb_id = format!("lb-{}", Uuid::new_v5(&LB_NAMESPACE, meta.url.as_bytes()).simple());
+                                            (lightbox(&lb_id, meta, &img.alt, img.title.as_deref()))
+                                            a.mount property="" href={"#" (lb_id)} {
+                                                img class={"figure-img" (noborder)}
+                                                    property="contentUrl"
+                                                    src=(meta.url) alt=(&img.alt) title=[&img.title]
+                                                    srcset=[srcset] sizes=[sizes]
+                                                    width=(meta.width) height=(meta.height);
+                                            }
                                         }
                                         // TODO: try to reduce repetition,
                                         // but Google doesn't appear to support rdfa:copy
@@ -1391,29 +1402,71 @@ impl Converter<'_> {
         })
     }
 
-    fn resolve_image(&self, url: &str) -> Result<&ImageManifestEntry> {
-        self.img_manifest
-            // first try obsidian vault-relative URL
-            .get(url)
-            .or_else(|| {
-                let content_root = url::Url::from_directory_path(self.content_root).unwrap();
-                let url_file = url::Url::from_file_path(self.file_path)
-                    .unwrap()
-                    .join(url)
-                    .unwrap();
-                let rel_path = content_root.make_relative(&url_file).unwrap();
+    fn resolve_image_with_path(&self, url: &str) -> Result<(String, &ImageManifestEntry)> {
+        // First try an Obsidian vault-relative URL.
+        if let Some(meta) = self.img_manifest.get(url) {
+            return Ok((url.to_string(), meta));
+        }
 
-                // file-relative URL
-                self.img_manifest.get(&rel_path)
-            })
-            .ok_or_else(|| {
-                eyre!(
-                    "unknown image: {} (self: {})",
-                    &url,
-                    self.file_path.display()
-                )
-            })
+        let content_root = url::Url::from_directory_path(self.content_root).unwrap();
+        let url_file = url::Url::from_file_path(self.file_path)
+            .unwrap()
+            .join(url)
+            .unwrap();
+        let rel_path = content_root.make_relative(&url_file).unwrap();
+        let meta = self.img_manifest.get(&rel_path).ok_or_else(|| {
+            eyre!(
+                "unknown image: {} (self: {})",
+                &url,
+                self.file_path.display()
+            )
+        })?;
+        Ok((rel_path, meta))
     }
+}
+
+fn is_map_image(source_path: &str) -> bool {
+    let path = Path::new(source_path);
+    path.parent() == Some(Path::new("maps")) && path.extension().is_some_and(|ext| ext == "svg")
+}
+
+fn render_map_object(
+    image: &markdown::mdast::Image,
+    source_path: &str,
+    meta: &ImageManifestEntry,
+    noborder: &str,
+) -> Markup {
+    let accessible_name = if image.alt.trim().is_empty() {
+        format!("{} map", map_name(source_path))
+    } else {
+        image.alt.clone()
+    };
+
+    html! {
+        object class={"figure-img map-object" (noborder)}
+            property="contentUrl"
+            data=(meta.url) type="image/svg+xml"
+            role="img" aria-label=(accessible_name)
+            title=[&image.title]
+            width=(meta.width) height=(meta.height) {
+            a href=(meta.url) { "Open " (accessible_name) }
+        }
+    }
+}
+
+fn map_name(source_path: &str) -> String {
+    let stem = Path::new(source_path)
+        .file_stem()
+        .unwrap_or_default()
+        .to_string_lossy();
+    let mut result = String::with_capacity(stem.len() + 8);
+    for (index, ch) in stem.char_indices() {
+        if ch.is_uppercase() && index != 0 {
+            result.push(' ');
+        }
+        result.push(ch);
+    }
+    result.replace(" And ", " and ")
 }
 
 fn find_attribute<'a>(atts: &'a [AttributeContent], name: &'static str) -> Option<&'a str> {
@@ -1869,7 +1922,7 @@ Brocade:
     year: 1985
 "#;
 
-    fn render(markdown: &str) -> Result<String> {
+    fn render_with_images(markdown: &str, images: &ImageManifest) -> Result<String> {
         let bib: crate::bibliography::Bibliography = serde_saphyr::from_str(BIBLIOGRAPHY)?;
         let bib = crate::bib_render::to_rendered(&bib);
         let options = markdown::ParseOptions {
@@ -1891,10 +1944,72 @@ Brocade:
             Path::new("test.md"),
             &node,
             &bib,
-            &ImageManifest::default(),
+            images,
             &BTreeMap::new(),
         )?;
         Ok(html.0.into_string())
+    }
+
+    fn render(markdown: &str) -> Result<String> {
+        render_with_images(markdown, &ImageManifest::default())
+    }
+
+    fn image_manifest_entry(url: &str) -> ImageManifestEntry {
+        ImageManifestEntry {
+            hash: "test".into(),
+            height: 600,
+            width: 800,
+            url: url.into(),
+            sizes: None,
+        }
+    }
+
+    #[test]
+    fn map_figure_uses_object_with_accessible_name() -> Result<()> {
+        let images = ImageManifest::from([(
+            "maps/Ceki.svg".to_string(),
+            image_manifest_entry("/img/ceki.svg"),
+        )]);
+
+        let html = render_with_images(
+            "> [!figure]\n>\n> ![Countries using Ceki cards](maps/Ceki.svg)\n>\n> Map caption.\n",
+            &images,
+        )?;
+        assert!(
+            html.contains("<object class=\"figure-img map-object\""),
+            "{html}"
+        );
+        assert!(html.contains("data=\"/img/ceki.svg\""), "{html}");
+        assert!(
+            html.contains("aria-label=\"Countries using Ceki cards\""),
+            "{html}"
+        );
+        assert!(!html.contains("<dialog class=\"lightbox\""), "{html}");
+
+        let html = render_with_images(
+            "> [!figure]\n>\n> ![](maps/Ceki.svg)\n>\n> Map caption.\n",
+            &images,
+        )?;
+        assert!(html.contains("aria-label=\"Ceki map\""), "{html}");
+        Ok(())
+    }
+
+    #[test]
+    fn ordinary_svg_figure_keeps_image_rendering() -> Result<()> {
+        let images = ImageManifest::from([(
+            "diagram.svg".to_string(),
+            image_manifest_entry("/img/diagram.svg"),
+        )]);
+        let html = render_with_images(
+            "> [!figure]\n>\n> ![A board diagram](diagram.svg)\n>\n> Diagram caption.\n",
+            &images,
+        )?;
+
+        assert!(html.contains("<dialog class=\"lightbox\""), "{html}");
+        assert!(html.contains("<img class=\"figure-img\""), "{html}");
+        assert!(html.contains("src=\"/img/diagram.svg\""), "{html}");
+        assert!(!html.contains("<object"), "{html}");
+        Ok(())
     }
 
     const SHINING_PRINCE_FULL: &str = r##"<bdi>Ivan Morris</bdi>, <a href="#ref-ShiningPrince"><cite>The World of the Shining Prince</cite></a> (1979)"##;

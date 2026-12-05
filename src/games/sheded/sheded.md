@@ -22,7 +22,6 @@ sides come up, the player may undergo a truth-or-dare style ‘punishment’.
 >
 > ```yaml
 > position: aside
-> noborder: true
 > ```
 >
 > Countries where the game is played.

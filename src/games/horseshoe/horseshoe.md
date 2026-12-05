@@ -18,7 +18,6 @@ linter-yaml-title-alias: Horseshoe
 > ![](../../maps/Horseshoe.svg)
 >
 > ```yaml
-> noborder: true
 > position: "aside"
 > lineart: true
 > ```

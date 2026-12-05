@@ -135,6 +135,11 @@ function Resize-Images {
             $val.url = "/img/$($val.hash)$(Split-Path $x.Key -Extension)"
         }
 
+        Copy-Item `
+            -Path (Join-Path $root "input-fonts/AlegreyaSans/AlegreyaSans-Regular.woff2") `
+            -Destination (Join-Path $target_dir "AlegreyaSans-Regular.woff2") `
+            -Force
+
         Set-Content -Path $image_manifest -Value ($file_lookup | ConvertTo-Json -Depth 100)
     }
     finally {

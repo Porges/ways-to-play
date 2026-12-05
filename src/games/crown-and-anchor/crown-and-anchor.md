@@ -287,7 +287,6 @@ A version of the game played by workers constructing Scotland’s hydro-electric
 > ![](../../maps/CrownAndAnchor.svg)
 >
 > ```yaml
-> noborder: true
 > size: wide
 > ```
 >
