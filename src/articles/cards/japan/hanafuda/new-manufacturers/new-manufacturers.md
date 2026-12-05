@@ -150,7 +150,7 @@ are larger and longer than normal playing cards.
 
 > [!figure]
 >
-> ![Five playing cards, the first with a crane with its neck arched back and pine trees patterened with criss-crossing stripes, the second with cherry blossoms behind a curtain bearing a cherry blossom pattern, the third of a white moon in a red sky over circular hills in orange and yellow, the fourth with a man holding an umbrella and standing under a willow tree watching a frog, and the fifth with a Japanese phoenix beating its wings over realistically-shaped Paulownia flowers.](Modern_Hanafuda.jpg)
+> ![Five playing cards, the first with a crane with its neck arched back and pine trees patterned with criss-crossing stripes, the second with cherry blossoms behind a curtain bearing a cherry blossom pattern, the third of a white moon in a red sky over circular hills in orange and yellow, the fourth with a man holding an umbrella and standing under a willow tree watching a frog, and the fifth with a Japanese phoenix beating its wings over realistically-shaped Paulownia flowers.](Modern_Hanafuda.jpg)
 >
 >   The 5 Bright cards of the Modern Hanafuda deck.
 
